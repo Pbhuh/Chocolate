@@ -1,0 +1,3 @@
+fix_polish_cavalry = {
+	cavalry_power = 0.15
+}
