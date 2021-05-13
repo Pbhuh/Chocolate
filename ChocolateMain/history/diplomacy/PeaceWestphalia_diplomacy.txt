@@ -1,0 +1,29 @@
+# Cologne-Munster
+union = { 
+	first = KOL
+	second = MUN
+	start_date = 1585.1.1
+	end_date = 1650.1.1
+}
+
+# Cologne-Liege
+union = { 
+	first = KOL
+	second = LIE
+	start_date = 1581.1.1
+	end_date = 1688.1.1
+}
+
+#Austria-Hungary Union
+union = {
+	first = HAB
+	second = HUN
+	start_date = 1526.8.30
+	end_date = 1648.1.1
+}
+union = {
+	first = HAB
+	second = HUN
+	start_date = 1648.1.1
+	end_date = 1700.1.1 #date of annexation?
+}

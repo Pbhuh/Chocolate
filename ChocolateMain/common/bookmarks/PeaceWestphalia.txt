@@ -1,0 +1,24 @@
+bookmark =
+{
+	name = "PeaceWestphalia_BOOKMARK"
+	desc = "PeaceWestphalia_BOOKMARK_DESC"
+	date = 1648.10.25
+	
+	center = 86
+	
+	country = FRA
+	country = SWE
+	country = RUS
+	country = SPA
+	country = NED
+	country = BRA
+	country = HAB
+	country = TUR
+	country = PLC
+	country = ENG
+	country = SCO
+	
+	easy_country = FRA
+	easy_country = SWE
+	easy_country = RUS
+}
