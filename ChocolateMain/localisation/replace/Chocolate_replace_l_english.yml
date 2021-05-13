@@ -1,7 +1,6 @@
 ﻿l_english:
 
  #PROVINCES
- 
  PROV4381:0 "Overijssel"
  PROV_ADJ4381:0 "Overijsselian"
  PROV188:0 "Metz"
@@ -13,3 +12,4 @@
  west_slavic: "Central European"
  ryazanian: "Severian"
  saxon: "Upper Saxon"
+ ruthenian: "Kievan"

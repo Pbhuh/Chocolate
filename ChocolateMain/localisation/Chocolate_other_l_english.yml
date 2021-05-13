@@ -68,8 +68,13 @@
  arpitan: "Arpitan"
  northumbrian: "Northumbrian"
  rusyn: "Rusyn"
- red_rus: "Red Rus'"
+ red_rus: "Cherven" #Red Rus'"
  markish: "Märkish"
+ rhaeto_romance: "Rhaeto-Romance"
+ 
+ #BOOKMARKS
+ PeaceWestphalia_BOOKMARK:0 "Peace of Westphalia"
+ PeaceWestphalia_BOOKMARK_DESC:0 "On the 24th of October 1648, the Thirty Years War was formally ended with multiple treaties being signed between the various nations involved. Now we stand upon a New Europe, with the Victors in a perfect position to expand and the Holy Roman Empire effectively being made a mere confederation."
  
  #OTHER
  
