@@ -260,7 +260,7 @@ bahama_channel_area = {
 #}
 
 #north_american_lake_area = {
-#	1658 1659 1660 1661 1662 1663 1664 1665 1903 1904 1905 1906 1907 1908 1909 1910 1911 1912 1913 1914 1915 1916 1917 1923 1918 1919 1920 1921 1922 4940 4941
+#	1658 1659 1660 1661 1662 1663 1664 1665 1903 1904 1905 1906 1907 1908 1909 1910 1911 1912 1913 1914 1915 1916 1917 1923 1918 1919 1920 1921 1922
 #}
 
 #central_european_lakes_area = {
@@ -335,7 +335,7 @@ lorraine_area = { #4
 }
 
 picardy_area = { #4
-	87 88 89 1743
+	87 88 89 1743 5504
 }
 
 ile_de_france_area = { #4
@@ -359,9 +359,9 @@ orleans_area = {
 # Low Countries				 		   #
 ########################################
 
-wallonia_area = { #4
-	91 93 94 1866
-}
+#wallonia_area = { #4
+#	91 93 94 1866 5005
+#}
 
 holland_area = { #4
 	96 97 98 4383
@@ -371,18 +371,18 @@ flanders_area = { #3
 	90 1865 4769
 }
 
-frisia_area = { #5
-	99 100 1931 4381 4382
-}
+#frisia_area = { #5
+#	99 100 1931 4381 4382 5500
+#}
 
-brabant_area = { #3
-	color = { 118 193 153 }
-	92 1744 2974
-}
+#brabant_area = { #3
+#	color = { 118 193 153 }
+#	92 1744 2974 5002
+#}
 
-north_brabant_area = { #3
-	95 4770 1742
-}
+#north_brabant_area = { #3
+#	95 4770 1742
+#}
 
 ########################################
 # Iberia					 		   #
@@ -988,13 +988,13 @@ carinthia_area = { #4 # Carniola in-game
 	129 130 1769 4738 4751
 }
 
-switzerland_area = { #4
-	166 1869 1870 1873 4722
-}
+#switzerland_area = { #4
+#	166 1869 1870 1873 4722
+#}
 
-romandie_area = { #3
-	165 1867 1871 4720 4721
-}
+#romandie_area = { #3
+#	165 1867 1871 4720 4721
+#}
 
 upper_rhineland_area = { #3 # now 'Baden'
 	72 74 4714 
@@ -1017,11 +1017,11 @@ lower_rhineland_area = { #4
 }
 
 westphalia_area = { #3 (South Westphalia)
-	82 2972 4775
+	82 2972 4775 5003
 }
 
 north_westphalia_area = { #4
-	56 86 2973 69
+	56 86 2973 69 5501
 }
 
 hesse_area = { #5
@@ -1687,68 +1687,44 @@ vogelkop_area = { #4
 	1245 2718 2723 2724
 }
 
-melanesia_area = { #4
-	1236 1238 1239 1986
-}
-
-fiji_area = { #3
-	1242 4937 4938
+melanesia_area = { #5
+	1236 1238 1239 1242 1986
 }
 
 micronesia_area = { #4
-	1241 1991 1993 1994
+	1241 1991 1993
 }
 
 west_micronesia_area = { #3
 	1235 1995 1996
 }
 
-western_australia_area = { #4
-	1084 2727 4863 4864
+western_australia_area = { #3
+	1084 2726 2727
 }
 
-northern_australia_area = { #5 (Capricornia)
-	2730 2731 2732 4848 4849
+top_end_area = { #2
+	2728 2729 
 }
 
-top_end_area = { #4 (Tiwi and stuff)
-	2728 2729 4846 4847
+northern_australia_area = { #3
+	2730 2731 2732
 }
 
-eastern_australia_area = { #4 (New South Wales)
-	1091 1092 4855 4856
+eastern_australia_area = { #5
+	1091 1092 1093 1094 2733
 }
 
-southern_australia_area = { #4 (Melbourne/Victoria)
-	1087 1088 2734 4861 1089
+southern_australia_area = { #4
+	1085 1089 1090 2734
 }
 
-murray_river_area = { #4
-	1086 2735 2736 4862
-}
-
-illawara_area = { #5
-	1090 4857 4858 4859 4860
-}
-
-north_queensland_area = { #4
-	1094 2733 4850 1093
-}
-
-south_queensland_area = { #4
-	4851 4852 4853 4854
-}
-
-pilbara_area = { #4
-	2726 4865 4866 4867
-}
-
-tasmania_area = { #3
-	1085 4868 4869
+murray_river_area = { #5
+	1086 1087 1088 2735 2736
 }
 
 northern_polynesia_area = { #3
-	1240 1997 4934 4935 4936
+	1240 1997 1994
 }
 
 eastern_polynesia_area = { #3
@@ -1759,12 +1735,8 @@ polynesia_area = { #5
 	1243 1989 1990 1992
 }
 
-te_ika_a_maui_hauauru_area = { #3
-	1106 1107 2739
-}
-
-te_ika_a_maui_waho_area = { #3
-	1108 2737 4939
+te_ika_a_maui_area = { #5
+	1106 1107 1108 2737 2739
 }
 
 te_waipounamu_area = { #3
@@ -2323,12 +2295,8 @@ karenni_area = { #3 #Southern Shan States
 }
 
 
-malaya_area = { #4
-	 598 599 2393 4814
-}
-
-johor_area = { # 3
-	597 2686 4815
+malaya_area = { #5
+	597 598 599 2393 2686
 }
 
 malacca_area = { #3
@@ -2336,27 +2304,15 @@ malacca_area = { #3
 }
 
 khorat_area = { #5
-	612 4836 2383 2386
-}
-
-champasak_area = {
-	608 4839 4840 2382 4838
+	612 2383 2384 2385 2386 
 }
 
 champa_area = { #5
-	606 607 1022 2374 4822
-}
-
-tay_nguyen_area = { #3
-	2375 4823 4824
+	606 607 1022 2374 2375
 }
 
 cambodia_area = { #5
-	604 4825 4826 2379
-}
-
-angkor_area = { #5
-	609 4828 4827 1823 2378
+	604 609 1823 2378 2379
 }
 
 lower_burma_area = { #5
@@ -2369,47 +2325,39 @@ arakan_area = { #3
 
 mekong_area = { #4
 	color = { 220 218 51 }
-	605 2376 2377 4829 2380
+	605 2376 2377 2380
 }
 
 tenasserim_area = { #5
-	593 2390 2391
+	593 594 2390 2391 2394
 }
 
-north_tenasserim_area = { #5
-	591 592 2404 2387 4835
+north_tenasserim_area = { #4
+	591 592 2404 2387
 }
 
-north_malaya_area = { # 4
-	594 2394 4812 4813
+vietnam_area = { #3
+	610 1016 2373
 }
 
-vietnam_area = { #4
-	610 1016 2373 4821
+red_river_delta_area = { #3
+	613 616 2372
 }
 
-red_river_delta_area = { #5
-	613 616 2372 4819 4820
+south_laos_area = { #4
+	608 611 614 2382
 }
 
 north_laos_area = { #4
-	615 2371 2381 4837 1844
+	615 1844 2371 2381
 }
 
-vientiane_area = { #5
-	614 2384 2385 611
+central_thai_area = { #4
+	600 603 2388 2389
 }
 
-central_thai_area = { #5
-	600 4831 4832 4830 603
-}
-
-sukhothai_area = { #5
-	2388 2389 601 4833 4834
-}
-
-northern_thai_area = { #5
-	602 1817 589 4842 4841
+northern_thai_area = { #4
+	601 602 1817 589
 }
 
 ########################################
@@ -2440,96 +2388,80 @@ southern_luzon_area = { #5
 	656 2697 2699 4349 4350
 }
 
-north_sumatra_area = { # 5
-	617 2673 2685 2674 4809
+north_sumatra_area = { #3
+	617 2673 2685
 }
 
-batak_area = { #4
-	 619 4811 2684 2682
+batak_area = { #3
+	618 619 2674
 }
 
-central_sumatra_area = { #4
-	620 2675 618 4810
-}
-
-jambi_area = { # 4
-	2677 659 2676 4816
+central_sumatra_area = { #5
+	620 659 2675 2676 2677
 }
  
-minangkabau_area = { #5
-	2680 2681 2683 4817 4818
+minangkabau_area = { #3
+	2680 2681 2682
 }
 
 south_sumatra_area = { #5
-	621 622 623 2678 2679
+	621 622 623 2678
 }
 
-east_java_area = { #3
-	627 2691 4794
+indonesian_islands_area = { #4
+	2679 2683 2684
 }
 
-surabaya_area = { #4
-	629 4793 628 2692
+east_java_area = { #4
+	627 628 2691 2692
 }
 
 central_java_area = { #4
-	626 2689 2690 4792
+	626 629 2689 2690
 }
 
-west_java_area = { #3
-	2688 625 4791
-}
-
-banten_area = { #4
-	624 630 2687 4790
+west_java_area = { #5
+	624 630 2687 2688 625
 }
 
 kutai_area = { #5
-	638 2712 4799 2711 2710
-}
-
-sabah_area = { # 3
-	2709 637 2703
+	638 2709 2710 2711 2712
 }
 
 brunei_area = { #5
-	636  2704 2705 4805 4806
+	636 637 2703 2704 2705
 }
 
 kalimantan_area = { #5
-	640 2706 4802 4803 4804
-}
-
-banjar_area = { # 5
-	639 2707 4800 4801 2708
+	639 640 2706 2707 2708
 }
 
 molluca_area = { #4
-	645 2717 646 647
+	645 2696 2717 2725
 }
 
 spice_islands_area = { #3
-	648 649 650 
+	648 649 650
+}
+
+ceram_area = { #2
+	646 647
 }
 
 lesser_sunda_islands_area = { #3
 	631 632 634 2693
 }
 
-timor_area = { #5
-	633 635 2695 2696 2725
-}
-
-makassar_area = { # 4
-	4797 4798 4795 641
+timor_area = { #3
+	633 635 2695
 }
 
 sulawesi_area = { #4
-	643 644 2713 2714 4845
+	643 644 2713 2714
 }
 
 south_sulawesi_area = { #4
-	642 2715 2716 4796
+	641 642 2715 2716
 }
 
 ########################################
@@ -3194,83 +3126,67 @@ great_woods_area = { #3
 }
 
 maine_area = { #5
-    2013 2565 4873
+	971 2013 2565 2566 2567
 }
 
-eastern_maine_area = { #3 NEW
-    971 2566 2567
-}
-
-massachusetts_bay_area = { #4
-   966 968 2561 4874
+massachusetts_bay_area = { #3
+   966 968 2561
 }
 
 connecticut_valley_area = { #3
-    967 2010 2560
+     967 2010 2560
 }
 
 hudson_valley_area = { #4
-    961 963 964 2559 4912
+    963 965 2558 2639
 }
 
-new_york_area = { #3 NEW
-    965 2558 2639
+delaware_valley_area = { #5
+    955 956 957 962 2023
 }
 
-delaware_valley_area = { #4
-    956 957 962 2023
-}
-
-iroquoisia_area = { #4
-    958 959 960 4872
+iroquoisia_area = { #5
+    958 959 960 961 964
 }
 
 south_iroquoisia_area = { #3
-    969 2563 4871
+	969 2559 2563
 }
 
 susquehanna_area = { #4
-    955 2556 2557 4876
-}
-
-westsylvania_area = { #3 NEW
-    954 2555 4875
+    954 2555 2556 2557
 }
 
 maryland_area = { #3
     953 2553 2554
 }
 
-chesapeake_area = { #5
-    950 952 2549 2550 4877
+chesapeake_area = { #4
+    950 952 2549 2550
 }
 
-great_valley_area = { #4
-    949 2011 2548 2552
+great_valley_area = { #3
+    949 2011 2552
 }
 
 piedmont_north_america_area = { #3
-    2544 2545 4878
+    937 2544 2545
 }
 
-carolinas_area = { #4
-    937 938 2546 2547
+carolinas_area = { #3
+    938 2546 2547
 }
 
-south_carolina_area = { #3
-	932 2542 2543
+south_carolina_area = { #5
+	932 933 2541 2542 2543
 }
 
-south_carolina_piedmont_area = { #4 NEW
-	933 2541 4882
+american_georgia_area = { #3
+    929 2539 2540
 }
 
-american_georgia_area = { #5
-    929 2537 2538 2539 4880
-}
-
-upper_american_georgia_area = { #4
-	930 931 2540 4881
+upper_american_georgia_area = { #3
+	930 931 2537 2538
 }
 
 florida_area = { #3
@@ -3278,15 +3194,15 @@ florida_area = { #3
 }
 
 north_florida_area = { #5
-    927 928 2534
+	927 928 2534
 }
 
 appalachia_area = { #3
-    951 2551 4889
+    951 2526 2551
 }
 
 south_appalachia_area = { #3
-    935 936 2527 4879
+	935 936 2548
 }
 
 west_florida_area = { #5
@@ -3294,55 +3210,48 @@ west_florida_area = { #5
 }
 
 mississippi_area = { #4
-    919 920 2528 2529 4884
+    919 920 2528 2529
 }
 
-choctaw_area = { #4
-    918 934 939 4913
+choctaw_area = { #3
+    918 934 2527
+
 }
 
-alabama_area = { #5
-    924 925 2531 2532 4883
+alabama_area = { #4
+    924 925 2531 2532
 }
 
 kentucky_area = { #3
-    941 2526 4888
+    939 940 941
 }
 
-western_kentucky_area = { #3 NEW
-    940 4887 4921
+ohio_country_area = { #4
+    946 947 948 2525
 }
 
-ohio_country_area = { #5
-    946 947 948 2525 4907
-}
-
-miami_river_area = { #5
-	942 943 2523 2524 4922
+miami_river_area = { #4
+	942 943 2523 2524
 }
 
 illinois_country_area = { #4
-    915 916 917 4903
+    915 916 917 2519 2520
 }
 
-southern_illinois_area = { #3 NEW
-    2519 2520 4904
-}
-
-mississippi_plain_area = { #5
-    894 895 897 4885 4923
+mississippi_plain_area = { #3
+	894 895 897
 }
 
 michigan_area = { #4
     944 945 2521 2522
 }
 
-lake_superior_area = { #5
-    910 911 2517 2518 4898
+lake_superior_area = { #4
+    910 911 2517 2518
 }
 
-wisconsin_area = { #4
-	912 913 914 4899
+wisconsin_area = { #3
+	912 913 914
 }
 
 lower_louisiana_area = { # 3
@@ -3350,67 +3259,51 @@ lower_louisiana_area = { # 3
 }
 
 upper_louisiana_area = { #4
-    900 902 2514 4906
+    900 902 2513 2514
 }
 
 ozarks_area = { #3
-    899 2509 2515 4886
-}
-
-iowa_area = { # 4 NEW
-    905 2513 4900 4905
+    899 2509 2515
 }
 
 lower_plains_area = { #3
-	891 892 896 4908
+	891 892 896
 }
 
 central_plains_area = { #5
-    901 903 2009 2508 4915
-}
-
-kansas_area = { #4 NEW
-    890 898 2672 4914
+    898 901 903 2508 2672 
 }
 
 high_plains_area = { #5
-    889 2507 2625
+    889 890 2506 2507 2625
 }
 
-dakota_area = { #4
-    906 909 2510 4918
+dakota_area = { #5
+    905 906 907 909 2007
 }
 
 south_dakota_area = { #3
-    907 2007 2008 4916
-}
-
-minnessota_area = { #4 NEW
-    904 908 2512 4901
+	904 908 2512
 }
 
 upper_missouri_area = { #5
-    2006 2501 2502 2503 4917
+    2006 2501 2502 2503 2510
 }
 
-badlands_area = { #3
-    1809 2504 2505
+badlands_area = { #5
+    1809 2008 2009 2504 2505
 }
 
 llano_estacado_area = { #5
 	882 885 2496 2497 4630
 }
 
-coastal_prarie_area = { #4
-    884 888 2665 2669
-}
-
 texas_area = { #4
-    887 883 4627 4911
+    884 887 888 2665 2669
 }
 
-texas_plains_area = { #4 NEW
-    886 2500 4909 4910
+coastal_prarie_area = { #4
+	883 886 2500 4627
 }
 
 oregon_area = { #4
@@ -3421,8 +3314,8 @@ columbia_river_area = { #4
     873 2486 2487 2488
 }
 
-snake_river_area = { #5
-    2019 2020 2489 2490 2506
+snake_river_area = { #4
+    2019 2020 2489 2490
 }
 
 salish_sea_area = { #3
@@ -3446,18 +3339,14 @@ east_alaska_area = { #3
 }
 
 lower_acadia_area = { #5
-    982 984 2568 2569 4891
+    982 983 984 2568 2569
 }
 
 straits_of_georgia_area = { #4
    972 973 974 2610
 }
-upper_acadia_area = { #3
-   983 985 2572
-}
-
-st_john_valley_area = { #3 NEW
-   2570 2571 4896
+upper_acadia_area = { #4
+   985 2570 2571 2572
 }
 
 newfoundland_area = { #3
@@ -3469,39 +3358,31 @@ labrador_area = { #3
 }
 
 cote_nord_area = { #4
-    996 2576 2577 2578 2579 
+    996 2576 2577 2578
 }
 
 notre_dame_mountains_area = { #5
     986 994 995 2582 2583
 }
 
-lower_canada_area = { #3
-    993 2584 4895
+lower_canada_area = { #4
+    990 993 2584 2012
 }
 
-trois_rivieres_area = { #4 NEW
-    990 2012 2580 4893
+upper_canada_area = { #4
+    987 989 2585 2670
 }
 
-upper_canada_area = { #3
-    987 2586 2587
+laurentian_area = { #4
+    992 2579 2580 2581
 }
 
-laurentian_area = { #3
-    992 2581 4894
-}
-
-upper_ontario_area = { #5
-    991 1001 1007 2015 2671
+upper_ontario_area = { #4
+    991 1001 1007 2015
 }
 
 huronia_area = { #4
-    989 988 2585 2670  
-}
-
-ottawa_valley_area = { #3 NEW
-    4890 4892 4897
+    988 2586 2587 2671
 }
 
 james_bay_area = { #5
@@ -3516,20 +3397,15 @@ hudson_bay_area = { #5
     1005 1006 1009 2592 2594
 }
 
-red_river_area = { #3
-    2016 2511 4902
-}
-
-manitoba_area = { #5 NEW
-    1008 1010 1011 2593 4919
+red_river_area = { #5
+    1008 1010 2016 2511 2593
 }
 
 assiniboia_area = { #3
-    2005 2596 2598 4920
+    2005 2596 2598
 }
-
 saskatchewan_area = { #3
-    1813 2595 2597
+    1011 1813 2597
 }
 
 prairies_area = { #5
@@ -3537,7 +3413,7 @@ prairies_area = { #5
 }
 
 athabasca_area = { #5
-    2599 2600 2601 2603
+    2595 2599 2600 2601 2603
 }
 
 northeast_mexico_area = { #5
@@ -3727,6 +3603,113 @@ windward_islands_area = { #5
 transvaal_area = { #4
 	4781 4782 4783 4784
 }
+
+#############################
+#CHOCOLATE - NEW/CHANGED AREAS
+#############################
+
+#CHANGED
+
+wallonia_area = { #4
+	91 93 94 1866 5505
+}
+
+frisia_area = { #5
+	100 1931 4382 
+}
+
+brabant_area = { #3
+	color = { 118 193 153 }
+	92 95 1744 4770 
+}
+
+north_brabant_area = { #REWORKED TO LIMBURG
+	1742 2974 5502
+}
+
+switzerland_area = { #4
+	165 166 1869 1870 5511
+}
+
+romandie_area = { #3
+	1867 1871 4720 4721 5513
+}
+
+bourgogne_area = { #3
+	color = { 144 0 32 }
+	191 192 1877 4392 5509
+}
+
+west_burgundy_area = { #CHANGED TO FRANCHE COMTE
+	193 4764 5510
+}
+
+normandy_area = { #4
+	167 168 1879 4385 5506
+}
+
+ile_de_france_area = { #4
+	182 183 185 4388 5507
+}
+
+orleans_area = {
+	184 179 4776 5508
+}
+
+westphalia_area = { #3 (South Westphalia)
+	69 82 86 2972 5003
+}
+
+north_westphalia_area = { #4
+	56 2973 4775 5501
+}
+
+thuringia_area = { #3
+	63 2965 4716 4743   
+}
+
+franconia_area = { #4 (Lower Franconia)
+	color = { 121 49 117 }
+	71 79 66 67 4715 4717
+}
+
+upper_franconia_area = { #4
+	
+}
+
+hesse_area = { #5
+	81 1762 1876 4774
+}
+
+north_rhine_area = { #4
+	84 85 2975 1878 4768
+}
+
+lower_rhineland_area = { #4
+	80 83 1760 
+}
+
+palatinate_area = { #3
+	77 1761 4767 78 4718 5515
+}
+
+champagne_area = { #3
+	181 186 4390 5514 5516 5517
+}
+
+#NEW
+
+three_leagues_area = { 
+	1873 4722 5512
+}
+
+gelre_area = {
+	99 4381 5500
+}
+
+
+
+
 
 #############################
 #Deprecated:
