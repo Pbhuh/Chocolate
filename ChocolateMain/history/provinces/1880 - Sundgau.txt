@@ -1,8 +1,8 @@
 # 1880 - Sundgau
 
-owner = TIR
-controller = TIR
-add_core = TIR
+owner = GAU
+controller = GAU
+add_core = GAU
 capital = "Altkirch"
 is_city = yes
 culture = swabian
@@ -20,7 +20,15 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 
-
+1406.1.1 = { owner = TIR controller = TIR add_core = TIR }
+1444.1.1 = { owner = GAU controller = GAU remove_core = TIR } #technical date in 1446, but moving it forward.
+#1453.1.1 = {
+#	owner = HAB
+#	controller = HAB
+#	add_core = HAB
+#	remove_core = BAD
+#}
+1463.12.2 = { owner = TIR controller = TIR add_core = TIR } #Albrecht VI dies taking this at the rough date it goes back to Tirol
 1490.1.1 = { owner = HAB controller = HAB add_core = HAB remove_core = TIR } #nobles force sigismund to cede it to Maximilian I
 1635.5.1 = { controller = FRA } # To France
 1636.8.15 = { controller = HAB } # Habsburg forces ravage North Eastern France, Lorraine liberated

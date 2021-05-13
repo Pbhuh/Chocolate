@@ -35,7 +35,6 @@ capital = 73	# Innsbruck
 		dip = 2
 		mil = 3
 	}
-	override_country_name = FURTHER_AUSTRIA
 }
 
 1454.1.1 = {
