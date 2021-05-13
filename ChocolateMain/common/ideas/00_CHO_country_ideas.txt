@@ -1,0 +1,91 @@
+#Chocolate
+#New Country Ideas
+
+FRA_Revolution_ideas = {
+	start = {
+		land_morale = 0.10
+		global_manpower_modifier = 0.20
+	}
+
+	bonus = {
+		discipline = 0.05
+	}
+
+	trigger = {
+		tag = FRA
+		OR = {
+			is_revolution_target = yes
+			has_disaster = french_revolution
+		}
+	}
+	free = yes		#will be added at load.
+
+	fra_enlightenment = {
+		administrative_efficiency = 0.2
+		global_unrest = -1
+	}
+	the_philosophes = {
+		technology_cost = -0.1
+	}
+	spread_the_revolution = {
+		ae_impact = -0.2
+	}
+	estates_general = {
+		global_tax_modifier = 0.1
+	}
+	liberty_egalite_fraternity = {
+		tolerance_heathen = 2
+		tolerance_heretic = 2
+	}
+	great_generals = {
+		leader_land_fire = 2
+		siege_ability = 0.1
+	}
+	grand_armee = {
+		 land_forcelimit_modifier = 0.2
+	}
+}
+
+
+HOL_ideas = {
+    start = {
+        navy_tradition = 1
+        naval_morale = 0.1
+    }
+    
+    bonus = {
+        naval_forcelimit_modifier = 0.50
+    }
+
+    trigger = {
+        tag = HOL
+    }
+    free = yes        #will be added at load.
+    
+    hol_swampy_land = {
+        defensiveness = 0.10
+        hostile_attrition = 1
+    }
+    hol_monding_rivieren = {
+         embargo_efficiency = 0.05
+         trade_efficiency = 0.05
+    }
+    hol_dutch_courage = {
+        land_morale = 0.1
+    }
+    hol_land_of_migrants = {
+        num_accepted_cultures = 1
+        promote_culture_cost = -0.25
+    }
+    hol_oostzeehandel = {
+         global_ship_cost = -0.1
+         merchants = 1
+    }
+    hol_amstelredam = {
+        inflation_reduction = 0.1
+        trade_efficiency = 0.05
+    }
+    hol_polders = {
+        development_cost = -0.1
+    }
+}
