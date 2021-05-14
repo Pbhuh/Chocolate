@@ -88,3 +88,10 @@
  FURTHER_AUSTRIA_ADJ: "Further Austrian"
  REFORMED_PRUSSIA: "Ducal Prussia"
  REFORMED_PRUSSIA_ADJ: "Ducal Prussian"
+ 
+ ### MONUMENTS
+ dannevirke: "Dannevirke"
+ hollandse_polders: "Hollandse Polders"
+ kaaba: "Kaaba"
+ fortress_of_luxemburg: "Fortress Luxembourg"
+ mosque_cordoba: "Mosque-Cathedral of Cordoba"

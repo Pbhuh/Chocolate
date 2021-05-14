@@ -1,0 +1,23 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_great_project_hollandse_polders"	
+		texturefile = "gfx//interface//great_projects//great_project_hollandse_polders_3.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_dannevirke"	
+		texturefile = "gfx//interface//great_projects//great_project_dannevirke.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_kaaba"	
+		texturefile = "gfx//interface//great_projects//great_project_kaaba.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_fortress_of_luxemburg"	
+		texturefile = "gfx//interface//great_projects//great_project_fortress_of_luxemburg.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_mosque_cordoba"	
+		texturefile = "gfx//interface//great_projects//great_project_mosque_cordoba.dds"
+	}
+}
