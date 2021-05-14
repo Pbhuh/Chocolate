@@ -19,6 +19,8 @@
  PROV5515:0 "Darmstadt"
  PROV5516:0 "Guise"
  PROV5517:0 "Châlons"
+ PROV5518:0 "Westfriesland"
+ PROV5519:0 "Betuwe"
  
  PROV_ADJ5500:0 "Drenthian" 
  PROV_ADJ5501:0 "Tecklenburgish" 
@@ -38,3 +40,5 @@
  PROV_ADJ5515:0 "Darmstadtian"
  PROV_ADJ5516:0 "Guisian"
  PROV_ADJ5517:0 "Châlonsian"
+ PROV_ADJ5518:0 "Westfrisian"
+ PROV_ADJ5519:0 "Betuwese"

@@ -363,13 +363,13 @@ orleans_area = {
 #	91 93 94 1866 5005
 #}
 
-holland_area = { #4
-	96 97 98 4383
-}
+#holland_area = { #4
+#	96 97 98 4383
+#}
 
-flanders_area = { #3
-	90 1865 4769
-}
+#flanders_area = { #3
+#	90 1865 4769
+#}
 
 #frisia_area = { #5
 #	99 100 1931 4381 4382 5500
@@ -3618,6 +3618,14 @@ frisia_area = { #5
 	100 1931 4382 
 }
 
+holland_area = { #4
+	96 97 98 4383 5518
+}
+
+flanders_area = { #3
+	90 1865 4769
+}
+
 brabant_area = { #3
 	color = { 118 193 153 }
 	92 95 1744 4770 
@@ -3657,7 +3665,7 @@ orleans_area = {
 }
 
 westphalia_area = { #3 (South Westphalia)
-	69 82 86 2972 5003
+	69 82 86 2972 5503
 }
 
 north_westphalia_area = { #4
@@ -3704,7 +3712,7 @@ three_leagues_area = {
 }
 
 gelre_area = {
-	99 4381 5500
+	99 4381 5500 5519
 }
 
 
