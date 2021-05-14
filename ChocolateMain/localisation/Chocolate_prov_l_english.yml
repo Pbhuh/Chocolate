@@ -21,6 +21,10 @@
  PROV5517:0 "Châlons"
  PROV5518:0 "Westfriesland"
  PROV5519:0 "Betuwe"
+ PROV5520:0 "Nordfriesland"
+ PROV5521:0 "Abenraa"
+ PROV5522:0 "Roskilde"
+ PROV5523:0 "Albret"
  
  PROV_ADJ5500:0 "Drenthian" 
  PROV_ADJ5501:0 "Tecklenburgish" 
@@ -42,3 +46,7 @@
  PROV_ADJ5517:0 "Châlonsian"
  PROV_ADJ5518:0 "Westfrisian"
  PROV_ADJ5519:0 "Betuwese"
+ PROV_ADJ5520:0 "Nordfrisian"
+ PROV_ADJ5521:0 "Abenraa"
+ PROV_ADJ5522:0 "Roskildian"
+ PROV_ADJ5523:0 "Albretian"
