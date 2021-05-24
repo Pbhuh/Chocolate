@@ -3,7 +3,7 @@
 add_core = SHL
 owner = SHL
 controller = SHL
-culture = danish
+culture = frisian
 religion = catholic
 hre = no
 base_tax = 2

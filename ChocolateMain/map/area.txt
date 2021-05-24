@@ -282,11 +282,11 @@ bahama_channel_area = {
 # France					 		   #
 ########################################
 
-brittany_area = { #5
-	color = { 118  99  151 }
-
-	169 170 171 172 4384
-}
+#brittany_area = { #5
+#	color = { 118  99  151 }
+#
+#	169 170 171 172 4384
+#}
 
 normandy_area = { #4
 	167 168 1879 4385
@@ -304,9 +304,9 @@ guyenne_area = { #4
 	194 198 4112 174
 }
 
-pyrenees_area = { #4
-	175 173 176 4694
-}
+#pyrenees_area = { #4
+#	175 173 176 4694
+#}
 
 languedoc_area = { #5
 	200 2753 4391 4695 196
@@ -326,9 +326,9 @@ massif_central_area = { #3
 	190 195 199 4697 4777
 }
 
-savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
-	203 204 205 4719
-}
+#savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
+#	203 204 205 4719
+#}
 
 lorraine_area = { #4
 	187 188 189 4766
@@ -592,9 +592,9 @@ jutland_area = { #4
 	15 1984 4142 4149
 }
 
-denmark_area = { #4 +Bornholm
-	12 14 1981 1983
-}
+#denmark_area = { #4 +Bornholm
+#	12 14 1981 1983
+#}
 
 skaneland_area = { #4
 	6  26 1982 4165
@@ -962,13 +962,13 @@ mittelmark_area = { #5
 	50 51 1759 4748 2993
 }
 
-vorpommern_area = { #4
-	47 2994 4745 1858 
-}
+#vorpommern_area = { #4
+#	47 2994 4745 1858 
+#}
 
-hinter_pommern_area = { #3
-	48 2995 4746
-}
+#hinter_pommern_area = { #3
+#	48 2995 4746
+#}
 
 tirol_area = { #5
 	73 110 1768 4710 4758
@@ -1036,17 +1036,17 @@ weser_area = { #4
 	54 55 1874 4771
 }
 
-holstein_area = { #3
-	13 1775 4141 
-}
+#holstein_area = { #3
+#	13 1775 4141
+#}
 
 lower_saxony_area = { #4
 	44 53 1857 4772
 }
 
-mecklenburg_area = { #5
-	45 46 2996 4749 4786
-}
+#mecklenburg_area = { #5
+#	45 46 2996 4749 4786
+#}
 
 ########################################
 # South Eastern Europe 				   #
@@ -3623,7 +3623,7 @@ holland_area = { #4
 }
 
 flanders_area = { #3
-	90 1865 4769
+	90 1865 4769 5525
 }
 
 brabant_area = { #3
@@ -3636,7 +3636,7 @@ north_brabant_area = { #REWORKED TO LIMBURG
 }
 
 switzerland_area = { #4
-	165 166 1869 1870 5511
+	165 166 1869 1870 5511 5527
 }
 
 romandie_area = { #3
@@ -3705,6 +3705,48 @@ champagne_area = { #3
 	181 186 4390 5514 5516 5517
 }
 
+holstein_area = { #3
+	13 1775 4141 5520 5521
+}
+
+denmark_area = { #4 +Bornholm
+	12 14 1981 1983 5522
+}
+
+pyrenees_area = { #4
+	175 173 176 4694 5523
+}
+
+brittany_area = { #5
+	color = { 118  99  151 }
+
+	169 170 171 172 4384 5526
+}
+
+mittelmark_area = { #5
+	50 51 1759 4748 4786
+}
+
+vorpommern_area = { #4
+	47 2994 4745 1858 2993 
+}
+
+hinter_pommern_area = { #3
+	48 2995 4746 5524
+}
+
+mecklenburg_area = { #5
+	45 46 2996 4749
+}
+
+inner_austria_area = { #4
+	128 132 1863 4759 5529
+}
+
+savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
+	203 204 205 4719 5528
+}
+
 #NEW
 
 three_leagues_area = { 
@@ -3717,7 +3759,11 @@ gelre_area = {
 
 
 
+#############################
 
+unused_area = { 
+	5530 5531 5532 5533 5534 5535 5536 5537 5538 5539 5540 5541 5542 5543 5544 5545 5546 5547 5548 5549 5550
+}
 
 #############################
 #Deprecated:
