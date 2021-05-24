@@ -3788,14 +3788,6 @@ orleans_area = {
 	184 179 4776 5508
 }
 
-westphalia_area = { #3 (South Westphalia)
-	69 82 86 2972 5503
-}
-
-north_westphalia_area = { #4
-	56 2973 4775 5501
-}
-
 thuringia_area = { #3
 	63 2965 4716 4743   
 }
@@ -3876,7 +3868,7 @@ picardy_area = { #4
 }
 
 westphalia_area = { #3 (South Westphalia)
-	82 2972 4775 5003
+	82 2972 4775 5503
 }
 
 north_westphalia_area = { #4

@@ -1,10 +1,18 @@
 ﻿l_english:
 
  #PROVINCES
- PROV4381:0 "Overijssel"
- PROV_ADJ4381:0 "Overijsselian"
+ PROV12:0 "Copenhagen" #Leon
+ PROV12_ADJ:0 "Copenhagener"
+ PROV170:0 "Brest" #Leon
+ PROV170_ADJ:0 "Brest"
  PROV188:0 "Metz"
  PROV188_ADJ:0 "Metzian"
+ PROV189:0 "Nancy"
+ PROV189_ADJ:0 "Nancian"
+ PROV204:0 "Grenoble"
+ PROV204_ADJ:0 "Grenoblian"
+ PROV4381:0 "Overijssel"
+ PROV_ADJ4381:0 "Overijsselian"
  PROV4770: "Den Bosch"
  PROV_ADJ4770: "Den Boschse"
  
