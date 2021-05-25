@@ -548,17 +548,17 @@ highlands_area = { #5
 	250 252 369 4110 4363
 }
 
-lowlands_area = { #5
-	248 249 251 4361 4362
-}
+#lowlands_area = { #5
+#	248 249 251 4361 4362
+#}
 
 wales_area = { #4
 	241 242 4366 4369
 }
 
-scottish_marches_area = { #4
-	246 247 244 4375
-}
+#scottish_marches_area = { #4
+#	246 247 244 4375
+#}
 
 yorkshire_area = { #4
 	245 4367 4368 4785
@@ -572,25 +572,25 @@ east_midlands_area = { #3
 	243 1861 4376
 }
 
-wessex_area = { #5
-	233 234 4130 4373 4374
-}
+#wessex_area = { #5
+#	233 234 4130 4373 4374
+#}
 
 home_counties_area = { #4
 	235 236 237 4371 
 }
 
-east_anglia_area = { #3
-	238 1860 4370
-}
+#east_anglia_area = { #3
+#	238 1860 4370
+#}
 
 ########################################
 # Scandinavia			 			   #
 ########################################
 
-jutland_area = { #4
-	15 1984 4142 4149
-}
+#jutland_area = { #4
+#	15 1984 4142 4149
+#}
 
 #denmark_area = { #4 +Bornholm
 #	12 14 1981 1983
@@ -600,9 +600,9 @@ skaneland_area = { #4
 	6  26 1982 4165
 }
 
-gotaland_area = { #3 Östra Götaland
-	2 3 25 4166
-}
+#gotaland_area = { #3 Östra Götaland
+#	2 3 25 4166
+#}
 
 vastra_gotaland_area = { #Västra Götaland #4
 	7 16 4163 4164
@@ -612,9 +612,9 @@ svealand_area = { #3
 	5 8 1985 
 }
 
-ostra_svealand_area = { #4
-	1 4 1930
-}
+#ostra_svealand_area = { #4
+#	1 4 1930
+#}
 
 norrland_area = { #4
 	9 11 18 4114
@@ -3732,7 +3732,8 @@ transvaal_area = { #4
 #CHOCOLATE - NEW/CHANGED AREAS
 #############################
 
-#CHANGED
+########
+#Low Countries
 
 wallonia_area = { #4
 	91 93 94 1866 5505
@@ -3759,6 +3760,8 @@ north_brabant_area = { #REWORKED TO LIMBURG
 	1742 2974 5502
 }
 
+########
+#France
 switzerland_area = { #4
 	165 166 1869 1870 5511 5527
 }
@@ -3786,6 +3789,59 @@ ile_de_france_area = { #4
 
 orleans_area = {
 	184 179 4776 5508
+}
+
+champagne_area = { #3
+	181 186 4390 5514 5516 5517
+}
+
+pyrenees_area = { #4
+	175 173 176 4694 5523
+}
+
+brittany_area = { #5
+	color = { 118  99  151 }
+
+	169 170 171 172 4384 5526
+}
+
+savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
+	203 204 205 4719 5528
+}
+
+picardy_area = { #4
+	87 88 89 1743 5504
+}
+
+########
+#Germany
+
+westphalia_area = { #3 (South Westphalia)
+	69 82 2972 5503
+}
+
+north_westphalia_area = { #4
+	56 86 2973 4775 5501
+}
+
+mittelmark_area = { #5
+	50 51 1759 4748 4786
+}
+
+vorpommern_area = { #4
+	47 2994 4745 1858 2993 
+}
+
+hinter_pommern_area = { #3
+	48 2995 4746 5524
+}
+
+mecklenburg_area = { #5
+	45 46 2996 4749
+}
+
+inner_austria_area = { #4
+	128 132 1863 4759 5529
 }
 
 thuringia_area = { #3
@@ -3817,64 +3873,49 @@ palatinate_area = { #3
 	77 1761 4767 78 4718 5515
 }
 
-champagne_area = { #3
-	181 186 4390 5514 5516 5517
+############
+#British Isles
+
+lowlands_area = { #5
+	248 249 251 4361 4362 5533
+}
+
+east_anglia_area = { #3
+	238 1860 4370 5530
+}
+
+scottish_marches_area = { #4
+	246 247 244 4375 5531
+}
+
+wessex_area = { #5
+	233 234 4130 4373 4374 5532
+}
+
+############
+#Scandinavia
+
+gotaland_area = { #3 Östra Götaland
+	2 3 4166 5536
+}
+
+ostra_svealand_area = { #4
+	1 4 5538 5539
+}
+
+jutland_area = { #4
+	15 1984 4142 4149 5534
 }
 
 holstein_area = { #3
-	13 1775 4141 5520 5521
+	13 1775 4141 5520 5521 5535
 }
 
 denmark_area = { #4 +Bornholm
 	12 14 1981 1983 5522
 }
 
-pyrenees_area = { #4
-	175 173 176 4694 5523
-}
-
-brittany_area = { #5
-	color = { 118  99  151 }
-
-	169 170 171 172 4384 5526
-}
-
-mittelmark_area = { #5
-	50 51 1759 4748 4786
-}
-
-vorpommern_area = { #4
-	47 2994 4745 1858 2993 
-}
-
-hinter_pommern_area = { #3
-	48 2995 4746 5524
-}
-
-mecklenburg_area = { #5
-	45 46 2996 4749
-}
-
-inner_austria_area = { #4
-	128 132 1863 4759 5529
-}
-
-savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
-	203 204 205 4719 5528
-}
-
-picardy_area = { #4
-	87 88 89 1743 5504
-}
-
-westphalia_area = { #3 (South Westphalia)
-	82 2972 4775 5503
-}
-
-north_westphalia_area = { #4
-	56 86 2973 69 5501
-}
-
+##############
 #NEW
 
 three_leagues_area = { 
@@ -3885,12 +3926,15 @@ gelre_area = {
 	99 4381 5500 5519
 }
 
+baltic_isles_area = {
+	1981 5537 25 1930
+}
 
 
 #############################
 
 unused_area = { 
-	5530 5531 5532 5533 5534 5535 5536 5537 5538 5539 5540 5541 5542 5543 5544 5545 5546 5547 5548 5549 5550
+	5540 5541 5542 5543 5544 5545 5546 5547 5548 5549 5550
 }
 
 #############################

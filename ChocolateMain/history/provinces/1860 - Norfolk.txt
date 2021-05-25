@@ -6,10 +6,10 @@ controller = ENG
 culture = english
 religion = catholic
 hre = no
-base_tax = 8
-base_production = 8
+base_tax = 6
+base_production = 6
 trade_goods = iron
-base_manpower = 4
+base_manpower = 3
 capital = "Norwich"
 is_city = yes
 add_core = ENG
@@ -34,7 +34,6 @@ discovered_by = eastern
 1585.1.1 = { religion = reformed }
 1645.12.17 = { revolt = { type = revolutionary_rebels size = 0 } controller = REB }
 1646.5.5 = { revolt = {} controller = ENG } # End of First English Civil War
-1700.1.1 = { capital = "Birmingham" }
 1707.5.12 = {
 	owner = GBR
 	controller = GBR

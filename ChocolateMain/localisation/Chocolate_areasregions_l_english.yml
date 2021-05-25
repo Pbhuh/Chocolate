@@ -9,6 +9,10 @@
  gelre_area_name:0 "Gelre"
  gelre_area_adj:0 "Gelderian"
  
+ baltic_isles_area: "Baltic Isles"
+ baltic_isles_area_name: "Baltic Isles"
+ baltic_isles_area: "Baltic Islander"
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"
@@ -29,3 +33,7 @@
  franconia_area:0 "Franconia"
  franconia_area_name:0 "Franconia"
  franconia_area_adj:0 "Franconian"
+ 
+ bourgogne_area:0 "Burgundy"
+ bourgogne_area_name:0 "Burgundy"
+ bourgogne_area_adj:0 "Burgundian"

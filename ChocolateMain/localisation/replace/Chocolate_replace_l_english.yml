@@ -1,6 +1,7 @@
 ﻿l_english:
 
  #PROVINCES
+ 
  PROV12:0 "Copenhagen" #Leon
  PROV12_ADJ:0 "Copenhagener"
  PROV170:0 "Brest" #Leon
@@ -11,10 +12,16 @@
  PROV189_ADJ:0 "Nancian"
  PROV204:0 "Grenoble"
  PROV204_ADJ:0 "Grenoblian"
+ PROV1775:0 "Kiel"
+ PROV_ADJ1775:0 "Kieler"
  PROV4381:0 "Overijssel"
  PROV_ADJ4381:0 "Overijsselian"
  PROV4770: "Den Bosch"
- PROV_ADJ4770: "Den Boschse"
+ PROV_ADJ4770: "Den Boschse" 
+ PROV4740:1 "Ticino"
+ PROV_ADJ4740:1 "Ticinoan"
+ PROV4741:1 "Halberstadt"
+ PROV_ADJ4741:1 "Halberstadter"
  
  #Culture Override
  west_slavic: "Central European"

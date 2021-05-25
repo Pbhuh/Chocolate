@@ -47,6 +47,7 @@ scandinavia_region = {
 		laponia_area
 		vastra_gotaland_area
 		ostra_svealand_area
+		baltic_isles_area	
 	}
 }
 

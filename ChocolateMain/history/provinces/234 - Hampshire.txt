@@ -1,15 +1,15 @@
-#234 - Hampshire + Wiltshire
+#234 - Hampshire
 
 owner = ENG
 controller = ENG
 culture = english
 religion = catholic
 hre = no
-base_tax = 6
-base_production = 6
+base_tax = 5
+base_production = 5
 trade_goods = fish
-base_manpower = 6
-capital = "Salisbury"
+base_manpower = 4
+capital = "Winchester"
 is_city = yes
 add_core = ENG
 #Salisbury and Winchester Cathedrals

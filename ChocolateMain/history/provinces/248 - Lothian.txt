@@ -1,14 +1,14 @@
-#248 - Lothian + Fife + Sterling
+#248 - Lothian
 
 owner = SCO
 controller = SCO
 culture = scottish
 religion = catholic
 hre = no
-base_tax = 12
-base_production = 12
+base_tax = 8
+base_production = 8
 trade_goods = cloth
-base_manpower = 8
+base_manpower = 5
 capital = "Edinburgh"
 is_city = yes
 add_core = SCO
