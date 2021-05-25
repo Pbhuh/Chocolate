@@ -4,7 +4,8 @@
 
  EFX_unite_austria_title: "Unite the Austrian Duchies"
  EFX_unite_austria_desc: "Changes your countries tag to Austria and is granted claims to all of Austria."
- 
+ CHO_form_belgium_title: "@BEL Form the Belgian Nation"
+ CHO_form_belgium_desc: "Without a unifying title, our realm is vulnerable to the depredations of our powerful neighbours. We have achieved a position of dominance in the former Roman province of Belgica and are now in a position to proclaim its restoration under our rule."
  #EVENTS
  
  EmperorFix_generic.1.t: "The Revolution" 
@@ -24,45 +25,7 @@
  EmperorFix_generic.4.desc: "The Nobles have become uneasy with our situation. They prefer a nearby Habsburg Ruler to take the Throne and defend their lands."
  EmperorFix_generic.4.a: "We must accept to their wishes." 
  EmperorFix_generic.4.b: "We have no concern about some random Nobles." 
- 
- #IDEAS
- #French Revolutionary and Other French Ideas
- chateux_loire_valley:0 "Châteaux of the Loire"
- chateux_loire_valley_desc:0 "The prestigious Chateaux was inspired by the renaissance."
- sun_king:0 "Roi Soleil"
- sun_king_desc:0 "King Louis XIV was known as the Sun King and was one of the first monarchs to create an absolute monarchy in the modern era."
- fra_enlightenment:0 "The French Enlightenment"
- fra_enlightenment_desc:0 "The French Enlightenment description"
- spread_the_revolution:0 "Spread The Revolution"
- spread_the_revolution_desc:0 "Spread The Revolution description"
- great_generals:0 "Great French Generals"
- great_generals_desc:0 "Great French Generals description"
- grand_armee:0 "Grande Armee"
- grand_armee_desc:0 "Grande Armee description"
- 
- FRA_Revolution_ideas:0 "Revolutionary French Ideas"
- FRA_Revolution_ideas_start:0 "French Revolutionary Traditions"
- 
- #Holland Ideas
- 
- HOL_ideas:0 "Hollandic Ideas"
- HOL_ideas_start:0 "Hollandic Traditions"
- HOL_ideas_bonus:0 "Hollandic Ambition"
- hol_polders:0 "Polders"
- hol_polders_desc:0 "Holland is highly susceptible to flooding and in the unsettled weather of the 11th - 14th centuries there were multiple floods leading to the creation of the Zuiderzee and also salting the soil of coastal areas. We now have the technology to reclaim land allowing more productive agriculture."
- hol_amstelredam:0 "Founding of Amstelredam"
- hol_amstelredam_desc:0 "On the River Amstel a Dam was built which would soon grow to be one of the largest cities in the Low Countries. Many migrants would flock to this new city of Amsterdam"
- hol_oostzeehandel:0 "Oostzeehandel"
- hol_oostzeehandel_desc:0 "The Baltic Sea was of vital importance to Holland. With the Trade in the Baltics, the Hollanders were able to get the Wood they needed to build their ships and cities and the Grain they needed to feed the People and their Precious Cattle."
- hol_land_of_migrants:0 "Het Land van Migranten"
- hol_land_of_migrants_desc:0 "Holland has throughout history been a safehaven for many groups of people. These migrants brought with them many inventions and knowledge. They helped Holland become the most important Region of the Netherlands and would propel the Netherlands to become a World Power."
- hol_swampy_land:0 "Marshes of Holland"
- hol_swampy_land_desc:0 "Much of Holland was covered in marshes and large amounts of peatbog. The land was hostile to anyone not familiar with it's surrounding allowing the Count of Holland to easily ambush many of his enemies."
- hol_monding_rivieren:0 "Rivierendelta"
- hol_monding_rivieren_desc:0 "Holland was located at the mouth of the River Delta of the Rhine, Scheldt and Meuse. These rivers would at times change course and were excellent for Trading as they allowed the cities further up the river to be connected to the North Sea. By exploiting this strategic location we can become very powerful."
- hol_dutch_courage:0 "Dutch Courage"
- hol_dutch_courage_desc:0 "Foreign soldiers often remark on the bravery of our troops. Whether their bravery is caused by rations of gin as the foreigners believe, or by our superlative training regimen, it is not clear."
- 
+
  #CULTURE
  
  arpitan: "Arpitan"
@@ -70,7 +33,7 @@
  rusyn: "Rusyn"
  red_rus: "Cherven" #Red Rus'
  markish: "Märkish"
- rhaeto_romance: "Rhaeto-Romance"
+ rhaeto_romance: "Romansch" #Rhaeto-Romance
  
  #BOOKMARKS
  PeaceWestphalia_BOOKMARK:0 "Peace of Westphalia"
@@ -95,3 +58,27 @@
  kaaba: "Kaaba"
  fortress_of_luxemburg: "Fortress Luxembourg"
  mosque_cordoba: "Mosque-Cathedral of Cordoba"
+ 
+ 
+ #Centers of Trade
+ natural_harbor:0 "Natural Harbor"
+ staple_port:0 "Anchorage"
+ entrepot:0 "Entrepot"
+ regional_port:0 "Regional Port"
+ world_port:0 "World Port"
+ natural_harbor_desc:0 "This province is a natural harbor well-suited for sheltering merchant ships. By constructing some local infrastructure, this location could become a center for coastal trade."
+ staple_port_desc:0 "This province has developed into a local anchorage for traders, with rudimentary infrastructure in place."
+ entrepot_desc:0 "This province is a significant local port and has thus developed a system of duties and regulatory personel to ensure effective import and export of goods."
+ regional_port_desc:0 "This city is a major regional port and many shipping crews stop over to buy and sell goods."
+ world_port_desc:0 "This city is without peer in global ports. Fleets flying flags from nations across the globe can be found at the docks; their crews, capital, and goods contributing to this commercial hive." 
+ 
+ crossroads:0 "Crossroads"
+ emporium:0 "Emporium"
+ market_town:0 "Market"
+ regional_market:0 "Regional Market"
+ world_trade_center:0 "World Trade Center"
+ crossroads_desc:0 "This province is a natural confluence of trade routes. By constructing some local infrastructure, this location could become a center for inland trade."
+ emporium_desc:0 "This province has developed into a common destination for traders to exchange their wares."
+ market_town_desc:0 "This province is a significant local market and has thus developed an established merchant community."
+ regional_market_desc:0 "This city is a major regional market and traders regulary frequent it to buy and sell goods."
+ world_trade_center_desc:0 "This city is without peer in global markets. Traders from far across the globe travel here to make their fortunes."
