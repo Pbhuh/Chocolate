@@ -5,9 +5,9 @@ capital = "Kassel"
 trade_goods = glass
 culture = hessian
 religion = catholic
-base_tax = 5 
-base_production = 5
-base_manpower = 3
+base_tax = 10 
+base_production = 10
+base_manpower = 6
 is_city = yes
 hre = yes
 discovered_by = eastern
@@ -17,7 +17,7 @@ discovered_by = ottoman
 
 
 1536.1.1 = { religion = protestant }
-1685.1.1 = { base_manpower = 2} # Reformed refugees find shelter in Kassel (-> Oberneustadt founded)
+1685.1.1 = { base_manpower = 4} # Reformed refugees find shelter in Kassel (-> Oberneustadt founded)
 1730.3.23 = { owner = SWE controller = SWE } # Friedrich I is nominally King in Sweden, even thogh he has little power there.
 1751.4.5 = { owner = HES controller = HES}
 1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved

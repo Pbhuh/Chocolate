@@ -7,10 +7,10 @@ is_city = yes
 culture = burgundian
 religion = catholic
 hre = no
-base_tax = 7
-base_production = 7
+base_tax = 14
+base_production = 14
 trade_goods = wine
-base_manpower = 6
+base_manpower = 12
 add_core = BUR
 #fort_15th = yes
 discovered_by = eastern
@@ -33,4 +33,4 @@ center_of_trade = 2
 1651.4.1 = { unrest = 4 } # An unstable peace is concluded
 1651.12.1 = { unrest = 7 } # Mazarin returns from exile, Condé sides with Spain, situation heats up again
 1652.10.21 = { unrest = 0 } # The King is allowed to enter Paris again, Mazarin leaves France for good. Second Fronde over.
-1773.1.1 = { base_tax = 11 base_production = 11 } # Turgot & the Economical Reforms
+1773.1.1 = { base_tax = 22 base_production = 22 } # Turgot & the Economical Reforms

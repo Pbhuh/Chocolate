@@ -7,10 +7,10 @@ is_city = yes
 culture = swabian
 religion = catholic
 hre = yes
-base_tax = 3 
-base_production = 3
+base_tax = 6 
+base_production = 6
 trade_goods = cloth
-base_manpower = 2
+base_manpower = 4
 add_core = MLH
 discovered_by = eastern
 discovered_by = western
@@ -22,7 +22,7 @@ discovered_by = ottoman
 1477.1.5 = { remove_core = BUR } # Charles the Bold dies, Alsace re-established
 1529.1.1 = { religion = reformed }
 1670.1.1 = { add_core = FRA } # Louis XIV lays claims through the Chambres de Réunion
-1746.1.1 = { base_production = 6 } # Koechlin Schmaltzer Dollfus & Cie
+1746.1.1 = { base_production = 12 } # Koechlin Schmaltzer Dollfus & Cie
 1789.1.3 = { # The Republic of Mulhouse joins France after an economic blockade
 	owner = FRA
 	controller = FRA

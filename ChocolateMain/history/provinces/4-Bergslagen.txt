@@ -6,10 +6,10 @@ controller = SWE
 culture = swedish
 religion = catholic
 hre = no
-base_tax = 2 
-base_production = 3
+base_tax = 4 
+base_production = 6
 trade_goods = iron
-base_manpower = 2
+base_manpower = 4
 capital = "Västerås"
 is_city = yes
 discovered_by = eastern
@@ -32,5 +32,5 @@ discovered_by = ottoman
 # 1520.3.6 = { owner = DAN controller = DAN } # The Council accept Christian II as King
 # 1521.5.20 = { owner = SWE controller = SWE } # Liberated by Gustav Eriksson Wasa
 1527.6.1 = { religion = protestant}
-1617.1.1 = { base_tax = 4 base_production = 4 } # Iron is king!
+1617.1.1 = { base_tax = 8 base_production = 8 } # Iron is king!
 

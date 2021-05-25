@@ -5,10 +5,10 @@ controller = NOV
 culture = novgorodian
 religion = orthodox
 hre = no
-base_tax = 7
-base_production = 7
+base_tax = 14
+base_production = 14
 trade_goods = fur
-base_manpower = 6
+base_manpower = 12
 capital = "Novgorod"
 is_city = yes
 fort_15th = yes #Novgorod Kremlin
@@ -30,5 +30,5 @@ center_of_trade = 2
 }
 1598.1.7 = { unrest = 5 } # "Time of troubles"
 1611.7.16 = { controller = SWE } # Occupied by Jakob de la Gardie
-1615.1.1 = { base_tax = 5 base_production = 5 } # Ingrian war
+1615.1.1 = { base_tax = 10 base_production = 10 } # Ingrian war
 1617.2.27 = { controller = RUS unrest = 0 } # Peace of Stolbova

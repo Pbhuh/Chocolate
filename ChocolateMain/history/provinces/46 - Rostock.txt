@@ -6,10 +6,10 @@ add_core = MKL
 culture = pommeranian
 religion = catholic
 hre = yes
-base_tax = 4 
-base_production = 4
+base_tax = 8 
+base_production = 8
 trade_goods = naval_supplies
-base_manpower = 2
+base_manpower = 4
 capital = "Rostock"
 is_city = yes
 

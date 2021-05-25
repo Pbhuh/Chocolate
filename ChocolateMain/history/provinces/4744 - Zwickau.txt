@@ -6,10 +6,10 @@ add_core = SAX
 culture = saxon
 religion = catholic
 hre = yes
-base_tax = 2
-base_production = 3
+base_tax = 4
+base_production = 6
 trade_goods = cloth
-base_manpower = 2
+base_manpower = 4
 capital = "Zwickau"
 is_city = yes
 

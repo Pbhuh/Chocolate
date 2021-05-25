@@ -6,10 +6,10 @@ add_core = BRA
 culture = markish
 religion = catholic
 hre = yes
-base_tax = 4
-base_production = 4
+base_tax = 8
+base_production = 8
 trade_goods = cloth
-base_manpower = 2
+base_manpower = 4
 capital = "Stendal"
 is_city = yes
 
@@ -30,8 +30,8 @@ discovered_by = ottoman
 	add_core = PRU
 	remove_core = BRA
 } # Friedrich III becomes king of Prussia
-1725.1.1 = { base_manpower = 4 }
-1750.1.1 = { base_manpower = 5 base_tax = 10 base_production = 10 }
+1725.1.1 = { base_manpower = 8 }
+1750.1.1 = { base_manpower = 10 base_tax = 20 base_production = 20 }
 1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved
 1806.11.1 = { controller = FRA } # Occupied by French troops
 1807.7.9 = {

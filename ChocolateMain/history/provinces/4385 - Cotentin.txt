@@ -7,10 +7,10 @@ is_city = yes
 culture = normand
 religion = catholic
 hre = no
-base_tax = 4
-base_production = 4
+base_tax = 8
+base_production = 8
 trade_goods = naval_supplies
-base_manpower = 2
+base_manpower = 4
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
@@ -32,4 +32,4 @@ center_of_trade = 1
 1633.1.1 = { unrest = 0 } 
 1639.1.1 = { unrest = 3 }
 1641.1.1 = { unrest = 0 }
-1786.1.1 = { base_tax = 5 base_production = 5 } # The Eden Agreement
+1786.1.1 = { base_tax = 10 base_production = 10 } # The Eden Agreement

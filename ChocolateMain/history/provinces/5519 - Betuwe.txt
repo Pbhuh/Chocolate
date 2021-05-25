@@ -7,10 +7,10 @@ is_city = yes
 culture = dutch
 religion = catholic
 hre = yes
-base_tax = 4 
-base_production = 4
+base_tax = 8 
+base_production = 8
 trade_goods = livestock
-base_manpower = 2
+base_manpower = 4
 add_core = GEL
 discovered_by = eastern
 discovered_by = western
@@ -53,8 +53,8 @@ discovered_by = ottoman
 1648.10.24 = { hre = no } # The Peace of Westphalia
 1672.5.20 = { controller = FRA } # France blitzes through the Lowlands in the Franco-Dutch War
 1678.8.10 = { controller = NED } # Peace of Nijmegen (Netherlands-France)
-1681.1.1 = { base_tax = 6 
-base_production = 6 } # Protestants expelled from France
+1681.1.1 = { base_tax = 12 
+base_production = 12 } # Protestants expelled from France
 1810.7.10 = {	
 	owner = FRA
 	controller = FRA

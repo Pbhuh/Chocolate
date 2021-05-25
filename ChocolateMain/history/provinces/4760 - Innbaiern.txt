@@ -5,10 +5,10 @@ controller = LBV
 add_core = LBV
 culture = bavarian
 religion = catholic
-base_tax = 3
-base_production = 3
+base_tax = 6
+base_production = 6
 trade_goods = wine
-base_manpower = 2
+base_manpower = 4
 capital	= "Braunau am Inn" 
 is_city = yes
 hre = yes
@@ -32,7 +32,7 @@ discovered_by = ottoman
 	controller = HAB
 } # Bavaria is conquered by the Emperor, is however later restored for the balance of power
 1714.9.7 = { owner = BAV controller = BAV }
-1743.1.1 = { base_tax = 4 base_production = 4 } # Economic crisis as effect of the Austrian succession war (e.g. Straubing bancrupt)
+1743.1.1 = { base_tax = 8 base_production = 8 } # Economic crisis as effect of the Austrian succession war (e.g. Straubing bancrupt)
 1779.1.1 = {
 	owner = HAB
 	controller = HAB

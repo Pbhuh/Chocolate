@@ -4,9 +4,9 @@ culture = hessian
 religion = catholic
 trade_goods = paper
 owner = FRN
-base_tax = 7
-base_production = 7
-base_manpower = 4
+base_tax = 14
+base_production = 14
+base_manpower = 8
 is_city = yes
 fort_15th = yes
 add_core = FRN
@@ -26,8 +26,8 @@ center_of_trade = 2
 	}
 }
 1556.4.19 = { religion = protestant }
-1685.1.1 = { base_tax = 10 
-base_production = 10} # Stock Exchange established in Frankfurt
+1685.1.1 = { base_tax = 20 
+base_production = 20} # Stock Exchange established in Frankfurt
 1792.10.1 = { controller = FRA } # Occupied by French troops
 1792.12.3 = { controller = FRN } # Prussian troops take control
 1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved

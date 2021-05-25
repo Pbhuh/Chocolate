@@ -6,9 +6,9 @@ culture = hannoverian
 religion = catholic
 trade_goods = cloth
 capital = "Meppen"
-base_tax = 3
-base_production = 3
-base_manpower = 1
+base_tax = 6
+base_production = 6
+base_manpower = 2
 is_city = yes
 hre = yes
 add_core = TEC
@@ -28,16 +28,16 @@ discovered_by = ottoman
 	controller = KOL
 	add_core = KOL
 }
-1643.1.1 = { base_manpower = 1 } # The 30 years war was hard on Münster. It is one of the two towns where the peace is negotiated. 1643-1648
+1643.1.1 = { base_manpower = 2 } # The 30 years war was hard on Münster. It is one of the two towns where the peace is negotiated. 1643-1648
 1650.1.1 = {
 	owner = MUN
 	controller = MUN
 	remove_core = KOL
 } # Münster's Bishop is no longer the Bishop of Köln
 1723.1.1 = {
- 	base_tax = 8 
-	base_production = 8
- 	base_manpower = 2
+ 	base_tax = 16 
+	base_production = 16
+ 	base_manpower = 4
  	owner = KOL
  	controller = KOL
  	add_core = KOL

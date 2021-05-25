@@ -7,10 +7,10 @@ is_city = yes
 culture = cosmopolitan_french
 religion = catholic 
 hre = no
-base_tax = 4
-base_production = 4
+base_tax = 8
+base_production = 8
 trade_goods = livestock
-base_manpower = 4
+base_manpower = 8
 add_core = FRA
 fort_15th = yes
 discovered_by = eastern
@@ -44,4 +44,4 @@ discovered_by = ottoman
 1686.1.17 = { religion = catholic } # Dragonnard campaign succesful: region reverts back to catholicism
 1689.1.1 = { unrest = 0 } # War of the Grand Alliance erupts: Louis XIV can't persue his religious policy anymore
 1715.1.1 = { fort_17th = no fort_18th = yes }
-1749.1.1 = { base_tax = 6 base_production = 6 } # Machault and the 5% tax
+1749.1.1 = { base_tax = 12 base_production = 12 } # Machault and the 5% tax

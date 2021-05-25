@@ -6,10 +6,10 @@ add_core = BRA
 culture = markish
 religion = catholic
 hre = yes
-base_tax = 3
-base_production = 3
+base_tax = 6
+base_production = 6
 trade_goods = wool
-base_manpower = 2
+base_manpower = 4
 capital = "Potsdam"
 is_city = yes
 
@@ -28,11 +28,11 @@ discovered_by = ottoman
 	controller = PRU
 	add_core = PRU
 	remove_core = BRA
-	base_tax = 8 
-	base_production = 8
-	base_manpower = 7
+	base_tax = 16 
+	base_production = 16
+	base_manpower = 14
 } # Friedrich III becomes king of Prussia
-1750.1.1 = { base_manpower = 8}
+1750.1.1 = { base_manpower = 16}
 1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved
 1806.10.27 = { controller = FRA }
 1807.7.9 = { controller = PRU } # The Second treaty of Tilsit

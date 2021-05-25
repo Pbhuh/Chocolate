@@ -7,9 +7,9 @@ religion = orthodox
 capital = "Athens"
 trade_goods = grain
 hre = no
-base_tax = 4 
-base_production = 4
-base_manpower = 3
+base_tax = 8 
+base_production = 8
+base_manpower = 6
 is_city = yes
 add_core = VEN
 add_core = ATH
@@ -32,7 +32,7 @@ center_of_trade = 1
 1620.1.1 = { unrest = 5 } # General discontent and occasional rebellions
 1640.1.1 = { unrest = 2 }
 1660.1.1 = { unrest = 0 }
-1690.1.1 = { base_tax = 3 base_production = 3 } #The Decentralizing Effect of the Provincial System
+1690.1.1 = { base_tax = 6 base_production = 6 } #The Decentralizing Effect of the Provincial System
 1750.1.1 = {
 	add_core = GRE 
 }

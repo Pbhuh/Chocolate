@@ -6,10 +6,10 @@ add_core = CAS
 culture = castillian
 religion = catholic
 hre = no
-base_tax = 3 
-base_production = 3
+base_tax = 6 
+base_production = 6
 trade_goods = gold #Almadén
-base_manpower = 3
+base_manpower = 6
 capital = "Ciudad Real" 
 is_city = yes
 

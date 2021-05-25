@@ -5,9 +5,9 @@ culture = hessian
 religion = catholic
 trade_goods = wine
 owner = PAL
-base_tax = 4
-base_production = 4
-base_manpower = 2
+base_tax = 8
+base_production = 8
+base_manpower = 4
 is_city = yes
 controller = PAL
 add_core = PAL
@@ -19,8 +19,8 @@ discovered_by = ottoman
 
 
 1546.4.19 = { religion = protestant } # #Friedrich II converts the coutnry to protestant
-1689.8.1 = { base_tax = 5 
-base_production = 5 controller = FRA } # French troops burn, pillage and destroy in the succession wars.
+1689.8.1 = { base_tax = 10 
+base_production = 10 controller = FRA } # French troops burn, pillage and destroy in the succession wars.
 1697.4.19 = { owner = PAL controller = PAL } # Peace of Rijswijk strengthens the catholics
 1777.12.30 = {
 	owner = BAV

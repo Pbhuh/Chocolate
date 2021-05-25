@@ -4,10 +4,10 @@ controller = UBV
 add_core = UBV
 culture = bavarian
 religion = catholic
-base_tax = 6 
-base_production = 5
+base_tax = 12 
+base_production = 10
 trade_goods = grain
-base_manpower = 4
+base_manpower = 8
 capital = "München"
 is_city = yes
 hre = yes
@@ -25,10 +25,10 @@ discovered_by = ottoman
 	add_core = BAV
 }
 
-1632.1.1 = { base_tax = 5 base_production = 5 } # Swedish troops ravage the countryside and extort 300.000$ from Munich. 
+1632.1.1 = { base_tax = 10 base_production = 10 } # Swedish troops ravage the countryside and extort 300.000$ from Munich. 
  # Plague kills large parts of the population
-1700.1.1 = { base_tax = 6 
-base_production = 6 } 
+1700.1.1 = { base_tax = 12 
+base_production = 12 } 
 1704.8.13 = { controller = HAB owner = HAB } # Bavaria is conquered by the Emperor, is however 10 years later restored for the balance of power
 1714.9.7 = { controller = BAV owner = BAV }
 1742.2.1 = { controller = HAB } # Austrian troops take Munich and Bavaria

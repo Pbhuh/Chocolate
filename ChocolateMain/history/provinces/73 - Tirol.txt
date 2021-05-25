@@ -6,10 +6,10 @@ controller = TIR
 add_core = TIR
 culture = austrian
 religion = catholic
-base_tax = 3
-base_production = 4
+base_tax = 6
+base_production = 8
 trade_goods = gold
-base_manpower = 2
+base_manpower = 4
 capital = "Innsbruck" 
 is_city = yes
 hre = yes
@@ -36,14 +36,14 @@ discovered_by = ottoman
 	}
 }
 1490.1.1 = { owner = HAB controller = HAB add_core = HAB } #nobles force sigismund to cede it to Maximilian I
-1511.6.23 = { base_manpower = 1 } # Landslibell - Tyrolean's only military duty is the defense of their homeland.
+1511.6.23 = { base_manpower = 2 } # Landslibell - Tyrolean's only military duty is the defense of their homeland.
 1525.3.1 = { unrest = 6 } # Peasant Revolts
 1525.9.1 = { unrest = 0 }
-1577.1.1 = { base_tax = 7 
-base_production = 7 } # Minting moves from Meran to Hall
-1602.1.1 = { base_tax = 8 
-base_production = 8 } # Maximilian's economic reforms
-1665.6.25 = { base_manpower = 1 } # base_manpower decreased as Landslibell is still in effect under foreign governance
+1577.1.1 = { base_tax = 14 
+base_production = 14 } # Minting moves from Meran to Hall
+1602.1.1 = { base_tax = 16 
+base_production = 16 } # Maximilian's economic reforms
+1665.6.25 = { base_manpower = 2 } # base_manpower decreased as Landslibell is still in effect under foreign governance
 1805.12.26 = {
 	owner = BAV
 	controller = BAV

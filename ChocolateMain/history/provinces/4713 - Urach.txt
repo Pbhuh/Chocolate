@@ -5,9 +5,9 @@ is_city = yes
 culture = swabian
 religion = catholic
 hre = yes
-base_tax = 3 
-base_production = 3
-base_manpower = 2
+base_tax = 6 
+base_production = 6
+base_manpower = 4
 trade_goods = grain
 add_core = WUR
 
@@ -32,8 +32,8 @@ discovered_by = ottoman
 1733.1.1 = { 
 	capital = "Stuttgart" 
 	unrest = 2  
-	base_tax = 5 
-	base_production = 5 
+	base_tax = 10 
+	base_production = 10 
 } # Karl Alexander becomes Duke of Würtemberg. He is a catholic with a Jewish advisor, which is very much resented by the protestant nobility.
 1737.3.12 = { unrest = 0 } # Death of the Duke, execution of the advisor after a set up process.
 1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved

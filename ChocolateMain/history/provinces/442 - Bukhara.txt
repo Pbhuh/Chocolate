@@ -7,9 +7,9 @@ religion = sunni
 capital = "Bukhara"
 trade_goods = salt
 hre = no
-base_tax = 5 
-base_production = 5
-base_manpower = 5
+base_tax = 10 
+base_production = 10
+base_manpower = 10
 fort_15th = yes
 is_city = yes
 add_core = TIM
@@ -30,7 +30,7 @@ discovered_by = indian
 }
 1501.1.1 = { controller = SHY } # Conquered by Muhammad Shaybani
 1502.1.1 = { owner = BUK add_core = BUK controller = BUK remove_core = TIM } # The Uzbek Shaybanids brings an end to the Timurid dynasty
-1533.1.1 = { base_tax = 7 } # Bukhara becomes capital
+1533.1.1 = { base_tax = 14 } # Bukhara becomes capital
 1673.1.1 = { discovered_by = ENG }
 1677.1.1 = { discovered_by = FRA }
 1707.5.12 = { discovered_by = GBR }

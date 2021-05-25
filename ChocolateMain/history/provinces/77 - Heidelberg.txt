@@ -5,9 +5,9 @@ culture = hessian
 religion = catholic
 trade_goods = wine
 owner = PAL
-base_tax = 5
-base_production = 4
-base_manpower = 4
+base_tax = 10
+base_production = 8
+base_manpower = 8
 fort_15th = yes
 is_city = yes
 controller = PAL
@@ -22,8 +22,8 @@ discovered_by = ottoman
 
 
 1546.4.19 = { religion = protestant } # #Friedrich II converts the coutnry to protestant
-1689.8.1 = { base_tax = 5 
-base_production = 5 controller = FRA } # French troops burn, pillage and destroy in the succession wars.
+1689.8.1 = { base_tax = 10 
+base_production = 10 controller = FRA } # French troops burn, pillage and destroy in the succession wars.
 1697.4.19 = { owner = PAL controller = PAL } # Peace of Rijswijk strengthens the catholics
 1720.1.1 = { # Karl Philip moves his court to Mannheim. Known artists like Mozart, Schiller, Goethe, are his guests.
 	capital = "Mannheim"

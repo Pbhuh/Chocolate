@@ -6,10 +6,10 @@ add_core = GOS
 culture = lower_saxon
 religion = catholic
 hre = yes
-base_tax = 5
-base_production = 5
+base_tax = 10
+base_production = 10
 trade_goods = iron #Rammelsberg
-base_manpower = 1
+base_manpower = 2
 capital = "Goslar"
 is_city = yes
 

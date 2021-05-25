@@ -7,10 +7,10 @@ add_core = CAT
 culture = catalan
 religion = catholic
 hre = no
-base_tax = 3
-base_production = 3
+base_tax = 6
+base_production = 6
 trade_goods = wool 
-base_manpower = 2
+base_manpower = 4
 capital = "Tàrrega" 
 is_city = yes 
 

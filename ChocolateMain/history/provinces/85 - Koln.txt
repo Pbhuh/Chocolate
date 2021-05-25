@@ -7,9 +7,9 @@ culture = hessian
 religion = catholic
 trade_goods = paper
 capital = "Köln"
-base_tax = 6 
-base_production = 6
-base_manpower = 3
+base_tax = 12 
+base_production = 12
+base_manpower = 6
 is_city = yes
 fort_15th = yes #Godesberg
 hre = yes
@@ -21,10 +21,10 @@ extra_cost = 16
 center_of_trade = 2
 
 1583.12.17 = { fort_15th = no }
-1638.1.1 = { base_tax = 10 
-base_production = 10 } # Köln manages to stay neutral in the 30 years war and prospers through weapon sales. 
-1716.1.1 = { base_tax = 12 
-base_production = 12 } # Farnia begins exporting "Eau de Cologne" 
+1638.1.1 = { base_tax = 20 
+base_production = 20 } # Köln manages to stay neutral in the 30 years war and prospers through weapon sales. 
+1716.1.1 = { base_tax = 24 
+base_production = 24 } # Farnia begins exporting "Eau de Cologne" 
 1798.1.1 = { controller = FRA }
 1801.2.9 = {
 	owner = FRA

@@ -7,10 +7,10 @@ is_city = yes
 culture = burgundian
 religion = catholic
 hre = yes
-base_tax = 3
-base_production = 3
+base_tax = 6
+base_production = 6
 trade_goods = grain
-base_manpower = 3
+base_manpower = 6
 add_core = VDN
 fort_15th = yes
 

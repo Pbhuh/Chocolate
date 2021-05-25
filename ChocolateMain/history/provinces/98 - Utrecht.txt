@@ -7,10 +7,10 @@ is_city = yes
 culture = dutch
 religion = catholic
 hre = yes
-base_tax = 5
-base_production = 5
+base_tax = 10
+base_production = 10
 trade_goods = cloth
-base_manpower = 2
+base_manpower = 4
 add_core = UTR
 fort_15th = yes
 discovered_by = eastern
@@ -36,8 +36,8 @@ discovered_by = ottoman
 1648.10.24 = { hre = no } # The Peace of Westphalia
 1672.5.25 = { controller = FRA } # France blitzes through the Lowlands in the Franco-Dutch War and even takes Utrecht!
 1678.8.10 = { controller = NED } # Peace of Nijmegen (France-Netherlands)
-1681.1.1 = { base_tax = 10 
-base_production = 10 } # Protestants expelled from France
+1681.1.1 = { base_tax = 20 
+base_production = 20 } # Protestants expelled from France
 1785.12.1 = { unrest = 7 } # Unrest in Utrecht
 1786.1.1 = { revolt = { type = revolutionary_rebels size = 2 } controller = REB } # 'The Patriots' take control of Utrecht
 1786.9.13 = { revolt = {} controller = NED } # With the help of 20,000 Prussians, the Dutch government regains control

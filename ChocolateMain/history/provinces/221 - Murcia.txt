@@ -6,10 +6,10 @@ add_core = CAS
 culture = andalucian
 religion = catholic 
 hre = no
-base_tax = 4
-base_production = 3 
+base_tax = 8
+base_production = 6 
 trade_goods = grain 
-base_manpower = 3
+base_manpower = 6
 capital = "Cartagena" 
 is_city = yes
 

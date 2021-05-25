@@ -8,10 +8,10 @@ capital = "Breda"
 culture = dutch
 religion = catholic
 hre = yes
-base_tax = 4
-base_production = 3
+base_tax = 8
+base_production = 6
 trade_goods = cloth
-base_manpower = 2
+base_manpower = 4
 
 discovered_by = eastern
 discovered_by = western
@@ -28,8 +28,8 @@ discovered_by = ottoman
 1648.10.24 = { hre = no } # The Peace of Westphalia
 1672.5.15 = { controller = FRA } # France blitzes through the Lowlands in the Franco-Dutch War
 1678.8.10 = { controller = NED } # Peace of Nijmegen (Netherlands-France)
-1681.1.1 = { base_tax = 7
-base_production = 7 } # Protestants expelled from France
+1681.1.1 = { base_tax = 14
+base_production = 14 } # Protestants expelled from France
 1747.9.18 = { controller = FRA } # French troops storm and take Bergen-op-Zoom
 1748.10.18 = { controller = NED } # Peace of Aachen
 1810.7.10 = {

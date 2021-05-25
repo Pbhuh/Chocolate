@@ -8,10 +8,10 @@ add_core = SWE
 culture = swedish
 religion = catholic
 hre = no
-base_tax = 4 
-base_production = 4
+base_tax = 8 
+base_production = 8
 trade_goods = wool
-base_manpower = 2
+base_manpower = 4
  # Visborg Castle
 capital = "Visby"
 is_city = yes

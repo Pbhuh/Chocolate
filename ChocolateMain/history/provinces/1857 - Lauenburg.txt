@@ -8,9 +8,9 @@ religion = catholic
 capital = "Lauenburg"
 trade_goods = salt
 hre = yes
-base_tax = 2 
-base_production = 2
-base_manpower = 1
+base_tax = 4 
+base_production = 4
+base_manpower = 2
 is_city = yes
 
 
@@ -22,7 +22,7 @@ discovered_by = ottoman
 
 
 1529.1.1 = { religion = protestant }
-1550.1.1 = { base_tax = 4 base_production = 4 }
+1550.1.1 = { base_tax = 8 base_production = 8 }
 1689.1.1 = {	
 	owner = BRU
 	controller = BRU

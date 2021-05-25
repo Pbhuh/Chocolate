@@ -7,10 +7,10 @@ is_city = yes
 culture = frisian
 religion = catholic
 hre = yes
-base_tax = 6
-base_production = 6
+base_tax = 12
+base_production = 12
 trade_goods = livestock 
-base_manpower = 2
+base_manpower = 4
 add_core = FRI
 discovered_by = western
 discovered_by = eastern
@@ -39,8 +39,8 @@ discovered_by = ottoman
 1577.2.12 = { unrest = 16 } # The 'Perpetual Edict' (Eeuwig Edict) is accepted by Don Juan
 1579.1.23 = { controller = NED unrest = 0 } # Union of Utrecht - Friesland joins
 1648.10.24 = { hre = no } # The Peace of Westphalia
-1681.1.1 = { base_tax = 9 
-base_production = 9 } # Protestants expelled from France
+1681.1.1 = { base_tax = 18 
+base_production = 18 } # Protestants expelled from France
 1810.7.10 = {	owner = FRA
 	controller = FRA
 	add_core = FRA

@@ -7,10 +7,10 @@ add_core = STE
 culture = pommeranian
 religion = catholic
 hre = yes
-base_tax = 4
-base_production = 3
+base_tax = 8
+base_production = 6
 trade_goods = cloth
-base_manpower = 1
+base_manpower = 2
 capital = "Prenzlau"
 is_city = yes
 

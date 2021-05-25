@@ -5,10 +5,10 @@ controller = RSO
 culture = russian
 religion = orthodox
 hre = no
-base_tax = 3
-base_production = 3
+base_tax = 6
+base_production = 6
 trade_goods = grain  
-base_manpower = 2
+base_manpower = 4
 capital = "Rostov"
 is_city = yes
 add_core = RSO
@@ -30,9 +30,9 @@ discovered_by = KAZ
 	remove_core = MOS
 	remove_core = RSO
 }
-1560.1.1 = { base_tax = 4 
-base_production = 4 } # Treasury reforms
+1560.1.1 = { base_tax = 8 
+base_production = 8 } # Treasury reforms
 1598.1.1 = { unrest = 5 } # "Time of troubles"
 1613.1.1 = { unrest = 0 } # Order returned, Romanov dynasty
-1711.1.1 = { base_tax = 7 base_production = 7 } # Governmental reforms and the absolutism
-1767.1.1 = { base_tax = 8 base_production = 8 } # Legislative reform
+1711.1.1 = { base_tax = 14 base_production = 14 } # Governmental reforms and the absolutism
+1767.1.1 = { base_tax = 16 base_production = 16 } # Legislative reform
