@@ -1,4 +1,4 @@
-# 4383 Ommeland - Groningen, Ommeland & Drenthe
+# 4383 Ommeland - Groningen & Ommelanden
 
 owner = FRI
 controller = FRI
@@ -12,6 +12,7 @@ base_production = 4
 base_manpower = 2
 trade_goods = cloth 
 add_core = FRI
+add_core = GRN
 discovered_by = western
 discovered_by = eastern
 discovered_by = muslim

@@ -84,3 +84,12 @@ union = {
 	start_date = 1648.1.1
 	end_date = 1700.1.1 #date of annexation?
 }
+
+
+#Burgundy Cambray
+vassal = {
+	first = WOL
+	second = KMI
+	start_date = 1439.1.1
+	end_date = 1477.1.5
+}
