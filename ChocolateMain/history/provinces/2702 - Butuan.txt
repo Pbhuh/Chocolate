@@ -14,7 +14,7 @@ owner = BTU
 controller = BTU
 add_core = BTU
 extra_cost = 8
-center_of_trade = 1
+center_of_trade = 2
 
 1450.1.1 = { religion = sunni }
 1521.3.31 = {

@@ -17,7 +17,7 @@ discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 16
-center_of_trade = 2
+center_of_trade = 3
 
 1482.8.1 = { controller = ENG }
 1483.3.1 = { controller = SCO }

@@ -18,7 +18,7 @@ discovered_by = ottoman
 discovered_by = indian
 fort_15th = yes
 extra_cost = 16
-center_of_trade = 2
+center_of_trade = 3
 
 1517.8.15 = { discovered_by = POR unrest = 6 } # Portuguese attack Zeila, occupy it, depart
 1528.1.1 = { unrest = 4 } # Portuguese attack Zeila

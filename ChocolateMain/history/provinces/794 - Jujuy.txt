@@ -18,7 +18,7 @@ base_tax = 6
 base_production = 6
 base_manpower = 2
 extra_cost = 8
-center_of_trade = 1
+center_of_trade = 2
 
 1533.8.29 = {	discovered_by = SPA }
 

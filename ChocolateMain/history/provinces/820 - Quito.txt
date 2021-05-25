@@ -14,7 +14,7 @@ base_production = 12
 base_manpower = 4
 add_core = QTO
 extra_cost = 8
-center_of_trade = 1
+center_of_trade = 2
 
 1487.1.1 = {
 	owner = INC

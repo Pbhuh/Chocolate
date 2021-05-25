@@ -15,7 +15,7 @@ add_core = KON
 discovered_by = central_african
 discovered_by = sub_saharan
 extra_cost = 16
-center_of_trade = 2
+center_of_trade = 3
 
 1483.1.1 = { discovered_by = POR } # Diogo Cão
 1560.1.1 = { capital = "São Salvador do Congo" } # ~1976, The name is changed to Mbanza Kongo again 

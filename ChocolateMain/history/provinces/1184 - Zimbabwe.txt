@@ -15,7 +15,7 @@ base_production = 4
 discovered_by = east_african
 discovered_by = central_african
 extra_cost = 8
-center_of_trade = 1
+center_of_trade = 2
 
 
 1513.1.1 = { discovered_by = POR } #Travels of Antonio Fernandes in hinterland of Sofala

@@ -15,7 +15,7 @@ base_production = 8
 discovered_by = sub_saharan
 fort_15th = yes
 extra_cost = 16
-center_of_trade = 2
+center_of_trade = 3
 
 1458.1.1 = { unrest = 5 } #Civil War for control of position of Mai
 1459.1.1 = { unrest = 6 } #Civil War won by Sefuwa clan

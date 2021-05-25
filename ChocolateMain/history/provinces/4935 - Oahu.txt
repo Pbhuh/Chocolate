@@ -14,7 +14,7 @@ base_production = 4
 base_manpower = 2
 discovered_by = polynesian_tech
 extra_cost = 10
-center_of_trade = 1
+center_of_trade = 2
 
 
 1555.1.1 = { discovered_by = SPA }

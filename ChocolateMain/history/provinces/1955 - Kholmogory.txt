@@ -20,7 +20,7 @@ discovered_by = QAS
 discovered_by = eastern
 discovered_by = western
 extra_cost = 16
-center_of_trade = 1
+center_of_trade = 2
 
 1478.1.15 = {
 	owner = MOS

@@ -15,7 +15,7 @@ base_production = 12
 base_manpower = 4
 add_core = MCA
 extra_cost = 8
-center_of_trade = 1
+center_of_trade = 2
 
 1538.9.6 = {
 	discovered_by = SPA

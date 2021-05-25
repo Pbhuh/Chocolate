@@ -18,7 +18,7 @@ discovered_by = ottoman
 discovered_by = indian
 discovered_by = chinese
 extra_cost = 8
-center_of_trade = 1
+center_of_trade = 2
 
 1405.1.1 = { discovered_by = chinese }
 1505.1.1 = { discovered_by = POR } # Francisco de Almeida

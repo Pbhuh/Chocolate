@@ -23,7 +23,7 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = western
 extra_cost = 8
-center_of_trade = 1
+center_of_trade = 2
 
 
 1501.1.1 = {
