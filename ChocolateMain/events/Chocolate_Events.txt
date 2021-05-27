@@ -1,9 +1,9 @@
-namespace = EmperorFix_generic
+namespace = Chocolate_generic
 
 country_event = { #French Revolutionary Ideas
-	id = EmperorFix_generic.1
-	title = EmperorFix_generic.1.t
-	desc = EmperorFix_generic.1.desc
+	id = Chocolate_generic.1
+	title = Chocolate_generic.1.t
+	desc = Chocolate_generic.1.desc
 	picture = BATTLE_eventPicture
 	
 	fire_only_once = yes
@@ -32,21 +32,21 @@ country_event = { #French Revolutionary Ideas
 	
 	option = {
 		ai_chance = { factor = 1 }
-		name = EmperorFix_generic.1.a
+		name = Chocolate_generic.1.a
 	}
 }
 
 country_event = { #Styrian Response to Hungarian-Austrian Union
-	id = EmperorFix_generic.2
-	title = EmperorFix_generic.2.t
-	desc = EmperorFix_generic.2.desc
+	id = Chocolate_generic.2
+	title = Chocolate_generic.2.t
+	desc = Chocolate_generic.2.desc
 	picture = BATTLE_eventPicture
 	
 	is_triggered_only = yes
 	fire_only_once = yes
 			
 	option = {
-		name = EmperorFix_generic.2.a
+		name = Chocolate_generic.2.a
 		ai_chance = { factor = 1 }
 		134 = { add_core = ROOT }
 		133 = { add_core = ROOT }
@@ -57,9 +57,9 @@ country_event = { #Styrian Response to Hungarian-Austrian Union
 }
 
 country_event = { #Ladislaus Becomes King
-	id = EmperorFix_generic.3
-	title = EmperorFix_generic.3.name
-	desc = EmperorFix_generic.3.desc
+	id = Chocolate_generic.3
+	title = Chocolate_generic.3.name
+	desc = Chocolate_generic.3.desc
 	picture = DEATH_OF_HEIR_eventPicture
 
 	major = yes
@@ -89,24 +89,24 @@ country_event = { #Ladislaus Becomes King
 	}
 	
 	option = { #Give up Austria
-		name = EmperorFix_generic.3.a
+		name = Chocolate_generic.3.a
 		ai_chance = { factor = 1 }
 		STY = { inherit = HAB }
 	}
 	option = { #Make Austria a Union
-		name = EmperorFix_generic.3.b	
+		name = Chocolate_generic.3.b	
 		ai_chance = { factor = 1 }
 		create_union = HAB
 		hidden_effect = {
-			STY = { country_event = { id = EmperorFix_generic.2 days = 1 } }
+			STY = { country_event = { id = Chocolate_generic.2 days = 1 } }
 		}
 	}
 }
 
 country_event = { #Nobles in Tirol force Maximilian to get on the throne
-	id = EmperorFix_generic.4
-	title = EmperorFix_generic.4.t
-	desc = EmperorFix_generic.4.desc
+	id = Chocolate_generic.4
+	title = Chocolate_generic.4.t
+	desc = Chocolate_generic.4.desc
 	picture = BATTLE_eventPicture
 	
 	fire_only_once = yes
@@ -125,7 +125,7 @@ country_event = { #Nobles in Tirol force Maximilian to get on the throne
 	}
 	
 	option = {
-		name = EmperorFix_generic.4.a
+		name = Chocolate_generic.4.a
 		ai_chance = { factor = 2 }
 		if = { limit = { STY = { exists = yes } }
 		STY = { inherit = ROOT }
@@ -136,7 +136,7 @@ country_event = { #Nobles in Tirol force Maximilian to get on the throne
 	}
 	
 	option = {
-		name = EmperorFix_generic.4.b
+		name = Chocolate_generic.4.b
 		ai_chance = { 
 			factor = 1 
 			modifier = {
@@ -151,17 +151,57 @@ country_event = { #Nobles in Tirol force Maximilian to get on the throne
 	}
 }
 
+
+country_event = { #Old Zürich War
+	id = Chocolate_generic.5
+	title = Chocolate_generic.5.t
+	desc = Chocolate_generic.5.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = SWI
+	}
+	
+	mean_time_to_happen = {
+		days = 30
+	}
+	
+	option = {
+		name = Chocolate_generic.5.a
+		ai_chance = { factor = 4 }
+		ZCH = { 
+			declare_war_with_cb = {
+				who = SWI
+				casus_belli = cb_border_war
+			}
+		}
+		GAU = { 
+			join_all_offensive_wars_of = ZCH
+		}
+	}
+	
+	option = {
+		name = Chocolate_generic.5.b
+		ai_chance = { 
+			factor = 1
+		}
+		
+	}
+}
+
 country_event = { #Startup Rename Styria
-	id = EmperorFix_generic.90
-	title = EmperorFix_generic.90.t
-	desc = EmperorFix_generic.90.desc
+	id = Chocolate_generic.90
+	title = Chocolate_generic.90.t
+	desc = Chocolate_generic.90.desc
 	picture = BATTLE_eventPicture
 	
 	hidden = yes
 	is_triggered_only = yes
 		
 	option = {
-		name = EmperorFix_generic.90.a
+		name = Chocolate_generic.90.a
 		ai_chance = { factor = 1 }
 		enable_hre_leagues = yes
 	}
@@ -170,9 +210,9 @@ country_event = { #Startup Rename Styria
 
 
 country_event = { #
-	id = EmperorFix_generic.91
-	title = EmperorFix_generic.91.t
-	desc = EmperorFix_generic.91.desc
+	id = Chocolate_generic.91
+	title = Chocolate_generic.91.t
+	desc = Chocolate_generic.91.desc
 	picture = BATTLE_eventPicture
 	
 	hidden = yes
@@ -189,7 +229,7 @@ country_event = { #
 	}
 		
 	option = {
-		name = EmperorFix_generic.91.a
+		name = Chocolate_generic.91.a
 		ai_chance = { factor = 1 }
 		HAB = { 
 			set_country_flag = use_paradox_missions

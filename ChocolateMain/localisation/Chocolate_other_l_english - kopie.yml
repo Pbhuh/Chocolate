@@ -1,0 +1,27 @@
+﻿l_english:
+ 
+ #EVENTS
+ 
+ Chocolate_generic.1.t: "The Revolution" 
+ Chocolate_generic.1.desc: "With the revolution in full swing we must change our traditions and ambitions and lead our nation to glory!"
+ Chocolate_generic.1.a: "For the People!" 
+ 
+ Chocolate_generic.2.t: "Treachery in Austria" 
+ Chocolate_generic.2.desc: "The Hungarians have made Ladislaus their King and have taken Austria."
+ Chocolate_generic.2.a: "We cannot allow this." 
+ 
+ Chocolate_generic.3.name: "Ladislaus Posthumus, Ruler of Hungary and Austria" 
+ Chocolate_generic.3.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well, but he was born after the death of his father. Through a string of lucky circumstances, we have once more been able to unify Hungary and Austria under a Habsburg Ruler. All is not well though, the Styrian Duke Frederick III has laid claim on most of the Austrian Lands."
+ Chocolate_generic.3.a: "We have no need of the Austrian Lands any longer." 
+ Chocolate_generic.3.b: "We won't surrender an Inch." 
+ 
+ Chocolate_generic.4.t: "Unrest amongst the Nobility" 
+ Chocolate_generic.4.desc: "The Nobles have become uneasy with our situation. They prefer a nearby Habsburg Ruler to take the Throne and defend their lands."
+ Chocolate_generic.4.a: "We must accept to their wishes." 
+ Chocolate_generic.4.b: "We have no concern about some random Nobles." 
+
+ Chocolate_generic.5.t: "Old Zürich War"
+ Chocolate_generic.5.desc: "The Old Zürich War was a war fought over the inheritance of the Counts of Toggenburg. The conflict has been raging since 1440 and it's time to finish the matter once and for all."
+ Chocolate_generic.5.t: "Force Zürich to submit."
+ Chocolate_generic.5.t: "We cannot afford to continue this war."
+ 

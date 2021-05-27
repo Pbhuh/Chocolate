@@ -6,26 +6,7 @@
  EFX_unite_austria_desc: "Changes your countries tag to Austria and is granted claims to all of Austria."
  CHO_form_belgium_title: "@BEL Form the Belgian Nation"
  CHO_form_belgium_desc: "Without a unifying title, our realm is vulnerable to the depredations of our powerful neighbours. We have achieved a position of dominance in the former Roman province of Belgica and are now in a position to proclaim its restoration under our rule."
- #EVENTS
  
- EmperorFix_generic.1.t: "The Revolution" 
- EmperorFix_generic.1.desc: "With the revolution in full swing we must change our traditions and ambitions and lead our nation to glory!"
- EmperorFix_generic.1.a: "For the People!" 
- 
- EmperorFix_generic.2.t: "Treachery in Austria" 
- EmperorFix_generic.2.desc: "The Hungarians have made Ladislaus their King and have taken Austria."
- EmperorFix_generic.2.a: "We cannot allow this." 
- 
- EmperorFix_generic.3.name: "Ladislaus Posthumus, Ruler of Hungary and Austria" 
- EmperorFix_generic.3.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well, but he was born after the death of his father. Through a string of lucky circumstances, we have once more been able to unify Hungary and Austria under a Habsburg Ruler. All is not well though, the Styrian Duke Frederick III has laid claim on most of the Austrian Lands."
- EmperorFix_generic.3.a: "We have no need of the Austrian Lands any longer." 
- EmperorFix_generic.3.b: "We won't surrender an Inch." 
- 
- EmperorFix_generic.4.t: "Unrest amongst the Nobility" 
- EmperorFix_generic.4.desc: "The Nobles have become uneasy with our situation. They prefer a nearby Habsburg Ruler to take the Throne and defend their lands."
- EmperorFix_generic.4.a: "We must accept to their wishes." 
- EmperorFix_generic.4.b: "We have no concern about some random Nobles." 
-
  #CULTURE
  
  arpitan: "Arpitan"
