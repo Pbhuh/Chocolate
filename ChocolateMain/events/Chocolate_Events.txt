@@ -165,7 +165,7 @@ country_event = { #Old Zürich War
 	}
 	
 	mean_time_to_happen = {
-		days = 30
+		months = 1
 	}
 	
 	option = {
@@ -174,12 +174,13 @@ country_event = { #Old Zürich War
 		ZCH = { 
 			declare_war_with_cb = {
 				who = SWI
-				casus_belli = cb_border_war
+				casus_belli = cb_annex
 			}
 		}
 		GAU = { 
 			join_all_offensive_wars_of = ZCH
 		}
+		set_country_flag = oldzurichwar_continued
 	}
 	
 	option = {
@@ -190,6 +191,136 @@ country_event = { #Old Zürich War
 		
 	}
 }
+
+country_event = { #Old Zürich War Forced Peace
+	id = Chocolate_generic.6
+	title = Chocolate_generic.6.t
+	desc = Chocolate_generic.6.desc
+	picture = BATTLE_eventPicture
+	
+	trigger = {
+		tag = SWI
+		war_with = ZCH
+		has_country_flag = oldzurichwar_continued
+		OR = {
+			AND = {
+				controls = 1869
+				war_exhaustion = 5
+			}
+			AND = {
+				war_exhaustion = 10
+				ZCH = { war_exhaustion = 10 }
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 2
+	}
+	
+	option = { #Peace out
+		name = Chocolate_generic.6.a
+		ai_chance = { factor = 4 }
+		white_peace = ZCH
+		vassalize = ZCH
+		add_prestige = -10
+	}
+	
+	option = { #Continue
+		name = Chocolate_generic.6.b
+		ai_chance = { 
+			factor = 1
+		}
+		add_war_exhaustion = 4
+	}
+}
+
+country_event = { #Select suitable Bishopric as Successor
+	id = Chocolate_generic.70
+	title = Chocolate_generic.70.t
+	desc = Chocolate_generic.70.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	#hidden = yes
+	
+	trigger = {
+		theocracy = yes
+		is_part_of_hre = yes
+	}
+	
+	immediate = {
+		random_known_country = { 
+			limit = {
+				theocracy = yes
+				is_part_of_hre = yes
+				total_development = ROOT
+				ROOT = {
+					has_opinion = {
+						who = PREV
+						value = 50
+					}
+				}
+			}
+			save_event_target_as = suitable_successor
+		}
+	}
+	
+	option = {
+		name = Chocolate_generic.70.b
+		ai_chance = { 
+			factor = 1
+		}
+		event_target:suitable_successor = {
+			add_prestige = 10
+		}
+	}
+}
+
+country_event = { #Form union with Other Bishoprics
+	id = Chocolate_generic.7
+	title = Chocolate_generic.7.t
+	desc = Chocolate_generic.7.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	trigger = {
+		theocracy = yes
+		is_part_of_hre = yes
+	}
+	
+	option = { #Select our current Heir as successor
+		name = Chocolate_generic.7.a
+		ai_chance = { 
+			factor = 4 
+			modifier = { 
+				factor = 0.1
+				NOT = {
+					heir_adm = 2 
+					heir_dip = 2
+					heir_mil = 2
+				}
+			}
+		}
+		white_peace = ZCH
+		vassalize = ZCH
+		add_prestige = -10
+	}
+	
+	option = { #Join union with suitable nation
+		name = Chocolate_generic.7.b
+		ai_chance = { 
+			factor = 1
+		}
+		event_target:suitable_succesor = { 
+			create_union = ROOT
+		}
+	}
+}
+
 
 country_event = { #Startup Rename Styria
 	id = Chocolate_generic.90

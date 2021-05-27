@@ -22,6 +22,6 @@
 
  Chocolate_generic.5.t: "Old Zürich War"
  Chocolate_generic.5.desc: "The Old Zürich War was a war fought over the inheritance of the Counts of Toggenburg. The conflict has been raging since 1440 and it's time to finish the matter once and for all."
- Chocolate_generic.5.t: "Force Zürich to submit."
- Chocolate_generic.5.t: "We cannot afford to continue this war."
+ Chocolate_generic.5.a: "Force Zürich to submit."
+ Chocolate_generic.5.b: "We cannot afford to continue this war."
  

@@ -28,7 +28,7 @@ capital = 72	# Freiburg
 	override_country_name = FURTHER_AUSTRIA
 }
 
-1444.1.1 = { #Technically 1446.1.1
+1444.11.11 = { #Technically 1446.1.1
 	monarch = {
 		name = "Albrecht VI"
 		dynasty = "von Habsburg"
@@ -36,4 +36,5 @@ capital = 72	# Freiburg
 		dip = 2
 		mil = 4
 	}
+	capital = 72	# Freiburg
 }
