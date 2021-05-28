@@ -311,6 +311,9 @@ country_event = { #Form union with Other Bishoprics
 		name = Chocolate_generic.7.b
 		trigger = {
 			has_saved_event_target = suitable_successor
+			NOT = {
+				government_rank = 2
+			}
 		}
 		ai_chance = { factor = 1 }
 		event_target:suitable_successor = { 
