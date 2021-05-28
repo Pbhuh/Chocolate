@@ -6930,7 +6930,7 @@ BRE_ideas = {
 	trigger = {
 		OR = {
 			tag = BRE
-			tag = VER
+			tag = BRM
 		}
 	}
 	

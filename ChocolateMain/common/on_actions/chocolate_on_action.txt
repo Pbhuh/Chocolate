@@ -79,10 +79,10 @@ on_war_won = {
 	if = {
 		limit = {
 			tag = SWI
-		}
-		has_won_war_against = {
-			who = ZCH
-			max_years_since = 1
+			has_won_war_against = {
+				who = ZCH
+				max_years_since = 1
+			}
 		}
 		clr_country_flag = oldzurichwar_continued
 	}
@@ -144,8 +144,21 @@ on_monarch_death = {
 		majapahit.8 # Majapahit pretenders
 	}
 	if = {
-		limit = { theocracy = yes is_part_of_hre = yes }
-		country_event = { id = Chocolate_generic.70 }
-		country_event = { id = Chocolate_generic.7 }
+		limit = { government = theocracy is_part_of_hre = yes NOT = { has_country_flag = CHO_avoid_spam } }
+		if = { 
+			limit = { is_lesser_in_union = yes }
+			country_event = { id = Chocolate_generic.70 }
+		}
+		else = {
+			country_event = { id = Chocolate_generic.7 }
+		}
+	}
+}
+
+
+# country : no heir in theocracy
+on_heir_needed_theocracy = {
+	if = { limit = { NOT = { has_country_flag = CHO_decide_on_bishop } is_lesser_in_union = no }
+	country_event = { id = theocracy.1 	}
 	}
 }

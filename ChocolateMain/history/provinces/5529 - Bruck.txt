@@ -1,4 +1,4 @@
-#5529 - BrÃ¼ck
+#5529 - Brück
 
 owner = STY
 controller = STY
@@ -10,7 +10,7 @@ base_tax = 4
 base_production = 4
 trade_goods = grain
 base_manpower = 4
-capital = "BrÃ¼ck" 
+capital = "Brück" 
 is_city = yes
 hre = yes
 discovered_by = KAZ

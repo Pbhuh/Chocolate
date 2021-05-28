@@ -235,62 +235,61 @@ country_event = { #Old Zürich War Forced Peace
 	}
 }
 
-country_event = { #Select suitable Bishopric as Successor
-	id = Chocolate_generic.70
-	title = Chocolate_generic.70.t
-	desc = Chocolate_generic.70.desc
-	picture = BATTLE_eventPicture
-	
-	fire_only_once = yes
-	is_triggered_only = yes
-	#hidden = yes
-	
-	trigger = {
-		theocracy = yes
-		is_part_of_hre = yes
-	}
-	
-	immediate = {
-		random_known_country = { 
-			limit = {
-				theocracy = yes
-				is_part_of_hre = yes
-				total_development = ROOT
-				ROOT = {
-					has_opinion = {
-						who = PREV
-						value = 50
-					}
-				}
-			}
-			save_event_target_as = suitable_successor
-		}
-	}
-	
-	option = {
-		name = Chocolate_generic.70.b
-		ai_chance = { 
-			factor = 1
-		}
-		event_target:suitable_successor = {
-			add_prestige = 10
-		}
-	}
-}
-
 country_event = { #Form union with Other Bishoprics
 	id = Chocolate_generic.7
 	title = Chocolate_generic.7.t
 	desc = Chocolate_generic.7.desc
 	picture = BATTLE_eventPicture
 	
-	fire_only_once = yes
 	is_triggered_only = yes
 	
 	trigger = {
-		theocracy = yes
+		government = theocracy
 		is_part_of_hre = yes
 	}
+	
+	immediate = {	
+		#hidden_effect = {
+			random_known_country = { 
+				limit = {
+					NOT = { tag = ROOT }
+					government = theocracy
+					is_part_of_hre = yes
+					total_development = ROOT
+					ROOT = {
+						has_opinion = {
+							who = PREV
+							value = 50
+						}
+					}
+				}
+				save_event_target_as = suitable_successor
+			}
+		set_country_flag = CHO_decide_on_bishop
+		clr_country_flag = CHO_avoid_spam
+		#}
+	}
+	
+	
+		#if = {
+		#limit = { is_lesser_in_union = yes }
+		#	set_country_flag = CHO_was_in_previous_union
+		#	OVERLORD = {
+		#		save_event_target_as = CHO_current_overlord
+		#	}
+		#	if = {
+		#		limit = {
+		#			has_opinion = {
+		#				who = event_target:CHO_current_overlord
+		#				value = 50
+		#			}
+		#		}
+		#		event_target:CHO_current_overlord = {
+		#			save_event_target_as = suitable_successor
+		#		}
+		#	}
+		#	grant_independence = yes
+		#}
 	
 	option = { #Select our current Heir as successor
 		name = Chocolate_generic.7.a
@@ -305,22 +304,162 @@ country_event = { #Form union with Other Bishoprics
 				}
 			}
 		}
-		white_peace = ZCH
-		vassalize = ZCH
-		add_prestige = -10
+		clr_country_flag = CHO_decide_on_bishop
 	}
 	
 	option = { #Join union with suitable nation
 		name = Chocolate_generic.7.b
-		ai_chance = { 
-			factor = 1
+		trigger = {
+			has_saved_event_target = suitable_successor
 		}
-		event_target:suitable_succesor = { 
+		ai_chance = { factor = 1 }
+		event_target:suitable_successor = { 
 			create_union = ROOT
 		}
+		clr_country_flag = CHO_decide_on_bishop
 	}
 }
 
+country_event = { #Reform Union
+	id = Chocolate_generic.70
+	title = Chocolate_generic.70.t
+	desc = Chocolate_generic.70.desc
+	picture = BATTLE_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		government = theocracy
+		is_part_of_hre = yes
+	}
+	
+	immediate = {
+		set_country_flag = CHO_decide_on_bishop
+		set_country_flag = CHO_avoid_spam
+		OVERLORD = {
+			save_event_target_as = CHO_current_overlord
+		}
+		grant_independence = yes
+	}
+	
+	option = { #Select our current Heir as successor
+		name = Chocolate_generic.70.a
+		ai_chance = { 
+			factor = 4
+		}
+		clr_country_flag = CHO_decide_on_bishop
+		country_event = {
+			id = Chocolate_generic.7
+		}
+	}
+	
+	option = { #Join union with previous union
+		name = Chocolate_generic.70.b
+		ai_chance = { 
+			factor = 1 
+			modifier = {
+				factor = 8
+				has_opinion = {
+					who = event_target:CHO_current_overlord
+					value = 50
+				}
+			}
+		}
+		event_target:CHO_current_overlord = { 
+			create_union = ROOT
+		}
+		clr_country_flag = CHO_decide_on_bishop
+	}
+}
+
+country_event = { #Move Brugge COT to Antwerp
+	id = Chocolate_generic.8
+	title = Chocolate_generic.8.t
+	desc = Chocolate_generic.8.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		owns = 90
+		is_year = 1475
+		NOT = { is_year = 1525 }
+	}
+	
+	mean_time_to_happen = {
+		months = 36
+	}
+	
+	option = { #Let it happen
+		name = Chocolate_generic.8.a
+		ai_chance = { factor = 10 }
+		90 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
+		1744 = { add_center_of_trade_level = 2 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 }
+		set_global_flag = CHO_brugge_antwerp_switch_happened
+	}
+	
+	option = { #Create a new canal
+		name = Chocolate_generic.8.b
+		ai_chance = { 
+			factor = 1
+			modifier = { 
+				factor = 20
+				treasury = 500
+				NOT = {
+					num_of_loans = 1
+				}
+			}
+		}
+		add_treasury = -1000
+	}
+}
+
+country_event = { #Move Antwerp COT to Amsterdam
+	id = Chocolate_generic.9
+	title = Chocolate_generic.9.t
+	desc = Chocolate_generic.9.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		owns = 1744
+		1744 = { 
+			devastation = 25
+			NOT = { controlled_by = ROOT }
+		}
+		current_age = age_of_reformation
+		has_global_flag = CHO_brugge_antwerp_switch_happened
+	}
+	
+	mean_time_to_happen = {
+		months = 36
+	}
+	
+	option = { #Let it happen
+		name = Chocolate_generic.9.a
+		ai_chance = { 
+			factor = 10
+		}
+		1744 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
+		97 = { add_center_of_trade_level = 3 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 }
+	}
+	
+	option = { #Restore Antwerp
+		name = Chocolate_generic.9.b
+		ai_chance = { 
+			factor = 1
+			modifier = { 
+				factor = 20
+				treasury = 500
+				NOT = {
+					num_of_loans = 1
+				}
+			}
+		}
+		add_treasury = -1000
+	}
+}
 
 country_event = { #Startup Rename Styria
 	id = Chocolate_generic.90

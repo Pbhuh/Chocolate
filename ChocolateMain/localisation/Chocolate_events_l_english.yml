@@ -25,3 +25,28 @@
  Chocolate_generic.5.a: "Force Zürich to submit."
  Chocolate_generic.5.b: "We cannot afford to continue this war."
  
+ Chocolate_generic.6.t: "The end of the Old Zürich War"
+ Chocolate_generic.6.desc: "Since conflict has been raging since 1440 and both sides are exhausted, it's time to put this matter to an end."
+ Chocolate_generic.6.a: "Find a suitable treaty"
+ Chocolate_generic.6.b: "Continue this war."
+ 
+ Chocolate_generic.7.t: "The Next Bishop"
+ Chocolate_generic.7.desc: "While we already have a successor to the bishopric, we can instead opt to elect a foreign bishop as our new bishop"
+ Chocolate_generic.7.a: "We shall keep our current heir as successor."
+ Chocolate_generic.7.b: "Join into a temporary union with the preferred bishop."
+ 
+ Chocolate_generic.70.t: "Renewal of the Union"
+ Chocolate_generic.70.desc: "With the death of the last bishop, our union has been broken. We must now decide whether or not we want to stay as a subject or go our own path."
+ Chocolate_generic.70.a: "We will go on our own."
+ Chocolate_generic.70.b: "We shall renew our Union."
+ 
+ Chocolate_generic.8.t: "The silting of the Zwin Estuary"
+ Chocolate_generic.8.desc: "The Zwin estuary has been the gateway for Brugge to the sea, however, recent natural events have made it silt up more and more. If we do not do something then Brugge will fall as the primary center of trade of the lowlands."
+ Chocolate_generic.8.a: "We cannot afford to spend money to keep the Zwin estuary from silting up."
+ Chocolate_generic.8.b: "We must dig a new canal to never have to deal with the issue again."
+ 
+ Chocolate_generic.9.t: "The Sacking of Antwerp"
+ Chocolate_generic.9.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. Our city has been devastated and merchants are fleeing."
+ Chocolate_generic.9.a: "There is nothing we can do."
+ Chocolate_generic.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
+ 

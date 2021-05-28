@@ -18,6 +18,7 @@ country_decisions = {
 			}
 		}
 		effect = {
+			restore_country_name = yes
 			change_tag = HAB
 			72 = { add_permanent_claim = HAB }
 			73 = { add_permanent_claim = HAB }
