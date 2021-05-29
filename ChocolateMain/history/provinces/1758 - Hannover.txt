@@ -23,7 +23,7 @@ discovered_by = ottoman
 
 
 1529.1.1 = { religion = protestant }
-1648.1.1 = { owner = LUN controller = LUN add_core = LUN remove_core = BRU }
+1648.1.1 = { owner = CLB controller = CLB add_core = CLB remove_core = BRU }
 1692.1.1 = {
 	owner = HAN
 	controller = HAN

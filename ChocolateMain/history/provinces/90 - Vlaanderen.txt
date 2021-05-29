@@ -23,10 +23,12 @@ center_of_trade = 4
 1477.1.5 = { owner = HAB controller = HAB add_core = HAB }
 1500.1.1 = {
 	add_center_of_trade_level = -2
+	add_base_tax = -4 add_base_production = -4 add_base_manpower = -2
 } #Golden Inlet becomes less useable
 1519.1.12 = { owner = SPA controller = SPA add_core = SPA remove_core = HAB } # Charles V gets total control over his Burgundian inheritance
 1548.6.26 = { hre = yes } # Flanders incorporated into the Holy Roman Empire
 1549.11.4 = { owner = NED controller = NED add_core = NED remove_core = SPA }
+1576.11.4 = { add_base_tax = -2 add_base_production = -2 add_base_manpower = -1 } #Protestants Flee North
 1600.7.2 = { controller = NED } # Maurice of Nassau beats the Spanish at Nieuwpoort, but has to retreat soon after
 1604.1.1 = { controller = SPA } # Spinola retakes Ostend and most of Flanders
 1648.1.30 = { remove_core = NED owner = SPA } # Peace of Münster/Westphalia

@@ -1,0 +1,22 @@
+
+CHO_calenberg_luneburg_inherit = {
+	#Burgundian succession stuff
+	if = {
+		limit = {
+			tag = LUN
+			is_year = 1600.1.1 #making sure it doesn't fire earlier
+			ai = yes
+			has_country_flag = CHO_inherit_by_Calenberg
+		}
+		CLB = { inherit = LUN }
+	}
+	else_if = {
+		limit = {
+			tag = LUN
+			is_year = 1600.1.1 #making sure it doesn't fire earlier
+			ai = no
+			has_country_flag = CHO_inherit_by_Calenberg
+		}
+		LUN = { inherit = CLB }
+	}
+}

@@ -24,6 +24,7 @@ discovered_by = ottoman
 	remove_core = BUR
 } # Charles the Bold dies and Gelre goes to the Habsburgs
 1543.9.7 = { owner = SPA controller = SPA add_core = SPA remove_core = HAB } # Charles V annexes Gelre
+1572.1.1 = { religion = reformed }
 1600.1.1 = { owner = NED controller = NED add_core = NED remove_core = SPA } # Conquered by Netherlands
 1648.1.30 = { hre = no } #Peace of Westphalia
 1797.12.26 = {

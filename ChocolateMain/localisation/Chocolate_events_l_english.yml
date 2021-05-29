@@ -50,3 +50,7 @@
  Chocolate_generic.9.a: "There is nothing we can do."
  Chocolate_generic.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
  
+ Chocolate_generic.10.t: "Franco-Spanish War"
+ Chocolate_generic.10.desc: "Since 1635 our nation has been at war with Spain. We have to make a decision whether we wanna keep fighting them or if we should just create a favorable peace treaty"
+ Chocolate_generic.10.a: "We must secure all our goals!"
+ Chocolate_generic.10.b: "Our armies are too exhausted and we must simply gain a favorable treaty."

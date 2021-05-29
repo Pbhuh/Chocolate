@@ -12,3 +12,7 @@ extra_vassal_fix_2 = {
 reduced_liberty = {
 	reduced_liberty_desire = 10
 }
+
+added_gov_capacity = {
+	governing_capacity_modifier = 0.1
+}

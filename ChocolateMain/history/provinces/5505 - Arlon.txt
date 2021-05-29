@@ -8,10 +8,10 @@ is_city = yes
 culture = wallonian
 religion = catholic 
 hre = yes
-base_tax = 10
-base_production = 10
+base_tax = 6
+base_production = 6
 trade_goods = iron
-base_manpower = 4
+base_manpower = 3
 add_core = LUX
 fort_15th = yes
 

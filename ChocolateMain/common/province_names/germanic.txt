@@ -127,7 +127,7 @@
 4729 = "Padua"
 4738 = "Triest"
 4739 = "Wälsch-Bergen"
-4740 = "Chum"
+#4740 = "Chum"
 4765 = "Mülhausen"
 4766 = "Wirten"
 4767 = "Zweibrücken"

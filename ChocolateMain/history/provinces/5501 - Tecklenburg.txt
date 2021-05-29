@@ -22,7 +22,16 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 
-1802.1.1 = {
+
+1631.1.1 = {
+	owner = NED
+	controller = NED
+	add_core = NED
+	capital = "Lingen"
+	set_local_autonomy = 50 #Netherlands didn't really own everything, was also more a Union with the Prince
+	religion = reformed
+}
+1702.1.1 = {
 	owner = PRU
 	controller = PRU
 	add_core = PRU

@@ -21,7 +21,7 @@ discovered_by = ottoman
 is_city = yes
 
 1631.10.15 = { controller = SWE }
-1635.1.16 = { controller = WBG }
+1635.1.16 = { controller = FLD }
 1803.4.27 = {
 	owner = NSA
 	controller = NSA

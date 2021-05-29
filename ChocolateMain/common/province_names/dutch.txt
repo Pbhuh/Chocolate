@@ -115,3 +115,4 @@
 
 92 = "Brussel"
 4770 = "Den Bosch"
+5501 = { "Lingen" "Lingen" }

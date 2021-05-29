@@ -24,6 +24,7 @@ discovered_by = ottoman
 	controller = BRU
 	add_core = BRU
 }
+1648.1.1 = { owner = CLB controller = CLB add_core = CLB remove_core = BRU }
 1692.1.1 = {
 	owner = HAN
 	controller = HAN
@@ -45,8 +46,8 @@ discovered_by = ottoman
 	add_core = WES
 	remove_core = PRU
 } # The Second Treaty of Tilsit, the kingdom of Westfalia
-1813.10.13 = 
-{	owner = HAN
+1813.10.13 = {
+	owner = HAN
 	controller = HAN
 	add_core = HAN
 	remove_core = WES

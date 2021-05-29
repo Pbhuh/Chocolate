@@ -22,7 +22,7 @@ discovered_by = ottoman
 
 
 1529.1.1 = { religion = protestant }
-1648.1.1 = { owner = LUN controller = LUN add_core = LUN remove_core = BRU }
+1648.1.1 = { owner = CLB controller = CLB add_core = CLB remove_core = BRU }
 1757.7.26 = { controller = FRA } # Battle of Hastenbeck, occupied by the French
 1757.11.5 = { controller = BRU } # Battle of Rossbach, the French are defeated by the Prussians
 1803.7.5 = { controller = FRA } # Occupied by French troops
