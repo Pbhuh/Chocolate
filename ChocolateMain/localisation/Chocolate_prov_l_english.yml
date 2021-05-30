@@ -41,6 +41,9 @@
  PROV5537:0 "Öland"
  PROV5538:0 "Södermanland"
  PROV5539:0 "Uppland"
+ PROV5540:0 "Channel Islands"
+ PROV5541:0 "Aosta"
+ PROV5542:0 "Schlochau"
  
  PROV_ADJ5500:0 "Drenthian" 
  PROV_ADJ5501:0 "Tecklenburgish" 
@@ -82,3 +85,6 @@
  PROV_ADJ5537:0 "Ölander"
  PROV_ADJ5538:0 "Södermanlander"
  PROV_ADJ5539:0 "Upplander"
+ PROV_ADJ5540:0 "Channel Islander"
+ PROV_ADJ5541:0 "Aostan"
+ PROV_ADJ5542:0 "Schlochauer"

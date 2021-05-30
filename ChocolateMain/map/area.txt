@@ -471,9 +471,9 @@ po_valley_area = { #3
 	109 4739 107
 }
 
-piedmont_area = { #4
-	103 1875 2981 4727
-}
+#piedmont_area = { #4
+#	103 1875 2981 4727
+#}
 
 tuscany_area = { #5
 	115 116 117 2978 2980
@@ -680,9 +680,9 @@ east_prussia_area = { #5
 	40 41 767 2958 42
 }
 
-west_prussia_area = { #3 (South West Prussia)
-	2997 43 1841
-}
+#west_prussia_area = { #3 (South West Prussia)
+#	2997 43 1841
+#}
 
 wielkopolska_area = { #5
    254 4526 255 2963
@@ -3780,7 +3780,7 @@ west_burgundy_area = { #CHANGED TO FRANCHE COMTE
 }
 
 normandy_area = { #4
-	167 168 1879 4385 5506
+	167 168 1879 4385 5506 5540
 }
 
 ile_de_france_area = { #4
@@ -3915,6 +3915,15 @@ denmark_area = { #4 +Bornholm
 	12 14 1981 1983 5522
 }
 
+piedmont_area = { #4
+	103 1875 2981 4727 5541
+}
+
+
+west_prussia_area = { #3 (South West Prussia)
+	2997 43 1841 5542
+}
+
 ##############
 #NEW
 
@@ -3929,7 +3938,6 @@ gelre_area = {
 baltic_isles_area = {
 	1981 5537 25 1930
 }
-
 
 #############################
 
