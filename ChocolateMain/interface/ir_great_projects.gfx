@@ -20,4 +20,8 @@ spriteTypes = {
 		name = "GFX_great_project_mosque_cordoba"	
 		texturefile = "gfx//interface//great_projects//great_project_mosque_cordoba.dds"
 	}
+	spriteType = {
+		name = "GFX_great_project_kronborg"	
+		texturefile = "gfx//interface//great_projects//great_project_kronborg.dds"
+	}
 }
