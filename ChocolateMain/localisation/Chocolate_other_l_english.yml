@@ -31,7 +31,9 @@
  FURTHER_AUSTRIA: "Further Austria"
  FURTHER_AUSTRIA_ADJ: "Further Austrian"
  REFORMED_PRUSSIA: "Ducal Prussia"
- REFORMED_PRUSSIA_ADJ: "Ducal Prussian"
+ REFORMED_PRUSSIA_ADJ: "Prussian"
+ UNITED_KINGDOM: "United Kingdom"
+ UNITED_KINGDOM_ADJ: "British"
  
  ### MONUMENTS
  dannevirke: "Dannevirke"

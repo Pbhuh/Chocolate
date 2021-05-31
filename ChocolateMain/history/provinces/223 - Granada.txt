@@ -6,8 +6,8 @@ add_core = GRA
 culture = andalucian
 religion = sunni
 hre = no
-base_tax = 12
-base_production = 12
+base_tax = 15
+base_production = 15
 trade_goods = salt
 base_manpower = 10
 capital = "Granada"
@@ -28,6 +28,9 @@ discovered_by = eastern
 	owner = SPA
 	add_core = SPA
 	remove_core = CAS
+	add_base_tax = -5
+	add_base_production = -5
+	add_base_manpower = -4
 } # King Fernando dies, Carlos inherits Aragon and becames co-regent of Castilla
 1568.12.25 = { unrest = 15 } # Sublevation of the morisques in the kingdom of Granada.
 1570.10.28 = {	unrest = 0

@@ -1,24 +1,36 @@
 #Chocolate Countries
 
-CMB = "countries/Cambrai.txt"
+#HRE
 FLD = "countries/Fulda.txt"
 GRZ = "countries/Gorizia.txt"
 HOY = "countries/Hoya.txt"
 JUL = "countries/Julich.txt"
-MTZ = "countries/Metz.txt"
-VDN = "countries/Verdun.txt"
 CNL = "countries/Carniola.txt"
 TEC = "countries/Tecklenburg.txt"
 BSL = "countries/Basel.txt"
 GAU = "countries/Breisgau.txt"
-BEL = "countries/Belgium.txt"
 ZND = "countries/Zenden.txt"
 GRN = "countries/Groningen.txt"
 KMI = "countries/Kammin.txt"
 ZCH = "countries/Zurich.txt"
 BRM = "countries/BremenBishop.txt"
-ABT = "countries/Albret.txt"
-DSS = "countries/SaintSava.txt"
+EGE = "countries/Eger.txt"
 #GTN = "countries/Gottingen.txt"
 #WLF = "countries/Wolfenbuttel.txt"
 
+#France
+CMB = "countries/Cambrai.txt"
+ABT = "countries/Albret.txt"
+MTZ = "countries/Metz.txt"
+VDN = "countries/Verdun.txt"
+
+#Balkans
+DSS = "countries/SaintSava.txt"
+
+#Iberia
+SEV = "countries/Sevilla.txt"
+CRD = "countries/Cordoba.txt"
+TLD = "countries/Toledo.txt" 
+
+#OTHER
+BEL = "countries/Belgium.txt"

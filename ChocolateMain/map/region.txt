@@ -190,6 +190,8 @@ iberia_region = {
 		galicia_area
 		baleares_area
 		extremadura_area
+		lisbon_area
+		douro_area
 	}
 }
 

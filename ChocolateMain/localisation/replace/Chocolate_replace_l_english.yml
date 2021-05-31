@@ -2,26 +2,32 @@
 
  #PROVINCES
  
- PROV12:0 "Copenhagen" #Leon
- PROV12_ADJ:0 "Copenhagener"
- PROV170:0 "Brest" #Leon
- PROV170_ADJ:0 "Brest"
- PROV188:0 "Metz"
- PROV188_ADJ:0 "Metzian"
- PROV189:0 "Nancy"
- PROV189_ADJ:0 "Nancian"
- PROV204:0 "Grenoble"
- PROV204_ADJ:0 "Grenoblian"
- PROV1775:0 "Kiel"
- PROV_ADJ1775:0 "Kieler"
- PROV4381:0 "Overijssel"
- PROV_ADJ4381:0 "Overijsselian"
- PROV4770: "Den Bosch"
- PROV_ADJ4770: "Den Boschse" 
+ PROV12:1 "Copenhagen"
+ PROV170:1 "Brest" #Leon
+ PROV188:1 "Metz"
+ PROV189:1 "Nancy"
+ PROV204:1 "Grenoble"
+ PROV210:1 "Pamplona"
+ PROV1775:1 "Kiel"
+ PROV4381:1 "Overijssel"
  PROV4740:1 "Ticino"
- PROV_ADJ4740:1 "Ticinoan"
  PROV4741:1 "Halberstadt"
+ PROV4770: "Den Bosch"
+ 
+ PROV_ADJ12:1 "Copenhagener"
+ PROV_ADJ170:1 "Brest"
+ PROV_ADJ188:1 "Metzian"
+ PROV_ADJ189:1 "Nancian"
+ PROV_ADJ204:1 "Grenoblian"
+ PROV_ADJ210:1 "Pamplonan"
+ PROV_ADJ1775:1 "Kieler"
+ PROV_ADJ4381:1 "Overijsselian"
+ PROV_ADJ4740:1 "Ticinoan"
  PROV_ADJ4741:1 "Halberstadter"
+ PROV_ADJ4770: "Den Boschse" 
+ 
+ #Countries
+ BRE: "Bremen-City"
  
  #Culture Override
  west_slavic: "Central European"

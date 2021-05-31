@@ -13,6 +13,14 @@
  baltic_isles_area_name: "Baltic Isles"
  baltic_isles_area_adj: "Baltic Islander"
  
+ douro_area: "Douro"
+ douro_area_name: "Douro"
+ douro_area_adj: "Douroan"
+ 
+ lisbon_area: "Lisbon"
+ lisbon_area_name: "Lisbon"
+ lisbon_area_adj: "Lisboan"
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"
