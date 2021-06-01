@@ -65,7 +65,6 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2587;1001;sea;1661;1511;1656;1510;1660;Odawa-Soto
 2576;2578;sea;1490;-1;-1;-1;-1;Mingan-Anticosti
 249;4121;sea;1284;-1;-1;-1;-1;Ayrshire-Ulster
-536;2100;sea;1340;4044;796;4050;793;Madurai-Vanni
 2803;502;sea;1522;-1;-1;-1;-1;Orinoco Delta-Trinidad
 500;499;sea;1522;-1;-1;-1;-1;St Vincent-St Lucia
 499;498;sea;1523;-1;-1;-1;-1;St Lucia-Martinique
@@ -113,4 +112,5 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 96;4383;sea;1269;-1;-1;-1;-1;Zeeland-DenHaag
 96;95;sea;1269;-1;-1;-1;-1;Zeeland-Breda
 3;5537;sea;1269;-1;-1;-1;-1;Kalmar-Oland
+1340;1341;canal;2100;-1;-1;-1;-1;palk_strait
 -1;-1;;-1;-1;-1;-1;-1;-1;
