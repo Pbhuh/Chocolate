@@ -1,3 +1,4 @@
+#written by Pieter
 namespace = Chocolate_generic
 
 country_event = { #French Revolutionary Ideas

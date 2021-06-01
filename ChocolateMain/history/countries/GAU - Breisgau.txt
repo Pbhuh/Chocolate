@@ -25,7 +25,6 @@ capital = 72	# Freiburg
 		dip = 2
 		mil = 1
 	}
-	override_country_name = FURTHER_AUSTRIA
 }
 
 1444.11.11 = { #Technically 1446.1.1
@@ -37,4 +36,6 @@ capital = 72	# Freiburg
 		mil = 4
 	}
 	capital = 72	# Freiburg
+	override_country_name = FURTHER_AUSTRIA
+	set_country_flag = CHO_albrecht_friedrich_brothers
 }

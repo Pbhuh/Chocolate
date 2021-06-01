@@ -1,3 +1,4 @@
+#written by Pieter
 namespace = Chocolate_war
 
 country_event = { #Old Zürich War

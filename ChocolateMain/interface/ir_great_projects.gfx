@@ -8,7 +8,7 @@ spriteTypes = {
 		name = "GFX_great_project_dannevirke"	
 		texturefile = "gfx//interface//great_projects//great_project_dannevirke.dds"
 	}
-	spriteType = {
+	spriteType = { #MADE BY AMYZONIS
 		name = "GFX_great_project_kaaba"	
 		texturefile = "gfx//interface//great_projects//great_project_kaaba.dds"
 	}

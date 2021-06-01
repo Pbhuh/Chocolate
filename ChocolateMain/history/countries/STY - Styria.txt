@@ -40,6 +40,7 @@ add_accepted_culture = slovene
 	clear_scripted_personalities = yes
 	add_ruler_personality = careful_personality
 	override_country_name = INNER_AUSTRIA
+	set_country_flag = CHO_albrecht_friedrich_brothers
 }
 
 1444.11.11 = {
