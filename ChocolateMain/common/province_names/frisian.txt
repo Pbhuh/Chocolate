@@ -4,9 +4,9 @@
 86 = "Múnster"
 96 = "Seelân"
 97 = "West-Fryslân"
-98 = "Utert"
+98 = { "Utert" "Utert" }
 99 = "Gelre"
-100 = "Fryslân"
+100 = { "Fryslân" "Ljouwert" }
 238 = "Eastsaksen"
 246 = "Noardumbrje"
 1742 = "Limburch"
@@ -15,7 +15,6 @@
 4142 = "East-Jutlân"
 4371 = "Sudsaksen"
 4381 = "Oerisel"
-4381 = "Oerisel"
-4382 = "Grins"
-4383 = "De Haach"
-4770 = "De Bosk"
+4382 = { "Grinslân" "Grins" }
+4383 = { "De Haach" "De Haach" }
+4770 = { "De Bosk" "De Bosk" }

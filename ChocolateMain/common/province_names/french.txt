@@ -282,7 +282,7 @@
 165 = "Berne"
 166 = "Waldstätten"
 181 = "Rethélois"
-189 = "Lorraine"
+189 = "Nancy"
 266 = "Prague"
 1742 = "Limbourg"
 1743 = "Cambrésis"

@@ -7,7 +7,7 @@
  Chocolate_generic.1.a: "For the People!" 
  
  Chocolate_generic.2.t: "Treachery in Austria" 
- Chocolate_generic.2.desc: "The Hungarians have made Ladislaus their King and have taken Austria."
+ Chocolate_generic.2.desc: "With our nephew Ladislaus Postumus elected as king in Hungary, he has taken Austria Proper with him. There is an eminent risk of these lands to fall to Hungary."
  Chocolate_generic.2.a: "We cannot allow this." 
  
  Chocolate_generic.3.name: "Ladislaus Posthumus, Ruler of Hungary and Austria" 
@@ -16,20 +16,10 @@
  Chocolate_generic.3.b: "We won't surrender an Inch." 
  
  Chocolate_generic.4.t: "Unrest amongst the Nobility" 
- Chocolate_generic.4.desc: "The Nobles have become uneasy with our situation. They prefer a nearby Habsburg Ruler to take the Throne and defend their lands."
- Chocolate_generic.4.a: "We must accept to their wishes." 
+ Chocolate_generic.4.desc: "The Nobles have become uneasy with our situation. They prefer a more capable ruler to take control. A nearby Habsburg Ruler could perhaps make a better ruler. He should take the Throne and defend the lands."
+ Chocolate_generic.4.a: "We must accept their wishes." 
  Chocolate_generic.4.b: "We have no concern about some random Nobles." 
 
- Chocolate_generic.5.t: "Old Zürich War"
- Chocolate_generic.5.desc: "The Old Zürich War was a war fought over the inheritance of the Counts of Toggenburg. The conflict has been raging since 1440 and it's time to finish the matter once and for all."
- Chocolate_generic.5.a: "Force Zürich to submit."
- Chocolate_generic.5.b: "We cannot afford to continue this war."
- 
- Chocolate_generic.6.t: "The end of the Old Zürich War"
- Chocolate_generic.6.desc: "Since conflict has been raging since 1440 and both sides are exhausted, it's time to put this matter to an end."
- Chocolate_generic.6.a: "Find a suitable treaty"
- Chocolate_generic.6.b: "Continue this war."
- 
  Chocolate_generic.7.t: "The Next Bishop"
  Chocolate_generic.7.desc: "While we already have a successor to the bishopric, we can instead opt to elect a foreign bishop as our new bishop"
  Chocolate_generic.7.a: "We shall keep our current heir as successor."
@@ -50,7 +40,37 @@
  Chocolate_generic.9.a: "There is nothing we can do."
  Chocolate_generic.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
  
- Chocolate_generic.10.t: "Franco-Spanish War"
- Chocolate_generic.10.desc: "Since 1635 our nation has been at war with Spain. We have to make a decision whether we wanna keep fighting them or if we should just create a favorable peace treaty"
- Chocolate_generic.10.a: "We must secure all our goals!"
- Chocolate_generic.10.b: "Our armies are too exhausted and we must simply gain a favorable treaty."
+ #
+ 
+ Chocolate_war.1.t: "Old Zürich War"
+ Chocolate_war.1.desc: "The Old Zürich War was a war fought over the inheritance of the Counts of Toggenburg. The conflict has been raging since 1440 and it's time to finish the matter once and for all."
+ Chocolate_war.1.a: "Force Zürich to submit."
+ Chocolate_war.1.b: "We cannot afford to continue this war."
+ 
+ Chocolate_war.2.t: "The end of the Old Zürich War"
+ Chocolate_war.2.desc: "Since conflict has been raging since 1440 and both sides are exhausted, it's time to put this matter to an end."
+ Chocolate_war.2.a: "Find a suitable treaty"
+ Chocolate_war.2.b: "Continue this war."
+ 
+ Chocolate_war.3.t: "Franco-Spanish War"
+ Chocolate_war.3.desc: "Since 1635 our nation has been at war with Spain. We have to make a decision whether we wanna keep fighting them or if we should just create a favorable peace treaty"
+ Chocolate_war.3.a: "We must secure all our goals!"
+ Chocolate_war.3.b: "Our armies are too exhausted and we must simply gain a favorable treaty."
+ 
+ Chocolate_war.4.t: "Treaty of the Pyrenees"
+ Chocolate_war.4.desc: "The Treaty of the Pyrenees was signed on 7 November 1659, and ended the 1635 to 1659 Franco-Spanish war. Negotiations were conducted on Pheasant Island, situated in the middle of the Bidasoa river on the border between the two countries, which has remained a French-Spanish condominium ever since. It was signed by Louis XIV of France and Philip IV of Spain, as well as their chief ministers, Cardinal Mazarin and Don Luis Méndez de Haro."
+ Chocolate_war.4.a: "Sign the Treaty"
+ Chocolate_war.4.b: "Continue the War!"
+ 
+ Chocolate_war.5.t: "Second Peace of Thorn"
+ Chocolate_war.5.desc: "The Second Peace of Thorn was a peace treaty signed in the Hanseatic city of Thorn on 19 October 1466 between the Polish king Casimir IV Jagiellon and the Teutonic Knights, which ended the Thirteen Years' War, the longest of Polish–Teutonic wars. The treaty was signed in the Artus Court and afterward a mass was held in the Gothic Franciscan Church of the Assumption of the Blessed Virgin Mary to celebrate the peace treaty."
+ Chocolate_war.5.a: "Sign the Treaty."
+ Chocolate_war.5.b: "Continue the War!"
+ 
+ Chocolate_war.6.t: "The Matter of the Teutons"
+ Chocolate_war.6.desc: "With the Second Peace of Thorn, we must now make a decision what to do with the remaining Teutons."
+ Chocolate_war.6.a: "Force them to become a March of us."
+ Chocolate_war.6.b: "Leave them be."
+ 
+ 
+ #Second Peace of Thorn (1466)

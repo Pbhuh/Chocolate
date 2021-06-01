@@ -20,7 +20,7 @@
 96 = "Zeeland"
 98 = "Utrecht"
 99 = "Gelre"
-100 = "Friesland"
+100 = { "Friesland" "Leeuwarden" }
 134 = "Wenen"
 168 = "Normandië"
 182 = "Vermandland"
@@ -116,3 +116,4 @@
 92 = "Brussel"
 4770 = "Den Bosch"
 5501 = { "Lingen" "Lingen" }
+4382 = { "Groningen" "Groningen" }

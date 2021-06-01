@@ -15,17 +15,18 @@
  red_rus: "Cherven" #Red Rus'
  markish: "Märkish"
  rhaeto_romance: "Romansch" #Rhaeto-Romance
+ kashubian: "Kashubian"
+ ingrian: "Ingrian"
+ gutnish: "Gutnish"
  
  #BOOKMARKS
  PeaceWestphalia_BOOKMARK:0 "Peace of Westphalia"
  PeaceWestphalia_BOOKMARK_DESC:0 "On the 24th of October 1648, the Thirty Years War was formally ended with multiple treaties being signed between the various nations involved. Now we stand upon a New Europe, with the Victors in a perfect position to expand and the Holy Roman Empire effectively being made a mere confederation."
  
  #OTHER
- 
  NOT_PEASANT_REPUBLIC: "Peasant Republics cannot become a Free City"
- HOLY_ROMAN_EMPIRE: "Holy Roman Empire"
- HOLY_ROMAN_EMPEROR: "Emperor"
- HOLY_ROMAN_EMPRESS: "Empress"
+ 
+ #RENAMES
  INNER_AUSTRIA: "Inner Austria"
  INNER_AUSTRIA_ADJ: "Inner Austrian"
  FURTHER_AUSTRIA: "Further Austria"
@@ -34,6 +35,8 @@
  REFORMED_PRUSSIA_ADJ: "Prussian"
  UNITED_KINGDOM: "United Kingdom"
  UNITED_KINGDOM_ADJ: "British"
+ PRUSSIAN_CONFEDERATION: "Prussian Confederation"
+ PRUSSIAN_CONFEDERATION_ADJ: "Prussian"
  
  ### MONUMENTS
  dannevirke: "Dannevirke"
@@ -43,6 +46,13 @@
  mosque_cordoba: "Mosque-Cathedral of Cordoba"
  kronborg: "Kronborg"
  
+ #GOVERNMENT NAMES
+ ABBEY: "Abbey" #Princely
+ ABBOT: "Abbot"
+ ABBESS: "Abbess"
+ HOLY_ROMAN_EMPIRE: "Holy Roman Empire"
+ HOLY_ROMAN_EMPEROR: "Emperor"
+ HOLY_ROMAN_EMPRESS: "Empress"
  
  #Centers of Trade
  natural_harbor:0 "Natural Harbor"

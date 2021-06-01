@@ -16,7 +16,7 @@ black_sea_area = {
 }
 
 baltic_area = {
-	1252 1253 1254 1255 1256 1257 1926 1927 1928
+	1252 1253 1254 1255 1256 1257 1926 1927 1928 5600
 }
 
 kattegat_area = { #Kattegat, Skagerrak, Sound and Belts
@@ -676,9 +676,9 @@ curonia_area = { #3
 	35 39 1935
 }
 
-east_prussia_area = { #5
-	40 41 767 2958 42
-}
+#east_prussia_area = { #5
+#	40 41 767 2958 42
+#}
 
 #west_prussia_area = { #3 (South West Prussia)
 #	2997 43 1841
@@ -3921,8 +3921,8 @@ piedmont_area = { #4
 	103 1875 2981 4727 5541
 }
 
-west_prussia_area = { #3 (South West Prussia)
-	2997 43 1841 5542
+west_prussia_area = { #3 (West Prussia)
+	42 1841 2958
 }
 
 #Iberia
@@ -3948,6 +3948,10 @@ alentejo_area = { #5
 	229 230 4150
 }
 
+east_prussia_area = { #5
+	40 41 5549 767 
+}
+
 ##############
 #NEW
 
@@ -3959,7 +3963,8 @@ gelre_area = {
 	99 4381 5500 5519
 }
 
-baltic_isles_area = {
+
+baltic_islands_area = {
 	1981 5537 25 1930
 }
 
@@ -3971,10 +3976,15 @@ lisbon_area = { #estremadura
 	227 4787 5547 
 }
 
+pomerelia_area = { 
+	43 2997 5542 5550 
+}
+
+
 #############################
 
 unused_area = { 
-	5549 5550 5551 5552 5553 5554 5555 5556 5557 5558 5559
+	5551 5552 5553 5554 5555 5556 5557 5558 5559
 	5560 5561 5562 5563 5564 5565 5566 5567 5568 5569
 	5570 5571 5572 5573 5574 5575 5576 5577 5578 5579
 	5580 5581 5582 5583 5584 5585 5586 5587 5588 5589
@@ -4035,10 +4045,6 @@ east_african_islands_area = {
 }
 
 arabian_sea_islands_area = {
-	 
-}
-
-baltic_islands_area = {
 	 
 }
 
@@ -4107,8 +4113,6 @@ central_doab_area = {
 }
 
 nepalese_area = { }
-
-pomerelia_area = { }
 
 sonora_y_sinaloa_area  = { }
 
