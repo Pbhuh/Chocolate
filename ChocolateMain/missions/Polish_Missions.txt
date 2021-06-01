@@ -70,7 +70,7 @@ poland_fix__slot_1 = {
      DNZ = {
       is_subject = no
       is_at_war = no
-      NOT = { total_development = 100 }
+      NOT = { total_development = 200 }
      }
     }
     country_event = { id = flavor_teu.3 }

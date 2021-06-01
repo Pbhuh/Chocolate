@@ -24,4 +24,12 @@ spriteTypes = {
 		name = "GFX_great_project_kronborg"	
 		texturefile = "gfx//interface//great_projects//great_project_kronborg.dds"
 	}
+	spriteType = {
+		name = "GFX_great_project_palk_strait"	
+		texturefile = "gfx//interface//great_projects//great_project_palk_strait.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_malbork_castle"	
+		texturefile = "gfx//interface//great_projects//great_project_malbork_castle.dds"
+	}
 }

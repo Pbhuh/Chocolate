@@ -34,11 +34,12 @@ CHO_FrederickIII_dies_first = {
 		if = {
 			limit = { has_heir = no }
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT change_tag = ROOT }
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT restore_country_name = yes change_tag = ROOT }
 		}
 		else = {
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT change_tag = ROOT }
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT restore_country_name = yes change_tag = ROOT }
 		}
 	}
 	else_if = {
@@ -60,6 +61,7 @@ CHO_FrederickIII_dies_first = {
 			}
 		}
 		else = {
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT change_tag = ROOT }
 		}
@@ -99,7 +101,7 @@ CHO_AlbrechtVI_dies_first = {
 				tag = GAU
 				has_country_flag = CHO_albrecht_friedrich_brothers
 				has_heir = no
-				ai = yes
+				ai = no
 		}
 		if = {
 			limit = {
