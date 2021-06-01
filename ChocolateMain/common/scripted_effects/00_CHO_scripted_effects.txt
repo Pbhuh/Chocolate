@@ -79,17 +79,14 @@ CHO_AlbrechtVI_dies_first = {
 				STY = { exists = yes }
 				has_heir = no
 			}
-			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT change_tag = ROOT }
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT }
 		}
 		else_if = {
 			limit = {
 				HAB = { exists = yes has_country_flag = CHO_albrecht_friedrich_brothers }
 				has_heir = no
 			}
-			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = FrederickIII }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit =  
-				set_ruler = FrederickIII
-			}
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT }
 		}
 		else = {
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
@@ -110,7 +107,7 @@ CHO_AlbrechtVI_dies_first = {
 				has_heir = no
 			}
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = FrederickIII }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit =  
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = STY change_tag = STY
 				set_ruler = FrederickIII
 			}
 		}
@@ -120,7 +117,7 @@ CHO_AlbrechtVI_dies_first = {
 				has_heir = no
 			}
 			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = FrederickIII }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit =  
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = HAB change_tag = HAB
 				set_ruler = FrederickIII
 			}
 		}
