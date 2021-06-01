@@ -31,6 +31,7 @@ capital = 72	# Freiburg
 	monarch = {
 		name = "Albrecht VI"
 		dynasty = "von Habsburg"
+		birth_date = 1418.12.18
 		adm = 2
 		dip = 2
 		mil = 4

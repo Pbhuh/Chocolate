@@ -92,4 +92,37 @@ country_decisions = {
 		}
 		ai_importance = 400 #
 	}
+	CHO_proclaim_UK = {
+		major = yes
+		potential = {
+			#bt_generic_can_form_potential_check = yes
+			NOT = { has_country_flag = proclaimed_UK }
+			tag = GBR
+		}
+		provinces_to_highlight = {
+			region = british_isles_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		allow = {
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			british_isles_region = { 
+				type = all
+				owned_by = ROOT
+			}
+			prestige = 25
+			current_age = age_of_revolutions
+		}
+		effect = {
+			add_accepted_culture = irish
+			override_country_name = UNITED_KINGDOM
+			add_prestige = 25
+			set_country_flag = proclaimed_UK
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400 #
+	}
 }

@@ -1237,6 +1237,7 @@ palk_strait = {
 
 	#can we build it?
 	build_trigger = {
+		has_global_flag = palk_strait_cyclone_happened 
 	}
 
 	#what to do when it's built
@@ -1251,10 +1252,12 @@ palk_strait = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
+		has_global_flag = palk_strait_cyclone_happened 
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
+		has_global_flag = palk_strait_cyclone_happened 
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?

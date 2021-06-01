@@ -6,7 +6,8 @@
  EFX_unite_austria_desc: "Changes your countries tag to Austria and is granted claims to all of Austria."
  CHO_form_belgium_title: "@BEL Form the Belgian Nation"
  CHO_form_belgium_desc: "Without a unifying title, our realm is vulnerable to the depredations of our powerful neighbours. We have achieved a position of dominance in the former Roman province of Belgica and are now in a position to proclaim its restoration under our rule."
- 
+ CHO_proclaim_UK_title: "@GBR Proclaim the United Kingdom"
+ CHO_proclaim_UK_desc: "With the three British Kingdoms under our control, it is time to Proclaim the United Kingdom of Great Britain and Ireland."
  #CULTURE
  
  arpitan: "Arpitan"
