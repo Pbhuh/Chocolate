@@ -142,13 +142,141 @@ country_event = { #Nobles in Tirol force Maximilian to get on the throne
 			factor = 1 
 			modifier = {
 				factor = 4
-				total_development = 60
+				total_development = 120
 			}
 		}
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = -30
 		}
+	}
+}
+
+country_event = { #Fribourg falls under Savoyard influence
+	id = Chocolate_generic.5
+	title = Chocolate_generic.5.t
+	desc = Chocolate_generic.5.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GAU
+		is_year = 1450
+		NOT = {
+			is_year = 1480
+			stability = 3
+		}
+		owns = 4721
+	}
+	
+	mean_time_to_happen = {
+		months = 36
+	}
+	
+	option = { #Sell Fribourg to Savoy
+		name = Chocolate_generic.5.a
+		ai_chance = { 
+			factor = 1
+			modifier = {
+				factor = 10
+				num_of_loans = 1
+			}
+			modifier = {
+				factor = 0
+				total_development = SAV
+			}
+		}
+		tooltip = { 
+		4721 = { cede_province = SAV }
+		}
+		hidden_effect = {
+			country_event = { id = Chocolate_generic.500 }
+		}
+	}
+	
+	option = { #Keep Fribourg
+		name = Chocolate_generic.5.b
+		ai_chance = { 
+			factor = 1
+		}
+		add_prestige = 10
+	}
+}
+
+
+country_event = { #Fribourg falls under Savoyard influence Response
+	id = Chocolate_generic.500
+	title = Chocolate_generic.500.t
+	desc = Chocolate_generic.500.desc
+	picture = BATTLE_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = SAV
+	}
+	
+	option = { #Sell Fribourg to Savoy
+		name = Chocolate_generic.500.a
+		ai_chance = { 
+			factor = 10
+			modifier = {
+				factor = 0
+				num_of_loans = 3
+			}
+		}
+		4721 = { cede_province = SAV }
+	}
+	
+	option = { 
+		name = Chocolate_generic.5.b
+		ai_chance = { 
+			factor = 1
+		}
+	}
+}
+
+country_event = { #Pledge Alligence to Poland
+	id = Chocolate_generic.6
+	title = Chocolate_generic.6.t
+	desc = Chocolate_generic.6.desc
+	picture = BATTLE_eventPicture
+		
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = TEU
+		has_country_flag = CHO_SubjectPol
+	}
+	
+	option = { #Renew Pledge
+		name = Chocolate_generic.6.a
+		ai_chance = { 
+			factor = 10
+			modifier = {
+				factor = 0	
+				OR = {
+					total_development = POL
+					army_size = POL
+				}
+			}
+		}
+		grant_independence = yes
+		POL = { create_march = TEU }
+		country_event = {
+			id = Chocolate_generic.6
+			days = 365
+		}
+	}
+	
+	option = { #Go our own way
+		name = Chocolate_generic.6.b
+		ai_chance = { 
+			factor = 1
+		}
+		TEU { grant_independence = yes }
+		set_country_flag = CHO_SubjectPol
 	}
 }
 
@@ -411,6 +539,141 @@ country_event = { #Move Antwerp COT to Amsterdam
 			}
 		}
 		add_treasury = -1000
+	}
+}
+
+country_event = { #Create Chocolate for Belgium
+	id = Chocolate_generic.10
+	title = Chocolate_generic.10.t
+	desc = Chocolate_generic.10.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			tag = BEL
+			primary_culture = flemish
+			primary_culture = wallonian
+		}
+		any_province = { 
+			trade_goods = cocoa
+			ROOT = {
+				has_discovered = PREV
+			}
+			trade_range = ROOT
+		}
+		owns = 92
+	}
+	
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.25
+			any_owned_province = {
+				trade_goods = cocoa
+			}
+		}
+	}
+	
+	option = { #Chocolate is being made in Brussels
+		name = Chocolate_generic.10.a
+		ai_chance = { 
+			factor = 10
+		}
+		add_treasury = -100
+		92 = {
+			change_trade_goods = cocoa
+			add_province_modifier = { 
+				name = CHO_belgian_chocolate
+				duration = -1 
+			}
+		}
+		
+	}
+	
+	option = { #We will keep our current tradegood
+		name = Chocolate_generic.10.b
+		ai_chance = {
+			factor = 0
+		}
+		add_prestige = -5
+	}
+}
+
+country_event = { #Create Chocolate for Switzerland
+	id = Chocolate_generic.11
+	title = Chocolate_generic.11.t
+	desc = Chocolate_generic.11.desc
+	picture = BATTLE_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			tag = SWI
+			primary_culture = swiss
+			AND = { 
+				primary_culture = arpitan
+				capital_scope = {
+					area = romandie_area
+				}
+			}
+			primary_culture = rhaeto_romance
+		}
+		any_province = { 
+			trade_goods = cocoa
+			ROOT = {
+				has_discovered = PREV
+			}
+			trade_range = ROOT
+		}
+		OR = {
+			romandie_area = {
+				owned_by = ROOT
+			}
+			switzerland_area = {
+				owned_by = ROOT
+			}
+			three_leagues_area = {
+				owned_by = ROOT
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.25
+			any_owned_province = {
+				trade_goods = cocoa
+			}
+		}
+	}
+	
+	option = { #Chocolate is being made in random owned province
+		name = Chocolate_generic.11.a
+		ai_chance = { 
+			factor = 10
+		}
+		add_treasury = -100
+		random_owned_province = {
+			limit = { OR = { area = romandie_area area = switzerland_area area = three_leagues_area } }
+			change_trade_goods = cocoa
+			add_province_modifier = { 
+				name = CHO_swiss_chocolate
+				duration = -1 
+			}
+		}
+		
+	}
+	
+	option = { #We will keep our current tradegood
+		name = Chocolate_generic.11.b
+		ai_chance = {
+			factor = 0
+		}
+		add_prestige = -5
 	}
 }
 

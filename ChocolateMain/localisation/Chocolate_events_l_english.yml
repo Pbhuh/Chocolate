@@ -20,6 +20,21 @@
  Chocolate_generic.4.a: "We must accept their wishes." 
  Chocolate_generic.4.b: "We have no concern about some random Nobles." 
 
+ Chocolate_generic.5.t: "The Sale of Fribourg" 
+ Chocolate_generic.5.desc: "Our influence over Fribourg is declining and the Savoyards are getting more and more influence over them. They might be willing to purchase the lands from us."
+ Chocolate_generic.5.a: "Offer to Sell Fribourg to Savoy" 
+ Chocolate_generic.5.b: "We don't need any more money." 
+
+ Chocolate_generic.500.t: "The Sale of Fribourg" 
+ Chocolate_generic.500.desc: "With the dwindling influence of Further Austria over Fribourg, they have opted to offer us to buy it instead."
+ Chocolate_generic.500.a: "We will purchase Fribourg" 
+ Chocolate_generic.500.b: "We see no need of this province" 
+
+ Chocolate_generic.6.t: "Oath of Allegiance to Poland" 
+ Chocolate_generic.6.desc: "Ever since the Second Peace of Thorn, the Polish kings demand we swear an Oath of Allegiance to the Polish King."
+ Chocolate_generic.6.a: "Repledge our Allegiance" 
+ Chocolate_generic.6.b: "It's time we no longer bow down to them." 
+
  Chocolate_generic.7.t: "The Next Bishop"
  Chocolate_generic.7.desc: "While we already have a successor to the bishopric, we can instead opt to elect a foreign bishop as our new bishop"
  Chocolate_generic.7.a: "We shall keep our current heir as successor."
@@ -39,6 +54,16 @@
  Chocolate_generic.9.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. Our city has been devastated and merchants are fleeing."
  Chocolate_generic.9.a: "There is nothing we can do."
  Chocolate_generic.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
+ 
+ Chocolate_generic.10.t: "Belgian Chocolate"
+ Chocolate_generic.10.desc: "Our merchants have recently come across a new fruit they named Cocoa, while it looks very unpleasant to eat. The merchants tell us that with the right ingredients, you can make a delicious sweet."
+ Chocolate_generic.10.a: "We must allow our citizens to produce this new delicacy."
+ Chocolate_generic.10.b: "We won't eat from this clearly poisonous fruit"
+ 
+ Chocolate_generic.11.t: "Swiss Chocolate"
+ Chocolate_generic.11.desc: "Our merchants have recently come across a new fruit they named Cocoa, while it looks very unpleasant to eat. The merchants tell us that with the right ingredients, you can make a delicious sweet."
+ Chocolate_generic.11.a: "We must allow our citizens to produce this new delicacy."
+ Chocolate_generic.11.b: "We won't eat from this clearly poisonous fruit"
  
  #
  

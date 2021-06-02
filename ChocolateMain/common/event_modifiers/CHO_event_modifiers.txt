@@ -16,3 +16,15 @@ reduced_liberty = {
 added_gov_capacity = {
 	governing_capacity_modifier = 0.1
 }
+
+#province
+
+CHO_belgian_chocolate = {
+	local_unrest = -10
+	trade_goods_size_modifier = 0.25
+}
+
+CHO_swiss_chocolate = {
+	local_unrest = -10
+	trade_goods_size_modifier = 0.25
+}

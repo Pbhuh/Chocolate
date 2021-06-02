@@ -47,6 +47,7 @@
  mosque_cordoba: "Mosque-Cathedral of Cordoba"
  kronborg: "Kronborg"
  malbork_castle: "Malbork Castle"
+ cathedral_kiev: "Saint Sophia Cathedral"
  
  #GOVERNMENT NAMES
  ABBEY: "Abbey" #Princely
@@ -55,6 +56,12 @@
  HOLY_ROMAN_EMPIRE: "Holy Roman Empire"
  HOLY_ROMAN_EMPEROR: "Emperor"
  HOLY_ROMAN_EMPRESS: "Empress"
+ 
+ #Modifiers
+ CHO_belgian_chocolate: "Belgian Chocolate"
+ desc_CHO_belgian_chocolate: "Belgian Chocolate"
+ CHO_swiss_chocolate: "Swiss Chocolate"
+ desc_CHO_swiss_chocolate: "Swiss Chocolate"
  
  #Centers of Trade
  natural_harbor:0 "Natural Harbor"

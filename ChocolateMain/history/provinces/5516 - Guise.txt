@@ -7,8 +7,8 @@ is_city = yes
 culture = cosmopolitan_french
 religion = catholic
 hre = no
-base_tax = 4
-base_production = 4
+base_tax = 3
+base_production = 3
 trade_goods = wine
 base_manpower = 2
 add_core = CHP
@@ -26,7 +26,6 @@ discovered_by = ottoman
 1563.3.19 = { unrest = 0 } # Temporary truce after the assassination of de Guise
 1588.12.1 = { unrest = 5 } # Henri de Guise assassinated at Blois, Ultra-Catholics into a frenzy
 1594.1.1 = { unrest = 0 } # 'Paris vaut bien une messe!', Henri converts to Catholicism
-1621.1.1 = { base_tax = 20 base_production = 20 } # Richelieu
 1636.8.30 = { controller = HAB } # Habsburg forces ravage North Eastern France
 1636.9.25 = { controller = FRA } # Bernhard of Saxe-Weimar defeats the invaders and gradually pushes them back
 1650.1.14 = { unrest = 7 } # Mazarin arrests the Princes Condé, Conti & Longueville, the beginning of the Second Fronde
@@ -34,4 +33,3 @@ discovered_by = ottoman
 1651.12.1 = { unrest = 7 } # Mazarin returns from exile, Condé sides with Spain, situation heats up again
 1652.2.15 = { revolt = { type = revolutionary_rebels size = 1 } controller = REB } # Charles of Lorraine marches towards Paris to team up with Condé, ravaging the Champagne
 1652.10.21 = { revolt = {} controller = FRA } # The King is allowed to enter Paris again, Mazarin leaves France for good. Second Fronde over.
-1773.1.1 = { base_tax = 22 base_production = 22 } # Turgot & the Economical Reforms

@@ -214,7 +214,8 @@ country_event = { #Second Peace of Thorn
 		}
 		42 = { cede_province = DNZ }
 		1841 = { cede_province = DNZ }
-		1859 = { cede_province = DNZ }
+		1859 = { cede_province = POL }
+		5550 = { cede_province = WOL } #a bit later, but seems fair
 		white_peace = DNZ
 		tooltip = {
 			POL = { create_march = TEU }
@@ -257,6 +258,14 @@ country_event = { #Poland Vassalizes Teutonic Order
 			}
 		}
 		create_march = TEU
+		TEU = {
+			set_country_flag = CHO_SubjectPol
+			country_event = {
+				id = Chocolate_generic.6
+				days = 365
+			}
+		}
+		
 	}
 	
 	option = { #Leave Teutonic Order be

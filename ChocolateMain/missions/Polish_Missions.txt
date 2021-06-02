@@ -7,32 +7,10 @@ poland_fix__slot_1 = {
 	}
 	has_country_shield = yes
 
-	fix_pol_polish_cavalry = {
-		icon = mission_conquer_5_states
-		required_missions = {  }
-		position = 1
-		completed_by = 1800.1.1
-
-		provinces_to_highlight = {
-			
-		}
-
-		trigger = { 
-			num_of_cavalry = 16
-		}
-
-		effect = { 
-			add_country_modifier = {
-				name = "fix_polish_cavalry"
-				duration = 7300
-			}
-		}
-	}
-
 	prussian_confederation_mission_pol = {
 		icon = mission_alliances
-		required_missions = { fix_pol_polish_cavalry }
-		position = 2
+		required_missions = { }
+		position = 1
 		completed_by = 1466.10.19
 
 		provinces_to_highlight = {
@@ -301,6 +279,29 @@ poland_fix__slot_2 = {
 		OR = { tag = POL was_tag = POL }
 	}
 	has_country_shield = yes
+
+	
+	fix_pol_polish_cavalry = {
+		icon = mission_conquer_5_states
+		required_missions = {  }
+		position = 1
+		completed_by = 1800.1.1
+
+		provinces_to_highlight = {
+			
+		}
+
+		trigger = { 
+			num_of_cavalry = 12
+		}
+
+		effect = { 
+			add_country_modifier = {
+				name = "fix_polish_cavalry"
+				duration = 7300
+			}
+		}
+	}
 
 	fix_pol_polish_moldova = {
 		icon = jageillonian_union
