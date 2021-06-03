@@ -58,9 +58,9 @@ country_event = {
 		}
 		if = {
 			limit = {
-				has_dlc = "Rights of Man" 
+				has_dlc = "Rights of Man"
 			}
-			hidden_effect = { add_ruler_personality = bold_fighter_personality }
+			hidden_effect = { add_ruler_personality_ancestor = { key = bold_fighter } }
 		}
 		define_heir = {
 			name = "Ladislaus Postumus"
@@ -71,6 +71,7 @@ country_event = {
 			mil = 2
 			block_disinherit = yes
 			birth_date = 1440.2.22
+			fixed = yes
 		}
 		if = { limit = { historical_friend_with = POL }
 			remove_historical_friend = POL
@@ -108,6 +109,15 @@ country_event = {
 			dip = 3
 			mil = 2
 			birth_date = 1440.2.22
+			fixed = yes
+		}
+		hidden_effect = {
+			define_ruler = {
+				ADM = 0
+				DIP = 0
+				MIL = 0
+				regency = yes
+			}
 		}
 		custom_tooltip = hun_ladislaus_postumus_warning_tooltip
 		hidden_effect = { set_country_flag = hun_ladislaus_postumus_heir }
@@ -146,6 +156,7 @@ country_event = {
 			mil = 6
 			claim = 50
 			birth_date = 1443.2.23
+			fixed = yes
 		}
 		hidden_effect = {
 			set_country_flag = hun_matyas_already_existed
@@ -158,9 +169,9 @@ country_event = {
 		}
 		if = {
 			limit = {
-				has_dlc = "Rights of Man" 
+				has_dlc = "Rights of Man"
 			}
-			hidden_effect = { add_ruler_personality = bold_fighter_personality }
+			hidden_effect = { add_ruler_personality_ancestor = { key = bold_fighter } }
 		}
 		add_estate_loyalty = {
 			estate = estate_nobles
@@ -233,6 +244,8 @@ country_event = {
 			}
 		}
 		name = flavor_hun.2.a
+		remove_historical_friend = HAB
+		HAB = { remove_historical_friend = HUN }
 		hidden_effect = { clr_country_flag = hun_ladislaus_postumus_heir }
 		define_heir = {
 			name = "Mátyás"
@@ -243,12 +256,13 @@ country_event = {
 			mil = 6
 			claim = 50
 			birth_date = 1443.2.23
+			fixed = yes
 		}
 		if = {
 			limit = {
-				has_dlc = "Rights of Man" 
+				has_dlc = "Rights of Man"
 			}
-			hidden_effect = { add_heir_personality = just_personality }
+			hidden_effect = { add_heir_personality_ancestor = { key = just } }
 		}
 		kill_ruler = yes
 		if = { 
@@ -410,12 +424,13 @@ country_event = {
 			mil = 6
 			claim = 50
 			birth_date = 1443.2.23
+			fixed = yes
 		}
 		if = {
 			limit = {
-				has_dlc = "Rights of Man" 
+				has_dlc = "Rights of Man"
 			}
-			hidden_effect = { add_heir_personality = just_personality }
+			hidden_effect = { add_heir_personality_ancestor = { key = just } }
 		}
 		if = { 
 			limit = { HAB = { vassal_of = STY } }
@@ -512,12 +527,13 @@ country_event = {
 			mil = 6
 			claim = 50
 			birth_date = 1443.2.23
+			fixed = yes
 		}
 		if = {
 			limit = {
-				has_dlc = "Rights of Man" 
+				has_dlc = "Rights of Man"
 			}
-			hidden_effect = { add_heir_personality = just_personality }
+			hidden_effect = { add_heir_personality_ancestor = { key = just } }
 		}
 		kill_ruler = yes
 		if = { 
