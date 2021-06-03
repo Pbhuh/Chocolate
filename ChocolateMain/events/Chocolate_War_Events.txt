@@ -262,7 +262,7 @@ country_event = { #Poland Vassalizes Teutonic Order
 			set_country_flag = CHO_SubjectPol
 			country_event = {
 				id = Chocolate_generic.6
-				days = 365
+				days = 3650
 			}
 		}
 		

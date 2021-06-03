@@ -188,6 +188,7 @@ country_event = {
 			}
 			DNZ = {
 				override_country_name = PRUSSIAN_CONFEDERATION
+				add_accepted_culture = kashubian
 				capital_scope = {
 					build_to_forcelimit = {
 						infantry = 0.6

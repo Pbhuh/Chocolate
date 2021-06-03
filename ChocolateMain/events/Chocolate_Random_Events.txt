@@ -158,6 +158,10 @@ country_event = { #Fribourg falls under Savoyard influence
 	desc = Chocolate_generic.5.desc
 	picture = BATTLE_eventPicture
 	
+	major = yes
+	major_trigger = {
+		tag = SAV
+	}
 	fire_only_once = yes
 	
 	trigger = {
@@ -165,7 +169,6 @@ country_event = { #Fribourg falls under Savoyard influence
 		is_year = 1450
 		NOT = {
 			is_year = 1480
-			stability = 3
 		}
 		owns = 4721
 	}
@@ -212,7 +215,10 @@ country_event = { #Fribourg falls under Savoyard influence Response
 	picture = BATTLE_eventPicture
 	
 	is_triggered_only = yes
-	
+	major = yes
+	major_trigger = {
+		owns = 4721
+	}
 	trigger = {
 		tag = SAV
 	}
@@ -226,7 +232,7 @@ country_event = { #Fribourg falls under Savoyard influence Response
 				num_of_loans = 3
 			}
 		}
-		4721 = { cede_province = SAV }
+		4721 = { cede_province = SAV remove_core = ROOT }
 	}
 	
 	option = { 
@@ -244,7 +250,10 @@ country_event = { #Pledge Alligence to Poland
 	picture = BATTLE_eventPicture
 		
 	is_triggered_only = yes
-	
+	major = yes
+	major_trigger = {
+		tag = POL
+	}
 	trigger = {
 		tag = TEU
 		has_country_flag = CHO_SubjectPol
@@ -266,7 +275,7 @@ country_event = { #Pledge Alligence to Poland
 		POL = { create_march = TEU }
 		country_event = {
 			id = Chocolate_generic.6
-			days = 365
+			days = 3650
 		}
 	}
 	
