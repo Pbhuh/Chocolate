@@ -63,6 +63,8 @@
  PROV5559:0 "UNUSED"
  
  PROV5600:0 "Gulf of Danzig"
+ PROV5601:0 "Great Sand Sea"
+ PROV5602:0 "Western Desert"
  
  PROV_ADJ5500:0 "Drenthian" 
  PROV_ADJ5501:0 "Tecklenburgish" 
