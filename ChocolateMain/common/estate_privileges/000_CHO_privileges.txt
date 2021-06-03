@@ -1,0 +1,260 @@
+#All scopes are country scope
+#All parameters are optional
+
+# estate_privilege = {
+# 	is_valid = { triggers }						#Conditions for whether it is possible for the country to have this privilege (it will not display on the list if they are false, and will be revoked if it has already been granted)
+# 	can_select = { triggers } 					#Conditions for whether the country is allowed to select the privilege (with conditions for why not displayed)
+# 	on_granted = { effects } 					#Effects executed immediately upon the privilege being taken
+# 	can_revoke = { triggers } 					#Conditions for whether the country can revoke the privilege
+# 	on_revoked = { effects } 					#Effects executed upon the privilege being revoked by the country
+# 	on_invalid = { effects } 					#Effects executed upon the privilege being removed due to invalidity (is_valid becomes false or the estate is removed)
+# 	penalties = { modifiers } 					#Negative modifiers granted while the privilege is active (creates different tooltip to benefits)
+# 	conditional_modifier = { 					#Modifier that are applied if the specified conditions are true.
+# 		trigger = { triggers }
+# 		modifier = { modifiers }
+# 		is_bad = yes/no							#Specifies whether the modifier should be listed as positive or negative in the tooltips.
+# 	}
+# 	modifier_by_land_ownership = { modifiers } 	#Multiplies the modifier by the % of land owned by the estate.
+# 	mechanics = { mechanics } 					#Special mechanics the privilege enables
+# 	cooldown_years = int 						#Time limit before which the privilege cannot be revoked
+# 	on_cooldown_expires = { effects }			#Effect executed once the specified cooldown_years timer has run down
+#	ai_will_do									#If above ESTATE_PRIVILEGE_GRANT_THRESHOLD define, AI will try to apply. If below ESTATE_PRIVILEGE_REVOKE_THRESHOLD, AI will try to revoke.
+# }
+
+estate_nobles_strong_duchies = {
+	icon = privilege_royal_authority
+	max_absolutism = -10
+	influence = 0.1
+	loyalty = 0.05
+	is_valid = {
+		OR = {
+			any_subject_country = {
+				is_march = yes
+			}
+			vassal = 1
+		}
+		NOT = { has_estate_privilege = estate_nobles_french_strong_duchies }
+		NOT = {
+			AND = {
+				tag = FRA
+				NOT = { has_estate_privilege = estate_nobles_strong_duchies }
+			}
+		}
+	}
+	can_select = {
+		if = {
+			limit = {
+				has_dlc = "Art of War"
+			}
+			custom_trigger_tooltip = {
+				tooltip = estate_nobles_strong_duchies_trigger_tooltip
+				calc_true_if = {
+					amount = 2
+					all_subject_country = {
+						OR = {
+							is_march = yes
+							is_vassal = yes
+						}
+					}
+				}
+			}
+		}
+		else = {
+			vassal = 2
+		}
+	}
+	on_granted = {
+		custom_tooltip = CHO_estates_weakened
+		hidden_effect = {
+			every_subject_country = { limit = { is_vassal = yes } 
+				add_country_modifier = { 
+					name = CHO_estate_privilege_vassal
+					duration = -1 
+				} 
+			} 
+		}
+	}
+	on_revoked = { 
+		custom_tooltip = CHO_estates_weakened_rem
+		hidden_effect = {
+		every_subject_country = { limit = { has_country_modifier = CHO_estate_privilege_vassal } 
+			remove_country_modifier = CHO_estate_privilege_vassal
+		}  
+		}
+	}
+	penalties = { 	
+		vassal_forcelimit_bonus = -0.3
+		vassal_income = -0.3
+		diplomatic_annexation_cost = 0.5
+	}
+	benefits = {
+		diplomatic_upkeep = 2
+		reduced_liberty_desire = 10
+	}
+	ai_will_do = {
+		factor = 1
+		modifier = { #will lose it via invalid sooner or later
+			factor = 10
+			has_estate_privilege = estate_nobles_strong_duchies
+		}
+	}
+}
+
+estate_nobles_french_strong_duchies = {
+	icon = privilege_french_strong_duchies
+	max_absolutism = -10
+	loyalty = 0.1
+	influence = 0.1
+	is_valid = {
+		OR = {
+			has_estate_privilege = estate_nobles_french_strong_duchies
+			AND = {
+				tag = FRA
+				NOT = { has_estate_privilege = estate_nobles_strong_duchies }
+			}
+		}
+		OR = {
+			any_subject_country = {
+				is_march = yes
+			}
+			vassal = 1
+		}
+	}
+	can_select = {
+		if = {
+			limit = {
+				has_dlc = "Art of War"
+			}
+			custom_trigger_tooltip = {
+				tooltip = estate_nobles_strong_duchies_trigger_tooltip
+				calc_true_if = {
+					amount = 2
+					all_subject_country = {
+						OR = {
+							is_march = yes
+							is_vassal = yes
+						}
+					}
+				}
+			}
+		}
+		else = {
+			vassal = 2
+		}
+	}
+	on_granted = {
+		custom_tooltip = CHO_estates_weakened
+		hidden_effect = {
+			every_subject_country = { limit = { is_vassal = yes } 
+				add_country_modifier = { 
+					name = CHO_estate_privilege_vassal
+					duration = -1 
+				} 
+			} 
+		}
+	}
+	on_revoked = { 
+		custom_tooltip = CHO_estates_weakened_rem
+		hidden_effect = {
+		every_subject_country = { limit = { has_country_modifier = CHO_estate_privilege_vassal } 
+			remove_country_modifier = CHO_estate_privilege_vassal
+		}  
+		}
+	}
+	penalties = {
+		vassal_forcelimit_bonus = -0.3
+		vassal_income = -0.3
+		diplomatic_annexation_cost = 0.5
+	}
+	benefits = {
+		diplomatic_upkeep = 4
+		reduced_liberty_desire_on_same_continent = 10
+	}
+	ai_will_do = {
+		factor = 1
+		modifier = { #will lose it via invalid sooner or later
+			factor = 10
+			has_estate_privilege = estate_nobles_french_strong_duchies
+		}
+	}
+}
+
+
+estate_nobles_silesian_strong_duchies = {
+	icon = privilege_royal_authority
+	max_absolutism = -10
+	loyalty = 0.1
+	influence = 0.1
+	is_valid = {
+		OR = {
+			has_estate_privilege = estate_nobles_silesian_strong_duchies
+			AND = {
+				tag = BOH
+				NOT = { has_estate_privilege = estate_nobles_strong_duchies }
+			}
+		}
+		OR = {
+			any_subject_country = {
+				is_march = yes
+			}
+			vassal = 1
+		}
+	}
+	can_select = {
+		if = {
+			limit = {
+				has_dlc = "Art of War"
+			}
+			custom_trigger_tooltip = {
+				tooltip = estate_nobles_strong_duchies_trigger_tooltip
+				calc_true_if = {
+					amount = 2
+					all_subject_country = {
+						OR = {
+							is_march = yes
+							is_vassal = yes
+						}
+					}
+				}
+			}
+		}
+		else = {
+			vassal = 2
+		}
+	}
+	on_granted = {
+		custom_tooltip = CHO_estates_weakened
+		hidden_effect = {
+			every_subject_country = { limit = { is_vassal = yes } 
+				add_country_modifier = { 
+					name = CHO_estate_privilege_vassal
+					duration = -1 
+				} 
+			} 
+		}
+	}
+	on_revoked = { 
+		custom_tooltip = CHO_estates_weakened_rem
+		hidden_effect = {
+		every_subject_country = { limit = { has_country_modifier = CHO_estate_privilege_vassal } 
+			remove_country_modifier = CHO_estate_privilege_vassal
+		}  
+		}
+	}
+	penalties = {
+		vassal_forcelimit_bonus = -0.3
+		vassal_income = -0.3
+	 	diplomatic_annexation_cost = 0.5
+	}
+	benefits = {
+		diplomatic_upkeep = 3
+		reduced_liberty_desire_on_same_continent = 10
+	}
+	ai_will_do = {
+		factor = 1
+		modifier = { #will lose it via invalid sooner or later
+			factor = 10
+			has_estate_privilege = estate_nobles_french_strong_duchies
+		}
+	}
+}

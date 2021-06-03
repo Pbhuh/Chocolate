@@ -16,6 +16,9 @@ reduced_liberty = {
 added_gov_capacity = {
 	governing_capacity_modifier = 0.1
 }
+CHO_estate_privilege_vassal = {
+	land_forcelimit_modifier = -0.25
+}
 
 #province
 

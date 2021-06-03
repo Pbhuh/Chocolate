@@ -62,6 +62,13 @@
  desc_CHO_belgian_chocolate: "Belgian Chocolate"
  CHO_swiss_chocolate: "Swiss Chocolate"
  desc_CHO_swiss_chocolate: "Swiss Chocolate"
+ CHO_estate_privilege_vassal: "Strong Ducal Vassal"
+ desc_CHO_estate_privilege_vassal: "This vassal has been emboldened by the fact that it's given far more privileges."
+ 
+ #
+ CHO_estates_weakened: "Every Vassal Subject will be given the Strong Ducal Vassal modifier, giving them reduced forcelimit."
+ CHO_estates_weakened_rem: Strong Ducal Vassal modifier, giving them reduced forcelimit, will be removed from all Vassals."
+ 
  
  #Centers of Trade
  natural_harbor:0 "Natural Harbor"

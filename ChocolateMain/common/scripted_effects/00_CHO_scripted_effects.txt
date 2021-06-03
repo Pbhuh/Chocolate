@@ -130,3 +130,25 @@ CHO_AlbrechtVI_dies_first = {
 		}
 	}
 }
+####
+#On Create Vassal
+CHO_add_vassal_modifier = {
+	if = {
+		limit = { FROM = { OR = { has_estate_privilege = estate_nobles_strong_duchies has_estate_privilege = estate_nobles_french_strong_duchies has_estate_privilege = estate_nobles_silesian_strong_duchies } } }
+		ROOT = {
+			add_country_modifier = { 
+				name = CHO_estate_privilege_vassal
+				duration = -1 
+			}
+		}
+	}
+	else_if = {
+		limit = { ROOT = { OR = { has_estate_privilege = estate_nobles_strong_duchies has_estate_privilege = estate_nobles_french_strong_duchies has_estate_privilege = estate_nobles_silesian_strong_duchies } } FROM = { is_vassal = yes } }
+		FROM = {
+			add_country_modifier = { 
+				name = CHO_estate_privilege_vassal
+				duration = -1 
+			}
+		}
+	}
+}
