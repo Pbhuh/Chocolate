@@ -4,8 +4,8 @@ latent_trade_goods = {
 	coal
 }
 
-owner = OPL
-controller = OPL
+owner = OPV
+controller = OPV
 culture = schlesian
 religion = catholic
 hre = yes
@@ -15,7 +15,7 @@ capital = "Ratibor"
 is_city = yes
 trade_goods = iron
 base_manpower = 4
-add_core = OPL
+add_core = OPV
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL
@@ -28,13 +28,20 @@ discovered_by = ottoman
 
 
 1523.1.1 = { religion = protestant }
+1526.8.30 = { owner = HAB controller = HAB add_core = HAB }
 1618.1.1 = { unrest = 5 } # Religious struggles
-1648.1.1 = { unrest = 0 }
-1675.11.21 = {
+1618.5.23 = { # Defenestration of Prague
+	owner = BOH
+	controller = BOH
+	add_core = BOH
+}
+1620.11.8 = {
 	owner = HAB
 	controller = HAB
-	add_core = HAB
-} # Annexed by the Habsburgs, death of the last Piast duke
+	unrest = 5 # The beginning of religious struggles
+	remove_core = BOH
+} # Tilly beats the Winterking. Deus Vult!
+1648.1.1 = { unrest = 0 }
 1700.1.1 = {
 	base_tax = 8 
 	base_production = 8

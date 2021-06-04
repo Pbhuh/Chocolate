@@ -1,0 +1,34 @@
+#5556 - Teschen (Cieszyn, Těšín)
+
+owner = TCN
+controller = TCN
+culture = schlesian
+religion = catholic
+hre = yes
+base_tax = 3
+base_production = 3
+capital = "Teschen"
+is_city = yes
+trade_goods = iron
+base_manpower = 2
+add_core = TCN
+discovered_by = KAZ
+discovered_by = CRI
+discovered_by = GOL
+discovered_by = AST
+discovered_by = QAS
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+
+
+1523.1.1 = { religion = protestant }
+1618.1.1 = { unrest = 5 } # Religious struggles
+1648.1.1 = { unrest = 0 }
+1675.11.21 = {
+	owner = HAB
+	controller = HAB
+	add_core = HAB
+} # Annexed by the Habsburgs, death of the last Piast duke
+1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved

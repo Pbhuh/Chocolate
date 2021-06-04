@@ -27,7 +27,7 @@ discovered_by = eastern
 1471.5.4 = { unrest = 2 } # Murder of Henry VI & Restoration of Edward IV
 1483.6.26 = { unrest = 8 } # Revulsion at Supposed Murder of the Princes in the Tower
 1485.8.23 = { unrest = 0 } # Battle of Bosworth Field & the End of the War of the Roses
-1575.1.1 = { religion = protestant }
+1575.1.1 = { religion = anglican }
 1600.1.1 = { religion = reformed }
 1707.5.12 = {	owner = GBR
 	controller = GBR

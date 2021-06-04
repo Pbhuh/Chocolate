@@ -4398,6 +4398,8 @@ SIL_ideas = {
 			tag = SIL
 			tag = GLG
 			tag = OPL
+			tag = OPV
+			tag = TCN
 		}
 	}
 	free = yes

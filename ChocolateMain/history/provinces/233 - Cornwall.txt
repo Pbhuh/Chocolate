@@ -32,7 +32,7 @@ discovered_by = eastern
 	fort_16th = yes
 }
 1549.8.17 = { capital = "Falmouth" }
-1575.1.1 = { religion = protestant }
+1575.1.1 = { religion = anglican }
 1600.1.1 = { religion = reformed }
 1707.5.12 = {	owner = GBR
 	controller = GBR

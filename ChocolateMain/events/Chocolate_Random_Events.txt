@@ -5,7 +5,7 @@ country_event = { #French Revolutionary Ideas
 	id = Chocolate_generic.1
 	title = Chocolate_generic.1.t
 	desc = Chocolate_generic.1.desc
-	picture = BATTLE_eventPicture
+	picture = REVOLUTION_eventPicture
 	
 	fire_only_once = yes
 	
@@ -41,7 +41,7 @@ country_event = { #Styrian Response to Hungarian-Austrian Union
 	id = Chocolate_generic.2
 	title = Chocolate_generic.2.t
 	desc = Chocolate_generic.2.desc
-	picture = BATTLE_eventPicture
+	picture = ACCUSATION_eventPicture
 	
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -61,8 +61,9 @@ country_event = { #Ladislaus Becomes King
 	id = Chocolate_generic.3
 	title = Chocolate_generic.3.name
 	desc = Chocolate_generic.3.desc
-	picture = DEATH_OF_HEIR_eventPicture
-
+	#picture = DEATH_OF_HEIR_eventPicture
+	picture = BATTLE_eventPicture
+	
 	major = yes
 
 	mean_time_to_happen = {
@@ -108,7 +109,7 @@ country_event = { #Nobles in Tirol force Maximilian to get on the throne
 	id = Chocolate_generic.4
 	title = Chocolate_generic.4.t
 	desc = Chocolate_generic.4.desc
-	picture = BATTLE_eventPicture
+	picture = DIPLOMACY_eventPicture
 	
 	fire_only_once = yes
 	

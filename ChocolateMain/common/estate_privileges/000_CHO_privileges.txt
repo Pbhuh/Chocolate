@@ -189,7 +189,10 @@ estate_nobles_silesian_strong_duchies = {
 		OR = {
 			has_estate_privilege = estate_nobles_silesian_strong_duchies
 			AND = {
+				#OR = {
 				tag = BOH
+				#tag = POL
+				#}
 				NOT = { has_estate_privilege = estate_nobles_strong_duchies }
 			}
 		}

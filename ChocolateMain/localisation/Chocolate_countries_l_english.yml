@@ -44,6 +44,8 @@
  KTZ: "Katzenelnbogen"
  WLF: "Wolfenbüttel"
  FUB: "Fürstenberg"
+ OPV: "Opava"
+ TCN: "Teschen"
  
  SEV: "Sevilla"
  CRD: "Cordoba"
@@ -66,3 +68,5 @@
  HLD_ADJ: "Hildesheimer"
  WLF_ADJ: "Wolfenbütteler"
  FUB_ADJ: "Fürstenberger"
+ OPV_ADJ: "Opavan"
+ TCN_ADJ: "Teschener"

@@ -21,6 +21,10 @@
  lisbon_area_name: "Lisbon"
  lisbon_area_adj: "Lisboan"
  
+ upper_silesia_area: "Upper Silesia"
+ upper_silesia_area_name: "Upper Silesia"
+ upper_silesia_area_adj: "Upper Silesian"
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"
@@ -45,3 +49,7 @@
  bourgogne_area:0 "Burgundy"
  bourgogne_area_name:0 "Burgundy"
  bourgogne_area_adj:0 "Burgundian"
+ 
+ silesia_area: "Lower Silesia"
+ silesia_area_name: "Lower Silesia"
+ silesia_area_adj: "Lower Silesian"
