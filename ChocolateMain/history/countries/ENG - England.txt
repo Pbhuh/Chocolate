@@ -702,6 +702,10 @@ change_estate_land_share = { #compensates for lack of nobles, distributes 20 bet
 	
 	# Cromwell and the Republic
 	religion = reformed
+	set_religious_school = {
+		group = christian
+		school = puritan_school
+	}
 	add_government_reform = presidential_despot_reform
 	set_legacy_government = republican_dictatorship
 }
