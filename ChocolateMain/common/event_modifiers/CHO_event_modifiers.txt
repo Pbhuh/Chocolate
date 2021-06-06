@@ -31,12 +31,3 @@ CHO_swiss_chocolate = {
 	local_unrest = -10
 	trade_goods_size_modifier = 0.25
 }
-
-#Schools
-calvinist_scholar_modifier = {
-
-}
-
-puritan_scholar_modifier = {
-
-}
