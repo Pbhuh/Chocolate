@@ -28,12 +28,27 @@ hollandse_polders = {
 
 	#can we build it?
 	build_trigger = {
-		owner = {
-			OR = {
-				primary_culture = dutch
-				primary_culture = flemish
-				primary_culture = frisian
-				#room for more dutch cultures
+		OR = {
+			AND = {
+				culture = dutch
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = flemish
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = frisian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
 			}
 		}
 	}
@@ -59,22 +74,54 @@ hollandse_polders = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		owner = {
-			OR = {
-				primary_culture = dutch
-				primary_culture = flemish
-				primary_culture = frisian
+		OR = {
+			AND = {
+				culture = dutch
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = flemish
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = frisian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
 			}
 		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		owner = {
-			OR = {
-				primary_culture = dutch
-				primary_culture = flemish
-				primary_culture = frisian
+		OR = {
+			AND = {
+				culture = dutch
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = flemish
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = frisian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
 			}
 		}
 	}
@@ -244,8 +291,10 @@ dannevirke = {
 
 	#can we build it?
 	build_trigger = {
-		owner = {
-			culture_group = scandinavian
+		culture_group = scandinavian
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
 		}
 	}
 
@@ -261,15 +310,19 @@ dannevirke = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		owner = {
-			culture_group = scandinavian
+		culture_group = scandinavian
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
 		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		owner = {
-			culture_group = scandinavian
+		culture_group = scandinavian
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
 		}
 	}
 
@@ -439,6 +492,7 @@ kaaba = {
 	#can we build it?
 	build_trigger = {
 		religion_group = muslim
+		has_owner_religion = yes
 	}
 
 	#what to do when it's built
@@ -453,16 +507,14 @@ kaaba = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		owner = {
-			religion_group = muslim
-		}
+		religion_group = muslim
+		has_owner_religion = yes
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		owner = {
-			religion_group = muslim
-		}
+		religion_group = muslim
+		has_owner_religion = yes
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -637,7 +689,7 @@ fortress_of_luxemburg = {
 
 	#can we build it?
 	build_trigger = {
-		OWNER = {
+		owner = {
 			technology_group = western
 		}
 	}
@@ -654,14 +706,14 @@ fortress_of_luxemburg = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OWNER = {
+		owner = {
 			technology_group = western
 		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OWNER = {
+		owner = {
 			technology_group = western
 		}
 	}
@@ -1415,10 +1467,20 @@ malbork_castle = {
 
 	#can we build it?
 	build_trigger = {
-		OWNER = {
-			OR = {
+		OR = {
+			AND = {
 				culture_group = west_slavic
-				primary_culture = prussian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = prussian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
 			}
 		}
 	}
@@ -1435,20 +1497,40 @@ malbork_castle = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OWNER = {
-			OR = {
+		OR = {
+			AND = {
 				culture_group = west_slavic
-				primary_culture = prussian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = prussian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
 			}
 		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OWNER = {
-			OR = {
+		OR = {
+			AND = {
 				culture_group = west_slavic
-				primary_culture = prussian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
+			}
+			AND = {
+				culture = prussian
+				OR = {
+					has_owner_culture = yes
+					has_owner_accepted_culture = yes
+				}
 			}
 		}
 	}
@@ -1622,10 +1704,8 @@ cathedral_kiev = {
 
 	#can we build it?
 	build_trigger = {		
-		AND = {
 			religion = orthodox
 			has_owner_religion = yes
-		}
 	}
 
 	#what to do when it's built
@@ -1640,18 +1720,14 @@ cathedral_kiev = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		AND = {
-			religion = orthodox
-			has_owner_religion = yes
-		}
+		religion = orthodox
+		has_owner_religion = yes
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		AND = {
 			religion = orthodox
 			has_owner_religion = yes
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?

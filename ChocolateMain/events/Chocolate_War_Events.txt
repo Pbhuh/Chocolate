@@ -5,7 +5,7 @@ country_event = { #Old Zürich War
 	id = Chocolate_war.1
 	title = Chocolate_war.1.t
 	desc = Chocolate_war.1.desc
-	picture = BATTLE_eventPicture
+	picture = LAND_MILITARY_eventPicture
 	
 	fire_only_once = yes
 	
@@ -45,7 +45,7 @@ country_event = { #Old Zürich War Forced Peace
 	id = Chocolate_war.2
 	title = Chocolate_war.2.t
 	desc = Chocolate_war.2.desc
-	picture = BATTLE_eventPicture
+	picture = WOUNDED_SOLDIERS_eventPicture
 	
 	trigger = {
 		tag = SWI
@@ -88,7 +88,7 @@ country_event = { #Start Franco-Spanish War
 	id = Chocolate_war.3
 	title = Chocolate_war.3.t
 	desc = Chocolate_war.3.desc
-	picture = BATTLE_eventPicture
+	picture = HORSE_ON_HORSEBACK_eventPicture
 	
 	fire_only_once = yes
 	
@@ -139,7 +139,7 @@ country_event = { #Peace out Franco-Spanish War
 	id = Chocolate_war.4
 	title = Chocolate_war.4.t
 	desc = Chocolate_war.4.desc
-	picture = BATTLE_eventPicture
+	picture = DIPLOMACY_SIGNING_eventPicture
 		
 	trigger = {
 		tag = FRA
@@ -180,7 +180,7 @@ country_event = { #Second Peace of Thorn
 	id = Chocolate_war.5
 	title = Chocolate_war.5.t
 	desc = Chocolate_war.5.desc
-	picture = BATTLE_eventPicture
+	picture = DIPLOMACY_SIGNING_eventPicture
 		
 	trigger = {
 		tag = TEU
@@ -240,7 +240,7 @@ country_event = { #Poland Vassalizes Teutonic Order
 	id = Chocolate_war.6
 	title = Chocolate_war.6.t
 	desc = Chocolate_war.6.desc
-	picture = BATTLE_eventPicture
+	picture = GENERALS_DISCUSSING_eventPicture
 		
 	is_triggered_only = yes
 	

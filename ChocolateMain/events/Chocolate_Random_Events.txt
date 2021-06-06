@@ -157,7 +157,7 @@ country_event = { #Fribourg falls under Savoyard influence
 	id = Chocolate_generic.5
 	title = Chocolate_generic.5.t
 	desc = Chocolate_generic.5.desc
-	picture = BATTLE_eventPicture
+	picture = ECONOMY_eventPicture
 	
 	major = yes
 	major_trigger = {
@@ -213,7 +213,7 @@ country_event = { #Fribourg falls under Savoyard influence Response
 	id = Chocolate_generic.500
 	title = Chocolate_generic.500.t
 	desc = Chocolate_generic.500.desc
-	picture = BATTLE_eventPicture
+	picture = ECONOMY_eventPicture
 	
 	is_triggered_only = yes
 	major = yes
@@ -248,7 +248,7 @@ country_event = { #Pledge Alligence to Poland
 	id = Chocolate_generic.6
 	title = Chocolate_generic.6.t
 	desc = Chocolate_generic.6.desc
-	picture = BATTLE_eventPicture
+	picture = CONQUEST_eventPicture
 		
 	is_triggered_only = yes
 	major = yes
@@ -294,7 +294,7 @@ country_event = { #Form union with Other Bishoprics
 	id = Chocolate_generic.7
 	title = Chocolate_generic.7.t
 	desc = Chocolate_generic.7.desc
-	picture = BATTLE_eventPicture
+	picture = RELIGION_eventPicture
 	
 	is_triggered_only = yes
 	
@@ -415,7 +415,7 @@ country_event = { #Reform Union
 	id = Chocolate_generic.70
 	title = Chocolate_generic.70.t
 	desc = Chocolate_generic.70.desc
-	picture = BATTLE_eventPicture
+	picture = PRINCE_BISHOP_RESIGN_eventPicture
 	
 	is_triggered_only = yes
 	
@@ -467,7 +467,7 @@ country_event = { #Move Brugge COT to Antwerp
 	id = Chocolate_generic.8
 	title = Chocolate_generic.8.t
 	desc = Chocolate_generic.8.desc
-	picture = BATTLE_eventPicture
+	picture = HARBOUR_eventPicture
 	
 	fire_only_once = yes
 	
@@ -509,7 +509,7 @@ country_event = { #Move Antwerp COT to Amsterdam
 	id = Chocolate_generic.9
 	title = Chocolate_generic.9.t
 	desc = Chocolate_generic.9.desc
-	picture = BATTLE_eventPicture
+	picture = CITY_VIEW_eventPicture
 	
 	fire_only_once = yes
 	
@@ -556,7 +556,7 @@ country_event = { #Create Chocolate for Belgium
 	id = Chocolate_generic.10
 	title = Chocolate_generic.10.t
 	desc = Chocolate_generic.10.desc
-	picture = BATTLE_eventPicture
+	picture = FEAST_eventPicture
 	
 	fire_only_once = yes
 	
@@ -615,7 +615,7 @@ country_event = { #Create Chocolate for Switzerland
 	id = Chocolate_generic.11
 	title = Chocolate_generic.11.t
 	desc = Chocolate_generic.11.desc
-	picture = BATTLE_eventPicture
+	picture = FEAST_eventPicture
 	
 	fire_only_once = yes
 	
