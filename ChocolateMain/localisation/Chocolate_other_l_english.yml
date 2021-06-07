@@ -48,6 +48,12 @@
  kronborg: "Kronborg"
  malbork_castle: "Malbork Castle"
  cathedral_kiev: "Saint Sophia Cathedral"
+ brandenburg_tor: "Brandenburger Tor"
+ santiago_compostella: "Santiago de Compostela"
+ mosque_djenne: "Great Mosque of Djenné"
+ holy_city_jerusalem: "Holy City of Jerusalem"
+ moldovan_churches: "Churches of Moldavia"
+ 
  
  #GOVERNMENT NAMES
  ABBEY: "Abbey" #Princely

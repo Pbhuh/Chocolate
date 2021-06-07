@@ -3,6 +3,7 @@
 owner = BUR
 controller = BUR
 add_core = BUR
+add_core = ARS
 capital = "Arras"
 is_city = yes
 culture = wallonian

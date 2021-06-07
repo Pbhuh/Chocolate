@@ -1,8 +1,6 @@
 ﻿l_english:
 
  #Europe
- CMB: "Cambray"
- CMB_ADJ: "Cambrayan"
  FLD: "Fulda"
  FLD_ADJ: "Fuldan"
  GRZ: "Gorizia"
@@ -23,12 +21,8 @@
  BSL_ADJ: "Basels"
  GAU: "Breisgau"
  GAU_ADJ: "Breisgauer"
- GRN: "Groningen"
- GRN_ADJ: "Groningse"
  ZND: "Sieben Zenden"
  ZND_ADJ: "Sieben Zendener"
- BEL: "Belgium"
- BEL_ADJ: "Belgian"
  KMI: "Kammin"
  KMI_ADJ: "Kamminer"
  ZCH: "Zürich"
@@ -38,15 +32,12 @@
  ABT: "Albret"
  ABT_ADJ: "Abretian"
  
- GTN: "Göttingen"
- HLD: "Hildesheim"
- HOH: "Hohenzollern"
- KTZ: "Katzenelnbogen"
- WLF: "Wolfenbüttel"
- FUB: "Fürstenberg"
+
  OPV: "Opava"
  TCN: "Teschen"
- 
+ TCN_ADJ: "Teschener"
+ OPV_ADJ: "Opavan"
+  
  SEV: "Sevilla"
  CRD: "Cordoba"
  TLD: "Toledo"
@@ -55,7 +46,7 @@
  CRD_ADJ: "Cordoban"
  TLD_ADJ: "Toledan"
  EGE_ADJ: "Egerian"
- 
+
  GTN: "Göttingen"
  HLD: "Hildesheim"
  HOH: "Hohenzollern"
@@ -68,5 +59,16 @@
  HLD_ADJ: "Hildesheimer"
  WLF_ADJ: "Wolfenbütteler"
  FUB_ADJ: "Fürstenberger"
- OPV_ADJ: "Opavan"
- TCN_ADJ: "Teschener"
+ 
+ CMB: "Cambray"
+ CMB_ADJ: "Cambrayan"
+ GRN: "Groningen"
+ GRN_ADJ: "Groningse"
+ BEL: "Belgium"
+ BEL_ADJ: "Belgian"
+ NAM: "Namur"
+ NAM_ADJ: "Namurese"
+ LBG: "Limburg"
+ LBG_ADJ: "Limburger"
+ ARS: "Artois"
+ ARS_ADJ: "Artesian"

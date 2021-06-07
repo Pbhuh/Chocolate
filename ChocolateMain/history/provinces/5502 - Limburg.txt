@@ -3,6 +3,7 @@
 owner = BRB
 controller = BRB
 add_core = BRB
+add_core = LBG
 is_city = yes
 capital = "Maastricht"
 culture = flemish

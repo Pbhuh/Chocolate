@@ -36,4 +36,24 @@ spriteTypes = {
 		name = "GFX_great_project_cathedral_kiev"	
 		texturefile = "gfx//interface//great_projects//great_project_cathedral_kiev.dds"
 	}
+	spriteType = {
+		name = "GFX_great_project_brandenburg_tor"	
+		texturefile = "gfx//interface//great_projects//great_project_brandenburg_tor.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_moldovan_churches"	
+		texturefile = "gfx//interface//great_projects//great_project_church_suceava.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_holy_city_jerusalem"	
+		texturefile = "gfx//interface//great_projects//great_project_city_jerusalem.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_mosque_djenne"	
+		texturefile = "gfx//interface//great_projects//great_project_mosque_djenne.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_santiago_compostella"	
+		texturefile = "gfx//interface//great_projects//great_project_santiago_compostella.dds"
+	}
 }

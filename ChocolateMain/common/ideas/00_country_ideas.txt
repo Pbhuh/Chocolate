@@ -3193,7 +3193,6 @@ SWI_ideas = {
 	trigger = {
 		OR = { 
 		tag = SWI
-		tag = BSL
 		tag = ZCH
 		}
 	}
