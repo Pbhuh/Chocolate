@@ -687,6 +687,89 @@ country_event = { #Create Chocolate for Switzerland
 	}
 }
 
+
+country_event = { #Create Chocolate for Switzerland
+	id = Chocolate_generic.12
+	title = Chocolate_generic.12.t
+	desc = Chocolate_generic.12.desc
+	picture = PROTESTANT_GREAT_REFORMER_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+		religion = reformed
+	}
+	
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { OR = { tag = NED primary_culture = dutch primary_culture = flemish primary_culture = frisian }}
+				set_religious_school = {
+					group = christian
+					school = calvinist_school
+				}
+			}
+			else_if = {
+				limit = { tag = ENG }
+				set_religious_school = {
+					group = christian
+					school = puritan_school
+				}
+			}
+			else_if = {
+				limit = { tag = SCO }
+				set_religious_school = {
+					group = christian
+					school = presbytarian_school
+				}
+			}
+			else = {
+				set_religious_school = {
+					group = christian
+					school = calvinist_school
+				}
+			}
+		}
+	}
+	
+	option = { #Our country becomes Reformed (basic starter school chosen)
+		name = Chocolate_generic.12.a
+		ai_chance = { 
+			factor = 1
+		}
+		tooltip = {
+			if = {
+				limit = { OR = { tag = NED primary_culture = dutch primary_culture = flemish primary_culture = frisian }}
+				set_religious_school = {
+					group = christian
+					school = calvinist_school
+				}
+			}
+			else_if = {
+				limit = { tag = ENG }
+				set_religious_school = {
+					group = christian
+					school = puritan_school
+				}
+			}
+			else_if = {
+				limit = { tag = SCO }
+				set_religious_school = {
+					group = christian
+					school = presbytarian_school
+				}
+			}
+			else = {
+				set_religious_school = {
+					group = christian
+					school = calvinist_school
+				}
+			}
+		}
+	}
+}
+
 country_event = { #Startup Rename Styria
 	id = Chocolate_generic.90
 	title = Chocolate_generic.90.t

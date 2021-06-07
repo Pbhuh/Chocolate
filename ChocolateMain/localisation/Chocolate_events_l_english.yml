@@ -65,6 +65,10 @@
  Chocolate_generic.11.a: "We must allow our citizens to produce this new delicacy."
  Chocolate_generic.11.b: "We won't eat from this clearly poisonous fruit"
  
+ Chocolate_generic.12.t: "Reformist Schools of Thought"
+ Chocolate_generic.12.desc: "With our recent conversion to the Reformed Faith we have chosen the most suitable school of thought for our nation."
+ Chocolate_generic.12.a: "We will be dedicated to this school."
+ 
  #
  
  Chocolate_war.1.t: "Old Zürich War"
