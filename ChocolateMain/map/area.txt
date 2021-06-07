@@ -300,9 +300,9 @@ poitou_area = { #4
 	180 4111 4386 4387
 }
 
-guyenne_area = { #4
-	194 198 4112 174
-}
+#guyenne_area = { #4
+#	194 198 4112 174
+#}
 
 #pyrenees_area = { #4
 #	175 173 176 4694
@@ -906,9 +906,9 @@ lusatia_area = { #3
 	60 1763 4778
 }
 
-moravia_area = {
-	265 4237 4726
-}
+#moravia_area = {
+#	265 4237 4726
+#}
 
 south_saxony_area = { #4
 	59 61 4744 62
@@ -1108,14 +1108,14 @@ albania_area = { #4
 	143 4174 4175 4750
 }
 
-bosnia_area = { #5
-	139 140 1831 3002 4755
-}
+#bosnia_area = { #5
+#	139 140 1831 3002 4755
+#}
 
-croatia_area = { #4
-	color = { 18 126 16 }
-	131 1826 1828 4752
-}
+#croatia_area = { #4
+#	color = { 18 126 16 }
+#	131 1826 1828 4752
+#}
 
 slavonia_area = { #4
 	152 4756 1767 4173
@@ -1125,14 +1125,14 @@ east_adriatic_coast_area = { #3
 	136 137 4753
 }
 
-alfold_area = { #4
-	155 1953 1954 4125
-}
+#alfold_area = { #4
+#	155 1953 1954 4125
+#}
 
-transdanubia_area = { #5
-	color = { 171 92 22 }
-	135 153 1864 4126 4240
-}
+#transdanubia_area = { #5
+#	color = { 171 92 22 }
+#	135 153 1864 4126 4240
+#}
 
 ########################################
 # Caucasia 							   #
@@ -3736,7 +3736,7 @@ transvaal_area = { #4
 #Low Countries
 
 wallonia_area = { #4
-	91 93 94 1866 5505
+	91 93 94 1866 5505 5558
 }
 
 frisia_area = { #5
@@ -3799,6 +3799,10 @@ pyrenees_area = { #4
 	175 173 176 4694 5523
 }
 
+guyenne_area = { #4
+	194 198 4112 174 5560
+}
+
 brittany_area = { #5
 	color = { 118  99  151 }
 
@@ -3823,22 +3827,26 @@ upper_silesia_area = { #4
 }
 
 bohemia_area = { #5
-	 266 2968 2970 4725 4724
+	 266 2970 4724
 }
 
 erzgebirge_area = { #3
 	267 1771 2967 5554
 }
 
+moravia_area = {
+	265 4237 4726 5562
+}
+
 ########
 #Germany
 
 westphalia_area = { #3 (South Westphalia)
-	69 82 2972 5503
+	69 82 5503
 }
 
 north_westphalia_area = { #4
-	56 86 2973 4775 5501
+	56 86 2973 5501
 }
 
 mittelmark_area = { #5
@@ -3895,7 +3903,7 @@ lower_swabia_area = { #3 (West Swabia)
 }
 
 braunschweig_area = { #4
-	57 1758 2971 4773 5553
+	57 1758 4773 5553
 }
 
 ############
@@ -3950,6 +3958,28 @@ west_prussia_area = { #3 (West Prussia)
 	42 1841 2958
 }
 
+bosnia_area = { #5
+	140 1828 3002 5563 5565
+}
+
+croatia_area = { #4
+	color = { 18 126 16 }
+	131 1826 4752 5564 5566
+}
+
+alfold_area = { #4
+	153 1954 4125 4126
+}
+
+transdanubia_area = { #5
+	color = { 171 92 22 }
+	135 1864 4240 5567
+}
+
+east_prussia_area = { #5
+	40 41 5549 767 
+}
+
 #Iberia
 
 extremadura_area = {
@@ -3973,9 +4003,6 @@ alentejo_area = { #5
 	229 230 4150
 }
 
-east_prussia_area = { #5
-	40 41 5549 767 
-}
 
 ##############
 #NEW
@@ -4005,12 +4032,27 @@ pomerelia_area = {
 	43 2997 5542 5550 
 }
 
+angria_area = {
+	2971 2972 4775 5559
+}
+
+herzegovina_area = {
+	139 1831 4755
+}
+
+partium_area = {
+	155 157 1953
+}
+
+southern_bohemia_area = { #5
+	2968 4725 5561
+}
+
 
 #############################
 
 unused_area = { 
-	5558 5559
-	5560 5561 5562 5563 5564 5565 5566 5567 5568 5569
+	5568 5569
 	5570 5571 5572 5573 5574 5575 5576 5577 5578 5579
 	5580 5581 5582 5583 5584 5585 5586 5587 5588 5589
 	5590 5591 5592 5593 5594 5595 5596 5597 5598 5599

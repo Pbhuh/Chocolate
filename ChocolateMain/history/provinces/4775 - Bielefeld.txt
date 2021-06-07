@@ -3,7 +3,7 @@
 owner = BRG
 controller = BRG
 add_core = BRG
-add_core = LPP
+#add_core = Minden
 culture = hannoverian
 religion = catholic
 trade_goods = cloth #linen

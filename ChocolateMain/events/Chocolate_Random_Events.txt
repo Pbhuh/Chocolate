@@ -688,7 +688,7 @@ country_event = { #Create Chocolate for Switzerland
 }
 
 
-country_event = { #Create Chocolate for Switzerland
+country_event = { #Set schools for Reformed
 	id = Chocolate_generic.12
 	title = Chocolate_generic.12.t
 	desc = Chocolate_generic.12.desc

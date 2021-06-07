@@ -109,6 +109,8 @@ north_german_region = {
 		mecklenburg_area
 		braunschweig_area
 		lusatia_area
+		angria_area
+		southern_bohemia_area
 	}
 }
 
@@ -286,6 +288,7 @@ balkan_region = {
 		albania_area
 		silistria_area
 		slavonia_area
+		herzegovina_area
 	}
 }
 
@@ -298,6 +301,7 @@ carpathia_region = {
 		southern_transylvania_area
 		wallachia_area
 		moldavia_area
+		partium_area
 	}
 }
 

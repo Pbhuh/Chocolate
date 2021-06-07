@@ -25,6 +25,18 @@
  upper_silesia_area_name: "Upper Silesia"
  upper_silesia_area_adj: "Upper Silesian"
  
+ angria_area: "Angria" 
+ angria_area_name: "Angria" 
+ angria_area_adj: "Angrian"
+ 
+ partium_area: "Partium" 
+ partium_area_name: "Partium" 
+ partium_area_adj: "Partiumian"
+
+ southern_bohemia_area: "Southern Bohemia" 
+ southern_bohemia_area_name: "Southern Bohemia" 
+ southern_bohemia_area_adj: "Southern Bohemian"  
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"

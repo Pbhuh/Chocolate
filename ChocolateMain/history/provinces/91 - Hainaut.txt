@@ -1,4 +1,4 @@
-# 91 Hainaut - Principal cities: Mons & Tournai
+# 91 Hainaut - Principal cities: Mons
 
 owner = BUR
 controller = BUR
@@ -8,10 +8,10 @@ is_city = yes
 culture = wallonian
 religion = catholic
 hre = yes
-base_tax = 12 
-base_production = 12
+base_tax = 6
+base_production = 6
 trade_goods = cloth
-base_manpower = 6
+base_manpower = 4
 add_core = HAI
 discovered_by = western
 discovered_by = eastern

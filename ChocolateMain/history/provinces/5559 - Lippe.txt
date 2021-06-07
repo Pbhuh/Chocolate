@@ -1,0 +1,22 @@
+#5559 - Lippe
+
+owner = LPP
+controller = LPP
+add_core = LPP
+culture = hannoverian
+religion = catholic
+trade_goods = cloth #linen
+capital = "Lippe"
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+hre = yes
+1806.7.12 = {
+	hre = no
+} # The Holy Roman Empire is dissolved. Grand Duchy of Berg
