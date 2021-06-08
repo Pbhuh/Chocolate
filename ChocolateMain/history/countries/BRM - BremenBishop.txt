@@ -5,6 +5,8 @@ primary_culture = lower_saxon
 religion = catholic
 technology_group = western
 capital = 54 # Bremervörde/stade
+add_historical_rival = BRE
+add_historical_friend = VER
 
 1441.7.9 = {
 	monarch = {
