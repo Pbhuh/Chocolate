@@ -28,17 +28,7 @@ center_of_trade = 2
 	trade_goods = paper
 }
 1526.8.30 = { owner = HAB controller = HAB add_core = HAB }
-1618.5.23 = { # Defenestration of Prague
-	owner = BOH
-	controller = BOH
-	add_core = BOH
-}
-1620.11.8 = {
-	owner = HAB
-	controller = HAB
-	unrest = 5 # The beginning of religious struggles
-	remove_core = BOH
-} # Tilly beats the Winterking. Deus Vult!
+1523.1.1 = { religion = protestant }
 1648.1.1 = { unrest = 0 }
  # Lost big part of its population during the Thirty years war
 1694.1.1 = { unrest = 4 } # Religious oppositions

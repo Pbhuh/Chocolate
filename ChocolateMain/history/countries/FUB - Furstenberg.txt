@@ -17,3 +17,14 @@ capital = 5552
 		mil = 2
 	}
 }
+
+1615.1.1 = {
+	monarch = {
+		name = "Frederick Rudolf"
+		dynasty = "von Fürstenberg"
+		birth_date = 1602.4.23
+		dip = 2
+		adm = 2
+		mil = 2
+	}
+}

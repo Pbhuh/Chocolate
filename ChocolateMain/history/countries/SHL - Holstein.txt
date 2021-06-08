@@ -201,6 +201,7 @@ capital = 1775	# Kiel
 }
 
 1625.5.9 = {
+	religion = protestant
 	join_league = protestant
 }
 

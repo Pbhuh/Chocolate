@@ -18,6 +18,10 @@ discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 2
 
+1530.1.1 = {
+	religion = protestant
+}
+
 1803.1.1 = {
 	add_core = WUR
 	owner = WUR

@@ -17,3 +17,25 @@ fixed_capital = 5551
 		mil = 3
 	}
 }
+
+1623.1.1 = {
+	monarch = {
+		name = "Eitel Frederick V"
+		dynasty = "von Hohenzollern"
+		birth_date = 1601.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+	heir = {
+		name = "Philipp"
+		monarch_name = "Philipp"
+		dynasty = "von Hohenzollern"
+		birth_date = 1616.1.1
+		death_date = 1671.1.1
+		claim = 95
+		adm = 1
+		dip = 3
+		mil = 3
+	}
+}
