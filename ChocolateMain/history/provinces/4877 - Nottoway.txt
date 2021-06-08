@@ -16,21 +16,14 @@ discovered_by = north_american
 
 1444.1.1 = { tribal_owner = TSC }
 1646.1.1 = {
-	owner = EN
-	controller = ENG
-	add_core = ENG
+	owner = VIR
+	controller = VIR
+	add_core = VIR
 	is_city = yes
-	religion = protestant
+	religion = anglican
 	trade_goods = tobacco
 	culture = english 
 } #Fort Henry
-1707.5.12 = {
-	discovered_by = GBR
-	owner = GBR
-	controller = GBR
-	add_core = GBR
-	remove_core = ENG
-}
 1776.7.4 = {
 	owner = USA
 	controller = USA

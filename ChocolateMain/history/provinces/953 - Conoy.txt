@@ -17,11 +17,11 @@ discovered_by = north_american
 1607.1.1 = { discovered_by = ENG } # John Smith
 1615.1.1 = { discovered_by = FRA } # Étienne Brûlé
 1634.3.24 = {
-	owner = ENG
-	controller = ENG
-	add_core = ENG
+	owner = VIR
+	controller = VIR
+	add_core = VIR
 	culture = english
-	religion = protestant
+	religion = anglican
 	capital = "St. Mary's City"
 	is_city = yes
 	trade_goods = tobacco

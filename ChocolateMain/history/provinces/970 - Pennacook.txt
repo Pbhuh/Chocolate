@@ -19,9 +19,9 @@ discovered_by = north_american
 1606.1.1 = { discovered_by = FRA } # Samuel de Champlain
 
 1623.1.1 = {
-	owner = ENG
-	controller = ENG
-	add_core = ENG
+	owner = NEW
+	controller = NEW
+	add_core = NEW
 	capital = "Casco"
 	is_city = yes
 	culture = english
@@ -30,13 +30,6 @@ discovered_by = north_american
 } # Settled by the British
  # Fort William & Mary
 1653.1.1 = { capital = "Portsmouth" }
-1707.5.12 = {
-	discovered_by = GBR
-	owner = GBR
-	controller = GBR
-	add_core = GBR
-	remove_core = ENG
-}
 1764.7.1 = {
 	culture = american
 	unrest = 6

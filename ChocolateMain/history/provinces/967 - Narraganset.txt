@@ -20,8 +20,9 @@ discovered_by = north_american
 
 1636.1.1 = {
 	discovered_by = ENG
-	owner = ENG
-	controller = ENG
+	owner = NEW
+	controller = NEW
+	add_core = NEW
 	capital = "Providence"
 	is_city = yes
 	religion = reformed
@@ -29,16 +30,9 @@ discovered_by = north_american
 	trade_goods = fish
 } # British settlers from Massachusetts
 
-1661.1.1 = { add_core = ENG }
+#1661.1.1 = {  }
 1687.10.1 = { unrest = 4 } # The unwelcomed arrival of Edmund Andros
 1689.1.1 = { unrest = 0 } # The colonials overthrow the new President of New England after James II is overthrown
-1707.5.12 = {
-	discovered_by = GBR
-	owner = GBR
-	controller = GBR
-	add_core = GBR
-	remove_core = ENG
-}
 1764.7.1 = {
 	culture = american
 	unrest = 6

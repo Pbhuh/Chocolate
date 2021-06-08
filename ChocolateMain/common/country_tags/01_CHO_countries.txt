@@ -51,3 +51,7 @@ LTV = "countries/Latvia.txt"
 LTG = "countries/Latgallia.txt"
 OPV = "countries/Opava.txt"
 TCN = "countries/Teschen.txt"
+
+#Unique Colonies
+NEW = "countries/NewEngland.txt"
+VIR = "countries/Virginia.txt"

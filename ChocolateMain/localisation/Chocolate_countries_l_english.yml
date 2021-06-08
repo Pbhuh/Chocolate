@@ -72,3 +72,8 @@
  LBG_ADJ: "Limburger"
  ARS: "Artois"
  ARS_ADJ: "Artesian"
+ 
+ NEW: "New England"
+ VIR: "Virginia"
+ NEW_ADJ: "New Englander"
+ VIR_ADJ: "Virginian"

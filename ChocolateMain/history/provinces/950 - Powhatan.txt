@@ -23,12 +23,12 @@ tribal_owner = POW
 1444.1.1 = { tribal_owner = POW }
 1584.1.1 = { discovered_by = ENG } # Walter Raleigh
 1607.4.26 = {
-	owner = ENG
-	controller = ENG
-	add_core = ENG
+	owner = VIR
+	controller = VIR
+	add_core = VIR
 	capital = "Jamestown"
 	culture = english
-	religion = protestant
+	religion = anglican
 	is_city = yes
 }# Founding of Jamestown
 1622.1.1 = { unrest = 4 } # A large proportion of the colonists are killed by the Powhatan tribe
@@ -40,13 +40,6 @@ tribal_owner = POW
 1677.1.1 = { unrest = 0 }
 1699.1.1 = { capital = "Williamsburg" }
 1700.1.1 = { trade_goods = tobacco }
-1707.5.12 = {
-	discovered_by = GBR
-	owner = GBR
-	controller = GBR
-	add_core = GBR
-	remove_core = ENG
-} 
 1710.1.1 = { unrest = 2 } # Disagreements between South & North Carolina regarding a common government
 1729.1.1 = { unrest = 0 } # Carolina is split into two separate colonies
 1764.7.1 = { culture = american unrest = 6 } # Growing unrest
