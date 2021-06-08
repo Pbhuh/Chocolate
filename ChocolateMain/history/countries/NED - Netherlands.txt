@@ -45,7 +45,7 @@ capital = 4383 #Haag
 	add_government_reform = dutch_republic
 	set_religious_school = {
 		group = christian
-		school = calvinist_school
+		school = dutch_reformed_school
 	}
 }
 
