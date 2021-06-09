@@ -73,20 +73,41 @@ ned_reconquest_group = {
 		
 		provinces_to_highlight = {
 			OR = {
-				region = low_countries_region
-			}
-			NOT = { owned_by = ROOT }
-		}
-		
-		trigger = {
-			OR = {
 				area = holland_area
 				area = flanders_area
 				area = brabant_area
-				area = north_brabant_area
+				#area = north_brabant_area
 				area = frisia_area
+				area = gelre_area
 			}
-			NOT = { owned_by = ROOT }
+			NOT = { owned_by = ROOT }}
+		}
+		
+		trigger = {
+			holland_area = {
+				type = all
+				owned_by = ROOT
+			}
+			flanders_area = {
+				type = all
+				owned_by = ROOT
+			}
+			brabant_area = {
+				type = all
+				owned_by = ROOT
+			}
+			#north_brabant_area = {
+			#	type = all
+			#	owned_by = ROOT
+			#}
+			frisia_area = {
+				type = all
+				owned_by = ROOT
+			}
+			gelre_area = {
+				type = all
+				owned_by = ROOT
+			}
 		}
 		
 		effect = {

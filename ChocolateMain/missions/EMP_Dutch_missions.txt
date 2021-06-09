@@ -55,60 +55,25 @@ emp_ned_slot1_branch = {
 			}
 		}
 	}
-
-	emp_ned_found_batavia = {
-		icon = found_batavia
+	
+	
+	emp_ned_control_coromandel_trade = {
+		icon = control_coromandel
 		required_missions = { emp_ned_seize_ceylon }
 		position = 7
-		completed_by = 1660.1.1
+		completed_by = 1665.1.1 # arbitrary
 		
 		provinces_to_highlight = {
-			province_id = 630
-			NOT = { owned_by = ROOT }
+			province_id = 1340
+			has_discovered = ROOT
 		}
 		trigger = {
-			630 = {
-				owned_by = ROOT
+			1340 = {
+				is_strongest_trade_power = ROOT
 			}
 		}
 		effect = {
-			630 = {
-				rename_capital = "Batavia"
-			}
-			malacca_area = {
-				limit = {
-					NOT = { is_permanent_claim = ROOT }
-					NOT = { is_core = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-		}
-	}
-	
-	emp_ned_conquer_malacca = {
-		icon = conquer_malacca
-		required_missions = { emp_ned_found_batavia }
-		position = 8
-		completed_by = 1665.1.1
-		
-		provinces_to_highlight = {
-			area = malacca_area
-			NOT = { owned_by = ROOT }
-		}
-		trigger = {
-			malacca_area = {
-				type = all
-				owned_by = ROOT
-			}
-		}
-		effect = {
-			taiwan_area = {
-				limit = {
-					NOT = { is_permanent_claim = ROOT }
-					NOT = { is_core = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
+			add_mercantilism = 2
 		}
 	}
 	
@@ -245,7 +210,7 @@ emp_ned_slot2_branch = {
 			any_rival_country = {
 				is_great_power = yes
 				navy_size = 25 #should guarantee a naval great power
-				ROOT = { navy_size = THIS }
+				NOT = { navy_size = ROOT }
 			}
 		}
 		effect = {
@@ -328,23 +293,59 @@ emp_ned_slot2_indies_branch = {
 		}
 	}
 	
-	emp_ned_control_coromandel_trade = {
-		icon = control_coromandel
-		required_missions = { emp_ned_seize_ceylon }
+	emp_ned_found_batavia = {
+		icon = found_batavia
+		required_missions = { emp_ned_charter_the_voc }
 		position = 7
-		completed_by = 1665.1.1 # arbitrary
+		completed_by = 1660.1.1
 		
 		provinces_to_highlight = {
-			province_id = 1340
-			has_discovered = ROOT
+			province_id = 630
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
-			1340 = {
-				is_strongest_trade_power = ROOT
+			630 = {
+				owned_by = ROOT
 			}
 		}
 		effect = {
-			add_mercantilism = 2
+			630 = {
+				rename_capital = "Batavia"
+			}
+			malacca_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	
+	emp_ned_conquer_malacca = {
+		icon = conquer_malacca
+		required_missions = { emp_ned_found_batavia }
+		position = 8
+		completed_by = 1665.1.1
+		
+		provinces_to_highlight = {
+			area = malacca_area
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			malacca_area = {
+				type = all
+				owned_by = ROOT
+			}
+		}
+		effect = {
+			taiwan_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
 		}
 	}
 	
@@ -491,7 +492,7 @@ emp_ned_slot3_branch = {
 		}
 		effect = {
 			add_years_of_income = 0.5
-			add_power_projection = 10
+			#add_power_projection = 10
 		}
 	}
 	
@@ -584,9 +585,8 @@ emp_ned_slot2_ned_branch = { #Leiden
 		}
 		effect = {
 			create_explorer = {
-				tradition = 60
+				tradition = 50
 			}
-			#Modifier colonial range?
 		}
 	}
 }
@@ -656,6 +656,9 @@ emp_ned_slot2_frisian_branch = { #Franeker
 			}
 		}
 		effect = {
+			create_explorer = {
+				tradition = 50
+			}
 		}
 	}
 }
@@ -724,6 +727,9 @@ emp_ned_slot2_ned_fla_branch = { #Leuven
 			}
 		}
 		effect = {
+			create_explorer = {
+				tradition = 50
+			}
 		}
 	}
 }
@@ -750,7 +756,7 @@ emp_ned_slot3_colonial_branch = {
 	}
 	has_country_shield = yes
 	
-	emp_ned_colonize_the_cape = {
+	cho_ned_kaapstad = {
 		icon = colonize_the_cape
 		required_missions = { emp_ned_charter_the_voc }
 		position = 7
@@ -767,20 +773,26 @@ emp_ned_slot3_colonial_branch = {
 		}
 				
 		trigger = {
-			custom_trigger_tooltip = {
-				tooltip = ned_south_africa_colony.tooltip
-				OR = {
-					833 = {
-						owned_by = ROOT
-						is_city = yes
-					}
-					1177 = {
-						owned_by = ROOT
-						is_city = yes
-					}
-					1179 = {
-						owned_by = ROOT
-						is_city = yes
+			if = {
+				limit = { NOT = { 833 = { is_city = yes } } }
+				833 = { owned_by = ROOT is_city = yes }
+			}
+			else = {
+				custom_trigger_tooltip = {
+					tooltip = ned_south_africa_colony.tooltip
+					OR = {
+						833 = {
+							owned_by = ROOT
+							is_city = yes
+						}
+						1177 = {
+							owned_by = ROOT
+							is_city = yes
+						}
+						1179 = {
+							owned_by = ROOT
+							is_city = yes
+						}
 					}
 				}
 			}
@@ -791,10 +803,36 @@ emp_ned_slot3_colonial_branch = {
 		}
 	}
 	
+	emp_ned_colonize_the_cape = {
+		icon = colonize_the_cape
+		required_missions = { cho_ned_kaapstad }
+		position = 8
+		completed_by = 1652.1.1
+		
+		provinces_to_highlight = {
+			trade_company_region = trade_company_south_africa
+			NOT = { owned_by = ROOT }
+			has_discovered = ROOT
+		}
+				
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 6
+				trade_company_region = trade_company_south_africa
+				is_city = yes
+			}
+		}
+		
+		effect = {
+			add_treasury = 300
+		}
+	}
+	
+	
 	emp_ned_discover_australia = {
 		icon = colonize_australia
 		required_missions = { emp_ned_colonize_the_cape }
-		position = 8
+		position = 9
 		completed_by = 1660.1.1
 		
 		trigger = {
@@ -811,55 +849,6 @@ emp_ned_slot3_colonial_branch = {
 				tradition = 80
 			}
 			set_country_flag = ned_nova_hollandia_flag
-		}
-	}
-}
-
-emp_ned_slot3_branch = {
-	slot = 4
-	generic = no
-	ai = yes
-	potential_on_load = {
-		has_dlc = "Emperor"
-	}
-	potential = {
-		has_dlc = "Emperor"
-		OR = {
-			tag = NED
-			tag = HOL
-			tag = FLA
-			tag = UTR
-			tag = GEL
-			tag = FRI
-			tag = BRB
-		}
-		NOT = { map_setup = map_setup_random }
-	}
-	has_country_shield = yes
-	
-	emp_ned_charter_the_wic = {
-		icon = charter_the_wic
-		required_missions = { cho_ned_mercator }
-		position = 6
-		completed_by = 1621.6.3
-		
-		provinces_to_highlight = {
-			region = guinea_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-			has_discovered = ROOT
-		}
-		
-		trigger = {
-			num_of_owned_provinces_with = {
-				region = guinea_region
-				value = 6
-			}
-		}
-		effect = {
-			add_country_modifier = {
-					name = ned_west_indies_charter
-					duration = 7300
-			}
 		}
 	}
 }
@@ -1167,51 +1156,83 @@ emp_ned_slot4_colony_branch = {
 	}
 	has_country_shield = yes
 	
-	emp_ned_explore_caribbean = {
-		icon = explore_caribbean
-		required_missions = { emp_ned_charter_the_wic }
+	
+	emp_ned_charter_the_wic = {
+		icon = charter_the_wic
+		required_missions = { cho_ned_mercator }
 		position = 6
-		completed_by = 1550.1.1
+		completed_by = 1621.6.3
+		
+		provinces_to_highlight = {
+			region = guinea_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			has_discovered = ROOT
+		}
+		
+		trigger = {
+			num_of_owned_provinces_with = {
+				region = guinea_region
+				value = 6
+			}
+		}
+		effect = {
+			add_country_modifier = {
+					name = ned_west_indies_charter
+					duration = 7300
+			}
+		}
+	}
+	
+	cho_ned_discover_hudson_bay = {
+		icon = settle_north_america
+		required_missions = { emp_ned_charter_the_wic }
+		position = 7
+		completed_by = 1640.1.1
+		
+		provinces_to_highlight = {
+			area = new_york_area
+			has_discovered = ROOT
+			NOT = { owned_by = ROOT }
+		}
 		
 		trigger = {
 			if = {
 				limit = {
 					is_random_new_world = yes
 				}
-				custom_trigger_tooltip = {
-					tooltip = ned_discovered_new_world
-					new_world = {
-						has_discovered = ROOT
-					}
-				}
 			}
 			else = {
-				custom_trigger_tooltip = {
-					tooltip = miss_discover_caribbean
-					colonial_the_carribean = {
-						has_discovered = ROOT
-					}
+				new_york_area = {
+					type = all
+					has_discovered = ROOT
 				}
 			}
 		}
 		
 		effect = {
-			add_prestige = 15
-			add_country_modifier = {
-				name = "the_unknown_frontier"
-				duration = 5475
+			if = {
+				limit = {
+					is_random_new_world = yes
+				}
 			}
+			else = {
+				add_country_modifier = {
+					name = "por_brazil_colonial"
+					duration = 5475
+				}
+			}
+			
 		}
 	}
 	
 	emp_ned_settle_north_america = {
 		icon = settle_north_america
-		required_missions = { emp_ned_explore_caribbean }
-		position = 7
+		required_missions = { cho_ned_discover_hudson_bay }
+		position = 8
 		completed_by = 1640.1.1
 		
 		provinces_to_highlight = {
-			colonial_region = colonial_eastern_america
+			area = new_york_area
 			has_discovered = ROOT
 			NOT = { owned_by = ROOT }
 		}
@@ -1228,19 +1249,17 @@ emp_ned_slot4_colony_branch = {
 					}
 				}
 			}
+			else_if = {
+				limit = { NOT = { 965 = { is_city = yes } } }
+				965 = { owned_by = ROOT is_city = yes }
+			}
 			else = {
-				custom_trigger_tooltip = {
-					tooltip = miss_discover_eastern_america
-					colonial_eastern_america = {
-						has_discovered = ROOT
+				OR = {
+					new_york_area = {
+						owned_by = ROOT is_city = yes
 					}
-				}
-				custom_trigger_tooltip = {
-					tooltip = miss_colonize_eastern_america
-					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-						value = 1
-						colonial_region = colonial_eastern_america
-						is_city = yes
+					delaware_valley_area = {
+						owned_by = ROOT is_city = yes
 					}
 				}
 			}
@@ -1251,6 +1270,25 @@ emp_ned_slot4_colony_branch = {
 				name = "por_brazil_colonial"
 				duration = 5475
 			}
+		}
+	}
+	
+	cho_ned_beaver_fur_trade = {
+		icon = settle_north_america
+		required_missions = { emp_ned_settle_north_america }
+		position = 8
+		completed_by = 1640.1.1
+		
+		trigger = {
+			any_ally = { 
+				# OR = {
+				culture_group = iroquoian
+				# }
+			}
+		}
+		
+		effect = {
+			#Beaver Fur
 		}
 	}
 }
@@ -1536,10 +1574,87 @@ emp_ned_slot5_colony_branch = {
 	}
 	has_country_shield = yes
 	
-	emp_ned_colonize_brazil = {
-		icon = colonize_brazil
+	
+	emp_ned_explore_caribbean = {
+		icon = explore_caribbean
+		required_missions = { emp_ned_charter_the_wic }
+		position = 7
+		completed_by = 1550.1.1
+		
+		provinces_to_highlight = {
+			colonial_region = colonial_the_carribean
+		}
+		
+		trigger = {
+			if = {
+				limit = {
+					is_random_new_world = yes
+				}
+				custom_trigger_tooltip = {
+					tooltip = ned_discovered_new_world
+					new_world = {
+						owned_by = ROOT is_city = yes
+					}
+				}
+			}
+			else = {
+				custom_trigger_tooltip = {
+					tooltip = miss_discover_caribbean
+					colonial_the_carribean = {
+						owned_by = ROOT is_city = yes
+					}
+				}
+			}
+		}
+		
+		effect = {
+			add_prestige = 15
+			add_country_modifier = {
+				name = "the_unknown_frontier"
+				duration = 5475
+			}
+		}
+	}
+	
+	cho_ned_settle_suriname = {
+		icon = explore_caribbean
 		required_missions = { emp_ned_explore_caribbean }
 		position = 7
+		completed_by = 1550.1.1
+		
+		provinces_to_highlight = {
+			area = suriname_area
+		}
+		
+		trigger = {
+			if = {
+				limit = {
+					is_random_new_world = yes
+				}
+				custom_trigger_tooltip = {
+					tooltip = ned_discovered_new_world
+					new_world = {
+						has_discovered = ROOT
+					}
+				}
+			}
+			else = {
+				suriname_area = {
+					owned_by = ROOT is_city = yes
+				}
+			}
+		}
+		
+		effect = {
+			add_prestige = 15
+			#sugar?
+		}
+	}
+	
+	emp_ned_colonize_brazil = {
+		icon = colonize_brazil
+		required_missions = { cho_ned_settle_suriname }
+		position = 9
 		completed_by = 1650.1.1
 		
 		provinces_to_highlight = {

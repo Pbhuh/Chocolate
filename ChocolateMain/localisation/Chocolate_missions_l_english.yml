@@ -28,6 +28,7 @@
  conquer_silesia_title:0 "Return Silesia"
  conquer_silesia_desc:0 "Return Silesia"
  
+ #################
  #Low Countries
  
  cho_ned_build_up_navy_title: "Build Up the Navy"
@@ -48,8 +49,14 @@
  cho_ned_mercator_title: "Mercator"
  cho_ned_mercator_desc: "Mercator"
  
- emp_ned_baltic_bulk_trades_title: "Moedernegotie"
- emp_ned_baltic_bulk_trades_desc: "Moedernegotie"
+ cho_ned_kaapstad_title: "Kaapstad"
+ cho_ned_kaapstad_desc: "Kaapstad"
  
- emp_ned_challenge_spanish_power_title: "Zeemacht"
- emp_ned_challenge_spanish_power_desc: "Zeemacht"
+ cho_ned_beaver_fur_trade_title: "Beaver Fur Trade"
+ cho_ned_beaver_fur_trade_desc: "Beaver Fur Trade"
+ 
+ cho_ned_discover_hudson_bay_title: "Discover Hudson Bay"
+ cho_ned_discover_hudson_bay_desc: "Discover Hudson Bay"
+ 
+ cho_ned_settle_suriname_title: "Settle Suriname"
+ cho_ned_settle_suriname_desc: "Settle Suriname"

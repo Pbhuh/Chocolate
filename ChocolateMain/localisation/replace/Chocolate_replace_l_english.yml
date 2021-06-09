@@ -43,3 +43,14 @@
  ryazanian: "Severian"
  saxon: "Upper Saxon"
  ruthenian: "Kievan"
+ 
+ #MISSIONS
+ #dutch 
+ emp_ned_baltic_bulk_trades_title: "Moedernegotie"
+ emp_ned_baltic_bulk_trades_desc: "Moedernegotie"
+ emp_ned_challenge_spanish_power_title:1 "Zeemacht"
+ emp_ned_challenge_spanish_power_desc:1 "Zeemacht"
+ emp_ned_discover_australia_title: "Land in New Holland"
+ emp_ned_discover_australia_desc: "Land in New Holland"
+ emp_ned_settle_north_america_title: "Settle New Amsterdam"
+ emp_ned_settle_north_america_desc: "Settle New Amsterdam"
