@@ -1392,7 +1392,7 @@ gc_spain_5_b = {
 
 	gc_spa_spanish_netherlands = {
 		icon = mission_spanish_netherlands
-		required_missions = { gc_cas_spa_italian_ambition }
+		required_missions = { }
 		position = 5
 
 		provinces_to_highlight = {
