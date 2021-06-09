@@ -80,7 +80,7 @@ ned_reconquest_group = {
 				area = frisia_area
 				area = gelre_area
 			}
-			NOT = { owned_by = ROOT }}
+			NOT = { owned_by = ROOT }
 		}
 		
 		trigger = {

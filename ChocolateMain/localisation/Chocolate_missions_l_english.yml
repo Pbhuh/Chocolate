@@ -37,14 +37,17 @@
  cho_ned_kaasmarkten_title: "Cheese Markets"
  cho_ned_kaasmarkten_desc: "Cheese Markets"
  
+ cho_ned_cloth_industry_title: "Flemish Cloth"
+ cho_ned_cloth_industry_desc: "Flemish Cloth"
+ 
  cho_ned_leo_belgicus_title: "Leo Belgicus"
  cho_ned_leo_belgicus_desc: "Leo Belgicus"
  
  cho_ned_franeker_university_title: "Franeker University"
- cho_ned_franeker_university_desc: "Franeker University"
+ cho_ned_franeker_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
  
  cho_ned_leuven_university_title: "Leuven University"
- cho_ned_leuven_university_desc: "Leuven University"
+ cho_ned_leuven_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
  
  cho_ned_mercator_title: "Mercator"
  cho_ned_mercator_desc: "Mercator"
@@ -53,10 +56,13 @@
  cho_ned_kaapstad_desc: "Kaapstad"
  
  cho_ned_beaver_fur_trade_title: "Beaver Fur Trade"
- cho_ned_beaver_fur_trade_desc: "Beaver Fur Trade"
+ cho_ned_beaver_fur_trade_desc: "The Americas produce many lucrative goods which we would be foolish to ignore. We could perhaps engage in the beaver fur trade and seek some sort of accommodation with the natives."
  
  cho_ned_discover_hudson_bay_title: "Discover Hudson Bay"
  cho_ned_discover_hudson_bay_desc: "Discover Hudson Bay"
  
  cho_ned_settle_suriname_title: "Settle Suriname"
  cho_ned_settle_suriname_desc: "Settle Suriname"
+ 
+ cho_ned_english_wool_title: "English Wool"
+ cho_ned_english_wool_desc: "English Wool"

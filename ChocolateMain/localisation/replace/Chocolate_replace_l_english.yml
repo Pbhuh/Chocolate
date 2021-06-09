@@ -47,10 +47,14 @@
  #MISSIONS
  #dutch 
  emp_ned_baltic_bulk_trades_title: "Moedernegotie"
- emp_ned_baltic_bulk_trades_desc: "Moedernegotie"
+ #emp_ned_baltic_bulk_trades_desc: "Moedernegotie"
  emp_ned_challenge_spanish_power_title:1 "Zeemacht"
- emp_ned_challenge_spanish_power_desc:1 "Zeemacht"
+ emp_ned_challenge_spanish_power_desc:1 "Our rivals constantly eye our trade and even our lands with clearly envious eyes. We must be ready to fend them off!"
  emp_ned_discover_australia_title: "Land in New Holland"
- emp_ned_discover_australia_desc: "Land in New Holland"
+ #emp_ned_discover_australia_desc: "Land in New Holland"
  emp_ned_settle_north_america_title: "Settle New Amsterdam"
- emp_ned_settle_north_america_desc: "Settle New Amsterdam"
+ emp_ned_settle_north_america_desc: "The Americas produce many lucrative goods which we would be foolish to ignore. It's vital that we establish a presence in the north, where we could perhaps found a city. This city could become a major world center of trade."
+ emp_ned_reform_the_generality_lands_title: "Modernize the Estates"
+ #emp_ned_reform_the_generality_lands_desc: "Modernize the Estates"
+ emp_ned_the_true_freedom_title: "Stock Exchange"
+ emp_ned_merge_the_stadtholders_title: "Maurician Reforms"

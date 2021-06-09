@@ -431,13 +431,16 @@ emp_ned_slot3_branch = {
 	potential = {
 		has_dlc = "Emperor"
 		OR = {
-			tag = NED
+			AND = { 
+				tag = NED
+				NOT = { was_tag = BRB was_tag = FLA }
+			}
 			tag = HOL
-			tag = FLA
+			#tag = FLA
 			tag = UTR
 			tag = GEL
 			tag = FRI
-			tag = BRB
+			#tag = BRB
 		}
 		NOT = { map_setup = map_setup_random }
 	}
@@ -519,7 +522,6 @@ emp_ned_slot3_branch = {
 	#	}
 	#}
 }
-
 
 emp_ned_slot2_ned_branch = { #Leiden
 	slot = 3
@@ -672,10 +674,96 @@ emp_ned_slot2_ned_fla_branch = { #Leuven
 	}
 	potential = {
 		has_dlc = "Emperor"
-		primary_culture = flemish
+		OR = {
+			tag = BRB
+			tag = FLA
+			was_tag = BRB
+			was_tag = FLA
+		}
 		NOT = { map_setup = map_setup_random }
 	}
 	has_country_shield = yes
+	
+	cho_ned_cloth_industry = {
+		icon = mission_entrepot_of_india
+		required_missions = { }
+		position = 1
+
+		provinces_to_highlight = {
+			trade_goods = cloth
+		}
+
+		trigger = { 
+			cloth = 3 marketplace = 2
+		}
+
+		effect = { 
+			#add_casus_belli = {
+			#	target = HSA
+			#	type = cb_trade_conflict
+			#	months = 120
+			#}
+			#45 = {
+			#	add_trade_modifier = {
+			#		who = ROOT
+			#		duration = 5475
+			#		power = 15
+			#		key = STRONG_MERCHANTS
+			#	}
+			#}
+			add_years_of_income = 0.5
+			#PLACEHOLDER
+		}
+	}
+	
+	cho_ned_english_wool = {
+		icon = support_the_bulk_trades
+		required_missions = { cho_ned_cloth_industry emp_ned_sea_beggars }
+		position = 3
+		#completed_by = 1550.1.1
+		
+		trigger = {
+			if = {
+				limit = {
+					NOT = {
+						exists = GBR
+					}
+				}
+				OR = {
+					AND = {
+						alliance_with = ENG
+						reverse_has_opinion = {
+							who = ENG
+							value = 100
+						}
+					}
+					is_rival = ENG
+				}
+			}
+			else_if = {
+				limit = { 
+					exists = GBR
+				}
+				OR = {
+					AND = {
+						alliance_with = GBR
+						reverse_has_opinion = {
+							who = GBR
+							value = 100
+						}
+					}
+					is_rival = GBR
+				}
+			}
+			else = {
+				wool = 4
+			}
+		}
+		effect = {
+			add_years_of_income = 0.5
+			#add_power_projection = 10
+		}
+	}
 	
 	cho_ned_leuven_university = {
 		icon = leiden_university
@@ -1114,6 +1202,17 @@ emp_ned_slot4_branch = { # Statists
 				name = "ned_dutch_free_trade"
 				duration = -1
 			}
+			if = { limit = { owns = 97 }
+			97 = {	add_building = stock_exchange }
+			}
+			else = {
+				random_owned_province = {
+					limit = { 
+						continent = europe
+					}
+					add_building = stock_exchange
+				}
+			}
 			if = {
 				limit = {
 					OR = {
@@ -1170,11 +1269,18 @@ emp_ned_slot4_colony_branch = {
 		}
 		
 		trigger = {
-			num_of_owned_provinces_with = {
-				region = guinea_region
-				value = 6
+			1466 = {
+				trade_share = {
+					country = ROOT
+					share = 33
+				}
 			}
 		}
+	#	effect = {
+	#		add_country_modifier = {
+	#			name = ned_dutch_overseas_trade
+	#			duration = 7300
+	#		}
 		effect = {
 			add_country_modifier = {
 					name = ned_west_indies_charter
@@ -1276,19 +1382,34 @@ emp_ned_slot4_colony_branch = {
 	cho_ned_beaver_fur_trade = {
 		icon = settle_north_america
 		required_missions = { emp_ned_settle_north_america }
-		position = 8
+		position = 9
 		completed_by = 1640.1.1
 		
 		trigger = {
-			any_ally = { 
+			#any_ally = { 
 				# OR = {
-				culture_group = iroquoian
+			#	culture_group = iroquoian
+			#	has_divert_trade = yes #???
 				# }
+			#}
+			OR = {
+				any_owned_province = { colonial_region = colonial_eastern_america trade_goods = fur }
+				any_ally = { 
+					culture_group = iroquoian
+					any_owned_province = { trade_goods = fur }
+				}
 			}
 		}
 		
 		effect = {
-			#Beaver Fur
+			1500 = {
+				add_trade_modifier = {
+					who = ROOT
+					duration = 5475
+					power = 50
+					key = DUTCH_DEJIMA #TEMPORARY
+				}
+			}
 		}
 	}
 }
@@ -1314,21 +1435,11 @@ emp_ned_slot5_branch = { # Orangists
 		completed_by = 1580.1.1
 		
 		trigger = {
-			if = {
-				limit = {
-					has_estate = estate_nobles
-				}
-				estate_loyalty = {
-					estate = estate_nobles
-					loyalty = 50
-				}
-			}
-			else_if = {
-				army_tradition = 50
-			}
+			army_tradition = 50
+			army_professionalism = 0.30
 		}
 		effect = {
-			add_mil_power = 100
+			add_mil_power = 250
 			if = {
 				limit = {
 					OR = {
