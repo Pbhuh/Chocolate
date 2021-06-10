@@ -1,0 +1,16 @@
+defined_text = {
+    name = GetPeasantsName
+
+    text = {
+        localisation_key = string_peasants
+        trigger = {
+           has_reform = peasants_republic
+        }
+    }
+	#text = {
+    #   localisation_key = string_serfdom
+    #    trigger = {
+	#		#has_estate_privilege = estate_peasants_serfdom
+	#	}
+    #}
+}

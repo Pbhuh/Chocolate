@@ -3,8 +3,8 @@ hollandse_polders = {
 	start = 97
 	
 	# date built in real life (so anything built during game time will be there if you start a game after that date)
-	#date = 1612.1.1
-	date = 1444.1.1 #will add a decision later
+	date = 1612.1.1
+	#date = 1444.1.1 #will add a decision later
 	
 	#time to build
 	time = {
@@ -12,7 +12,7 @@ hollandse_polders = {
 	}
 	
 	#how much to build one
-	build_cost = 0
+	build_cost = 1000
 	
 	#can we move it?
 	can_be_moved = no
@@ -463,6 +463,7 @@ dannevirke = {
 }
 
 kaaba = {
+	#PENDING MERGER
 	# province it starts in
 	start = 385
 	
@@ -1869,7 +1870,7 @@ brandenburg_tor = {
 	start = 50
 	
 	# date built in real life (so anything built during game time will be there if you start a game after that date)
-	date = 1444.1.1 #1788 will add a decision later
+	date = 1788.1.1 #1788 will add a decision later
 	
 	#time to build
 	time = {
@@ -1877,7 +1878,7 @@ brandenburg_tor = {
 	}
 	
 	#how much to build one
-	build_cost = 0
+	build_cost = 1000
 	
 	#can we move it?
 	can_be_moved = no
@@ -1886,7 +1887,7 @@ brandenburg_tor = {
 	move_days_per_unit_distance = 10
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 0
+	starting_tier = 1
 	
 	#project type
 	type = monument
@@ -2338,6 +2339,7 @@ moldovan_churches = {
 
 
 holy_city_jerusalem = {
+	#PENDING MERGER
 	# province it starts in
 	start = 379
 	
@@ -2570,6 +2572,7 @@ holy_city_jerusalem = {
 }
 
 mosque_djenne = {
+	#PENDING MERGER
 	# province it starts in
 	start = 1134
 	
