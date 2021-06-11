@@ -14,3 +14,33 @@ defined_text = {
 	#	}
     #}
 }
+defined_text = {
+    name = GetGuildsName
+
+    text = {
+        localisation_key = string_guilds
+        trigger = {
+		   always = yes
+        }
+    }
+}
+defined_text = {
+    name = GetTradersName
+
+    text = {
+        localisation_key = string_traders
+        trigger = {
+		   always = yes
+        }
+    }
+}
+defined_text = {
+    name = GetAristocratsName
+
+    text = {
+        localisation_key = string_aristocrats
+        trigger = {
+		   always = yes
+        }
+    }
+}

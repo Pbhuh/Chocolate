@@ -2215,6 +2215,36 @@ pick_random_estate_if_present = {
 			$estate_action$ = estate_peasants
 			]
 		}
+		1 = { 
+			trigger = {
+				has_estate = estate_guilds
+				NOT = { has_country_flag = estate_guilds_$flag$ }
+			}
+			set_country_flag = estate_guilds_$flag$
+			[[estate_action]
+			$estate_action$ = estate_guilds
+			]
+		}
+		1 = { 
+			trigger = {
+				has_estate = estate_traders
+				NOT = { has_country_flag = estate_traders_$flag$ }
+			}
+			set_country_flag = estate_traders_$flag$
+			[[estate_action]
+			$estate_action$ = estate_traders
+			]
+		}
+		1 = { 
+			trigger = {
+				has_estate = estate_aristocrats
+				NOT = { has_country_flag = estate_aristocrats_$flag$ }
+			}
+			set_country_flag = estate_aristocrats_$flag$
+			[[estate_action]
+			$estate_action$ = estate_aristocrats
+			]
+		}
 	}
 }
 
