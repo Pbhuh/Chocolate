@@ -379,6 +379,8 @@ severe_winter = {
 	4721 4722
 	# New North America
 	4871 4873 4894 4895 4897 4898 4899 4901 4902 4915 4916 4917 4918 4919 4920
+	#Carpathians
+	5603 
 }
 
 impassable = {
@@ -391,6 +393,7 @@ impassable = {
 	4807 4808 4843 4844
 	4924 4925 4926 4927 4928 4929 4930 4931 4932 4933
 	5601 5602 #extra sahara
+	5603 #Carpathians
 }
 
 mild_monsoon = {

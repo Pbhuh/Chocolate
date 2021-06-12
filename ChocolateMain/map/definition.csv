@@ -5013,9 +5013,9 @@ province;red;green;blue;x;x
 5570;178;192;70;Arad;
 5571;178;202;71;Kassa;
 5572;178;212;72;Szatmar;
-5573;158;99;99;UNUSED;
-5574;158;99;99;UNUSED;
-5575;158;99;99;UNUSED;
+5573;178;222;73;Esztergom;
+5574;178;232;74;Bereg;
+5575;178;242;75;Krasso;
 5576;158;99;99;UNUSED;
 5577;158;99;99;UNUSED;
 5578;158;99;99;UNUSED;
@@ -5042,8 +5042,8 @@ province;red;green;blue;x;x
 5600;63;112;172;GulfOfDanzig;
 5601;178;10;65;GreatSandSea;
 5602;178;10;75;EgyptWesternDesert;
-5603;158;99;99;WesternCarpathian;
-5604;158;99;99;SouthernCarpathian;
+5603;178;10;85;WesternCarpathian;
+5604;178;10;95;SouthernCarpathian;
 5605;158;99;99;UNUSED;
 5606;158;99;99;UNUSED;
 5607;158;99;99;UNUSED;

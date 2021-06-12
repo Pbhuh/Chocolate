@@ -37,6 +37,9 @@
  southern_bohemia_area_name: "Southern Bohemia" 
  southern_bohemia_area_adj: "Southern Bohemian"  
  
+ subcarpathia_area: "Subcarpathia"
+ subcarpathia_area_name: "Subcarpathia"
+ subcarpathia_area_adj: "Subcarpathian"
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"
@@ -69,3 +72,8 @@
  new_york_area: "Manhattan"
  new_york_area_name: "Manhattan"
  new_york_area_adj: "Manhattanener"
+ 
+ southern_transylvania_area: "Banat"
+ southern_transylvania_area_name: "Banat"
+ southern_transylvania_area_adj: "Banatian"
+ 
