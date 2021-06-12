@@ -125,7 +125,6 @@ each_estate_effect = {
 			$jains_effect$
 		]
 	}
-	
 	if = {
 		limit = {
 			has_estate = estate_peasants
@@ -135,6 +134,39 @@ each_estate_effect = {
 		]
 		[[peasants_effect]
 			$peasants_effect$
+		]
+	}
+	if = {
+		limit = {
+			has_estate = estate_guilds
+		}
+		[[effect]
+			$effect$
+		]
+		[[guilds_effect]
+			$guilds_effect$
+		]
+	}
+	if = {
+		limit = {
+			has_estate = estate_aristocrats
+		}
+		[[effect]
+			$effect$
+		]
+		[[aristocrats_effect]
+			$aristocrats_effect$
+		]
+	}
+	if = {
+		limit = {
+			has_estate = estate_traders
+		}
+		[[effect]
+			$effect$
+		]
+		[[traders_effect]
+			$traders_effect$
 		]
 	}
 }
@@ -444,7 +476,77 @@ reduce_estate_peasants_loyalty_effect = {
 	}
 }
 
+#Guilds
+add_estate_guilds_loyalty_effect = {
+	if = {
+		limit = {
+			has_estate = estate_guilds
+		}
+		add_estate_loyalty = {
+			estate = estate_guilds
+			loyalty = 10
+		}
+	}
+}
+reduce_estate_guilds_loyalty_effect = {
+	if = {
+		limit = {
+			has_estate = estate_guilds
+		}
+		add_estate_loyalty = {
+			estate = estate_guilds
+			loyalty = -10
+		}
+	}
+}
 
+#Aristocrats
+add_estate_aristocrats_loyalty_effect = {
+	if = {
+		limit = {
+			has_estate = estate_aristocrats
+		}
+		add_estate_loyalty = {
+			estate = estate_aristocrats
+			loyalty = 10
+		}
+	}
+}
+reduce_estate_aristocrats_loyalty_effect = {
+	if = {
+		limit = {
+			has_estate = estate_aristocrats
+		}
+		add_estate_loyalty = {
+			estate = estate_aristocrats
+			loyalty = -10
+		}
+	}
+}
+
+#Traders
+add_estate_traders_loyalty_effect = {
+	if = {
+		limit = {
+			has_estate = estate_traders
+		}
+		add_estate_loyalty = {
+			estate = estate_traders
+			loyalty = 10
+		}
+	}
+}
+reduce_estate_traders_loyalty_effect = {
+	if = {
+		limit = {
+			has_estate = estate_traders
+		}
+		add_estate_loyalty = {
+			estate = estate_traders
+			loyalty = -10
+		}
+	}
+}
 #Estate Privilege on_action effects
 
 on_religion_change_estate_privileges_effect = {
@@ -2227,22 +2329,22 @@ pick_random_estate_if_present = {
 		}
 		1 = { 
 			trigger = {
-				has_estate = estate_traders
-				NOT = { has_country_flag = estate_traders_$flag$ }
-			}
-			set_country_flag = estate_traders_$flag$
-			[[estate_action]
-			$estate_action$ = estate_traders
-			]
-		}
-		1 = { 
-			trigger = {
 				has_estate = estate_aristocrats
 				NOT = { has_country_flag = estate_aristocrats_$flag$ }
 			}
 			set_country_flag = estate_aristocrats_$flag$
 			[[estate_action]
 			$estate_action$ = estate_aristocrats
+			]
+		}
+		1 = { 
+			trigger = {
+				has_estate = estate_traders
+				NOT = { has_country_flag = estate_traders_$flag$ }
+			}
+			set_country_flag = estate_traders_$flag$
+			[[estate_action]
+			$estate_action$ = estate_traders
 			]
 		}
 	}

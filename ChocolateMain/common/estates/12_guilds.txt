@@ -60,6 +60,16 @@ estate_guilds =
 	}
 
 	agendas = {
+		estate_guilds_build_university_in_y
+		estate_guilds_develop_x
+		estate_guilds_build_production_building_in_y
+		estate_guilds_build_manufactory_in_y
+		estate_guilds_hire_advisor
+		estate_guilds_fire_advisor
+		estate_guilds_reduce_war_exhaustion
+		estate_guilds_recover_stability
+		estate_guilds_increase_stability
+		estate_guilds_reduce_overextension
 	}
 	
 	influence_from_dev_modifier = 1.0
