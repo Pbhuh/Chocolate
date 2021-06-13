@@ -2,7 +2,7 @@
 
 owner = CMR
 controller = CMR
-capital = "Mülhausen"
+capital = "Colmar"
 is_city = yes
 culture = swabian
 religion = catholic

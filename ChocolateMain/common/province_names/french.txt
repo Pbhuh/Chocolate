@@ -309,7 +309,7 @@
 3003 = "Negroponte"
 4708 = "Frisingue"
 4710 = "Brigance"
-4765 = { "Mulhouse" "Mulhouse" }
+4765 = { "Colmar" "Colmar" }
 4767 = "Deux-Ponts"
 4768 = "Juliers"
 4769 = "Lille"

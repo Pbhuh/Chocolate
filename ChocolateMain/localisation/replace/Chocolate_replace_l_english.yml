@@ -14,8 +14,8 @@
  PROV4381:1 "Overijssel"
  PROV4740:1 "Ticino"
  PROV4741:1 "Halberstadt"
- PROV4765: "Colmar"
- PROV4770: "Den Bosch"
+ PROV4765:1 "Colmar"
+ PROV4770:1 "Den Bosch"
   
  PROV_ADJ12:1 "Copenhagener"
  PROV_ADJ170:1 "Brest"
@@ -26,9 +26,9 @@
  PROV_ADJ1775:1 "Kieler"
  PROV_ADJ4381:1 "Overijsselian"
  PROV_ADJ4740:1 "Ticinoan"
- PROV_ADJ4741:1 "Halberstadter"e"
- PROV_ADJ4765: "Colmarian"
- PROV_ADJ4770: "Den Boschs 
+ PROV_ADJ4741:1 "Halberstadter"
+ PROV_ADJ4765:1 "Colmarian"
+ PROV_ADJ4770:1 "Den Boschs 
  
  #Countries
  BRE: "Bremen-City"
