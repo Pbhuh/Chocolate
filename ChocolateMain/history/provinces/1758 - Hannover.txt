@@ -1,7 +1,7 @@
 #1758 - Hannover
 
-owner = BRU
-controller = BRU
+owner = CLB
+controller = CLB
 culture = lower_saxon
 religion = catholic
 capital = "Hannover"
@@ -11,7 +11,6 @@ base_tax = 8
 base_production = 8
 base_manpower = 8
 is_city = yes
-add_core = BRU
 add_core = CLB
 
 
@@ -23,7 +22,7 @@ discovered_by = ottoman
 
 
 1529.1.1 = { religion = protestant }
-1648.1.1 = { owner = CLB controller = CLB add_core = CLB remove_core = BRU }
+#1648.1.1 = { owner = CLB controller = CLB add_core = CLB remove_core = BRU }
 1692.1.1 = {
 	owner = HAN
 	controller = HAN

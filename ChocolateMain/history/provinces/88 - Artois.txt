@@ -13,7 +13,6 @@ base_tax = 12
 base_production = 12
 trade_goods = cloth
 base_manpower = 6
-add_core = PIC
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim

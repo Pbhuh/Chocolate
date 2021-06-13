@@ -1,9 +1,9 @@
 #139 - Hum
 
-owner = HRZ
-controller = HRZ
-culture = bosnian
-religion = catholic
+owner = DSS
+controller = DSS
+culture = serbian
+religion = orthodox
 capital = "Mostar"	# Unofficial capital of Herzegovina
 trade_goods = wool
 hre = no
@@ -11,8 +11,8 @@ base_tax = 6
 base_production = 6
 base_manpower = 4
 is_city = yes
-add_core = BOS
-add_core = HRZ
+add_claim = BOS
+add_core = DSS
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL

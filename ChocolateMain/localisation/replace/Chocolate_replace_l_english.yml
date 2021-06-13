@@ -14,8 +14,9 @@
  PROV4381:1 "Overijssel"
  PROV4740:1 "Ticino"
  PROV4741:1 "Halberstadt"
+ PROV4765: "Colmar"
  PROV4770: "Den Bosch"
- 
+  
  PROV_ADJ12:1 "Copenhagener"
  PROV_ADJ170:1 "Brest"
  PROV_ADJ188:1 "Metzian"
@@ -25,8 +26,9 @@
  PROV_ADJ1775:1 "Kieler"
  PROV_ADJ4381:1 "Overijsselian"
  PROV_ADJ4740:1 "Ticinoan"
- PROV_ADJ4741:1 "Halberstadter"
- PROV_ADJ4770: "Den Boschse" 
+ PROV_ADJ4741:1 "Halberstadter"e"
+ PROV_ADJ4765: "Colmarian"
+ PROV_ADJ4770: "Den Boschs 
  
  #Countries
  BRE: "Bremen-City"
@@ -59,6 +61,9 @@
  emp_ned_the_true_freedom_title: "Stock Exchange"
  emp_ned_merge_the_stadtholders_title: "Maurician Reforms"
  gc_cas_spa_spanish_main_title: "The [Root.GetAdjective] Main"
+ 
+ emp_ned_leiden_university_title: "[Root.GetUniNameNetherlands] University"
+ emp_ned_leiden_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
  
  transylvania_area: "Transylvania"
  transylvania_area_name: "Transylvania"

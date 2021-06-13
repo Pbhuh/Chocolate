@@ -1,0 +1,14 @@
+fix_polish_cavalry = {
+	cavalry_power = 0.15
+}
+
+#missions
+
+ned_leuven_faculty = {
+	advisor_pool = 1
+	advisor_cost = -0.1
+}
+ned_franeker_faculty = {
+	advisor_pool = 1
+	advisor_cost = -0.1
+}

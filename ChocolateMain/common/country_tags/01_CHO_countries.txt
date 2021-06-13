@@ -22,6 +22,7 @@ FUB = "countries/Furstenberg.txt"
 HOH = "countries/Hohenzollern.txt"
 MND = "countries/Minden.txt"
 DRM = "countries/Darmstadt.txt"
+CMR = "countries/Colmar.txt"
 
 #Low Countries
 ARS = "countries/Artois.txt"

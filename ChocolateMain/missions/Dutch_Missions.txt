@@ -36,6 +36,12 @@ ned_reconquest_group = {
 		effect = {
 			add_mil_power = 100
 			add_legitimacy = 25
+			custom_tooltip = every_neighbour_province_claimed
+			hidden_effect = {
+			every_owned_province = {
+				every_neighbor_province = { limit = { NOT = { owned_by = ROOT } region = low_countries_region } add_permanent_claim = ROOT }
+			}
+			}
 		}
 	}
 	
@@ -54,7 +60,7 @@ ned_reconquest_group = {
 		
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				value = 12
+				value = 10
 				region = low_countries_region
 			}
 		}
@@ -62,6 +68,31 @@ ned_reconquest_group = {
 		effect = {
 			add_legitimacy = 10
 			add_treasury = 100
+			holland_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			flanders_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			brabant_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			#north_brabant_area = {
+			#	type = all
+			#	owned_by = ROOT
+			#}
+			frisia_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			gelre_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			
 		}
 	}
 	

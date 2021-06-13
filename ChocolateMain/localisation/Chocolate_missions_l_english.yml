@@ -43,12 +43,6 @@
  cho_ned_leo_belgicus_title: "Leo Belgicus"
  cho_ned_leo_belgicus_desc: "Leo Belgicus"
  
- cho_ned_franeker_university_title: "Franeker University"
- cho_ned_franeker_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
- 
- cho_ned_leuven_university_title: "Leuven University"
- cho_ned_leuven_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
- 
  cho_ned_mercator_title: "Mercator"
  cho_ned_mercator_desc: "Mercator"
  
@@ -66,3 +60,19 @@
  
  cho_ned_english_wool_title: "English Wool"
  cho_ned_english_wool_desc: "English Wool"
+ 
+ string_leuven: "Leuven"
+ string_leiden: "Leiden"
+ string_franeker: "Franeker"
+ 
+ gc_ara_spanish_armada_title:0 "Spanish Armada"
+ gc_ara_spanish_armada_desc:0 "We must be ready to combat the rise of heresy in Europe, and to do so we will need a fleet to rival even that of England. Our Great and Most Fortunate Navy must be able to withstand any foe and any storm."
+ gc_ara_invade_england_title:0 "Invade England"
+ gc_ara_invade_england_desc:0 "We cannot allow the British Isles to fall to heresy! To protect the faith, we must embark our soldiers onto the Armada and set sail for England, where we will attempt to seize the reins of government by force."
+ gc_ara_spanish_netherlands_title:0 "Spanish Netherlands"
+ gc_ara_spanish_netherlands_desc:0 "Our claims to Flanders and Wallonia must be enforced, whether by diplomacy or by the sword. In addition, we must combat any heresy that emerges in the Low Countries."
+ gc_ara_austrian_union_title:0 "The Austrian Succession"
+ gc_ara_austrian_union_desc:0 "The Habsburgs of Austria have liberally married their offspring into just about every noble house in Europe. While this put them in the good graces of many nations, their policy is a double-edged sword; strategic marriages have united the thrones of many nations, but the fruit of these unions also inherit claims upon Austria itself."
+ gc_ara_hre_title:0 "Universal Monarchy"
+ gc_ara_hre_desc:0 "It is time for Spain to create a universal Catholic monarchy in Europe. To do so we must lay claim to the Imperial Throne of the Holy Roman Empire in perpetuity, abolishing the electors and making the succession hereditary."
+ 

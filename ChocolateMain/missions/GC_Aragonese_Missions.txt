@@ -1094,7 +1094,7 @@ gc_spain_4_b = {
 	}
 	has_country_shield = yes
 
-	gc_spa_spanish_armada = {
+	gc_ara_spanish_armada = {
 		icon = mission_spanish_armada
 		required_missions = { gc_spa_spanish_netherlands }
 		position = 7
@@ -1198,7 +1198,7 @@ gc_spain_4_b = {
 			}
 		}
 	}
-	gc_spa_invade_england = {
+	gc_ara_invade_england = {
 		icon = mission_invade_england
 		required_missions = { gc_spa_spanish_armada }
 
@@ -1526,7 +1526,7 @@ gc_spain_5_b = {
 	}
 	has_country_shield = yes
 
-	gc_spa_spanish_netherlands = {
+	gc_ara_spanish_netherlands = {
 		icon = mission_spanish_netherlands
 		required_missions = { }
 		position = 6
@@ -1618,7 +1618,7 @@ gc_spain_5_b = {
 			}
 		}
 	}
-	gc_spa_austrian_union = {
+	gc_ara_austrian_union = {
 		icon = mission_the_austrian_succession
 		required_missions = { gc_spa_spanish_netherlands }
 
@@ -1652,7 +1652,7 @@ gc_spain_5_b = {
 			}
 		}
 	}
-	gc_spa_hre = {
+	gc_ara_hre = {
 		icon = mission_imperial_spain
 		required_missions = { gc_spa_austrian_union }
 

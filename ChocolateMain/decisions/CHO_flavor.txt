@@ -125,4 +125,36 @@ country_decisions = {
 		}
 		ai_importance = 400 #
 	}
+	CHO_proclaim_saintsava = {
+		major = yes
+		potential = {
+			#bt_generic_can_form_potential_check = yes
+			NOT = { has_country_flag = proclaimed_DSS }
+			tag = DSS
+		}
+		allow = {
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			prestige = 25
+			ARA = {
+				has_opinion = {
+					who = ROOT
+					value = 100
+				}
+			}
+		}
+		effect = {
+			override_country_name = DuchySaintSava
+			add_prestige = 25
+			set_country_flag = proclaimed_DSS
+			ARA = { 
+				create_guarantee = DSS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400 #
+	}
 }

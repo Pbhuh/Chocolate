@@ -1,7 +1,7 @@
 #57 - Brunswick
 
-owner = BRU
-controller = BRU
+owner = WLF
+controller = WLF
 culture = lower_saxon
 religion = catholic
 capital = "Braunschweig"
@@ -12,7 +12,7 @@ base_production = 5
 base_manpower = 4
 is_city = yes
 fort_15th = yes #Strong City Fortifications
-add_core = BRU
+add_core = WLF
 
 
 

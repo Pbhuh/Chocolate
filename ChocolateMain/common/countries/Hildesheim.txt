@@ -2,7 +2,7 @@
 
 graphical_culture = westerngfx
 
-color = { 231  158  22 }
+color = { 195  104  228 }
 
 historical_idea_groups = {
 	religious_ideas

@@ -44,3 +44,27 @@ defined_text = {
         }
     }
 }
+
+
+defined_text = {
+    name = GetUniNameNetherlands
+
+    text = {
+        localisation_key = string_leuven
+        trigger = {
+		   primary_culture = flemish
+        }
+    }
+    text = {
+        localisation_key = string_leiden
+        trigger = {
+		   primary_culture = dutch
+        }
+    }
+    text = {
+        localisation_key = string_franeker
+        trigger = {
+		   primary_culture = frisian
+        }
+    }
+}

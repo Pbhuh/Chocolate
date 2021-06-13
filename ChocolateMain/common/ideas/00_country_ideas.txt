@@ -4791,7 +4791,10 @@ HRZ_ideas = {
 	}
 	
 	trigger = {
+		OR = {
 		tag = HRZ
+		tag = DSS
+		}
 	}
 	free = yes
 	
@@ -10731,7 +10734,10 @@ BRU_ideas = {
 		land_maintenance_modifier = -0.05
 	}
 	trigger = {
-		tag = BRU
+		OR = {
+			tag = BRU
+			tag = WLF
+		}
 	}
 	free = yes
 	

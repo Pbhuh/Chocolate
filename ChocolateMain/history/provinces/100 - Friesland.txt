@@ -12,6 +12,7 @@ base_production = 12
 trade_goods = livestock 
 base_manpower = 4
 add_core = FRI
+add_claim = HOL
 discovered_by = western
 discovered_by = eastern
 discovered_by = muslim

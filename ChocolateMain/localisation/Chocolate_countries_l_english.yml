@@ -31,6 +31,8 @@
  BRM_ADJ: "Bremener"
  ABT: "Albret"
  ABT_ADJ: "Abretian"
+ CMR: "Colmar"
+ CMR_ADJ: "Colmarian"
  
 
  OPV: "Opava"
@@ -46,6 +48,9 @@
  CRD_ADJ: "Cordoban"
  TLD_ADJ: "Toledan"
  EGE_ADJ: "Egerian"
+ 
+ DSS: "Hum"
+ DSS_ADJ: "Hummian"
 
  GTN: "Göttingen"
  HLD: "Hildesheim"
