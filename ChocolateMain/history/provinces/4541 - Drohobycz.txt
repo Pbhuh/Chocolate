@@ -12,7 +12,7 @@ base_manpower = 2
 capital = "Drohobycz"
 is_city = yes
 add_core = POL
-add_core = VOL
+add_core = HAL
 
 
 discovered_by = KAZ

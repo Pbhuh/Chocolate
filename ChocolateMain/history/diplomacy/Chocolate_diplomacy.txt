@@ -105,3 +105,36 @@ alliance = {
 	start_date = 1444.1.1
 	end_date = 1790.1.1
 }
+
+###
+
+vassal = {
+	first = LIV
+	second = RGA
+	start_date = 1440.2.22
+	end_date = 1500.1.1
+}
+vassal = {
+	first = LIV
+	second = DRP
+	start_date = 1440.2.22
+	end_date = 1500.1.1
+}
+vassal = {
+	first = LIV
+	second = OSL
+	start_date = 1440.2.22
+	end_date = 1500.1.1
+}
+vassal = {
+	first = LIV
+	second = KUR
+	start_date = 1440.2.22
+	end_date = 1500.1.1
+}
+guarantee = {
+	first = LIV
+	second = RIG
+	start_date = 1398.1.1
+	end_date = 1500.1.1
+}

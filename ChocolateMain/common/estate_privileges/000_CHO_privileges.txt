@@ -257,11 +257,92 @@ estate_nobles_silesian_strong_duchies = {
 		factor = 1
 		modifier = { #will lose it via invalid sooner or later
 			factor = 10
-			has_estate_privilege = estate_nobles_french_strong_duchies
+			has_estate_privilege = estate_nobles_silesian_strong_duchies
 		}
 	}
 }
 
+estate_church_livonian_confederation = {
+	icon = privilege_royal_authority
+	max_absolutism = -10
+	loyalty = 0.1
+	influence = 0.1
+	is_valid = {
+		OR = {
+			has_estate_privilege = estate_church_livonian_confederation
+			AND = {
+				#OR = {
+				tag = LIV
+				#tag = POL
+				#}
+				NOT = { has_estate_privilege = estate_nobles_strong_duchies }
+			}
+		}
+		OR = {
+			any_subject_country = {
+				is_march = yes
+			}
+			vassal = 1
+		}
+	}
+	can_select = {
+		if = {
+			limit = {
+				has_dlc = "Art of War"
+			}
+			custom_trigger_tooltip = {
+				tooltip = estate_nobles_strong_duchies_trigger_tooltip
+				calc_true_if = {
+					amount = 2
+					all_subject_country = {
+						OR = {
+							is_march = yes
+							is_vassal = yes
+						}
+					}
+				}
+			}
+		}
+		else = {
+			vassal = 2
+		}
+	}
+	on_granted = {
+		custom_tooltip = CHO_estates_weakened
+		hidden_effect = {
+			every_subject_country = { limit = { is_vassal = yes } 
+				add_country_modifier = { 
+					name = CHO_estate_privilege_vassal
+					duration = -1 
+				} 
+			} 
+		}
+	}
+	on_revoked = { 
+		custom_tooltip = CHO_estates_weakened_rem
+		hidden_effect = {
+		every_subject_country = { limit = { has_country_modifier = CHO_estate_privilege_vassal } 
+			remove_country_modifier = CHO_estate_privilege_vassal
+		}  
+		}
+	}
+	penalties = {
+		vassal_forcelimit_bonus = -0.3
+		vassal_income = -0.3
+	 	diplomatic_annexation_cost = 0.5
+	}
+	benefits = {
+		diplomatic_upkeep = 3
+		reduced_liberty_desire_on_same_continent = 10
+	}
+	ai_will_do = {
+		factor = 1
+		modifier = { #will lose it via invalid sooner or later
+			factor = 10
+			has_estate_privilege = estate_church_livonian_confederation
+		}
+	}
+}
 
 estate_peasants_land_rights = {
 	icon = privilege_grant_autonomy

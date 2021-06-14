@@ -33,8 +33,17 @@
  ABT_ADJ: "Abretian"
  CMR: "Colmar"
  CMR_ADJ: "Colmarian"
+ HAL: "Galich"
+ HAL_ADJ: "Galichian"
+ DRP: "Dorpat"
+ DRP_ADJ: "Dorpatter"
+ OSL: "Osel-Wiek"
+ OSL_ADJ: "Osel-Wieker"
+ RGA: "Riga"
+ RGA_ADJ: "Rigan"
+ LTV: "Latvia"
+ LTV_ADJ: "Latvian"
  
-
  OPV: "Opava"
  TCN: "Teschen"
  TCN_ADJ: "Teschener"

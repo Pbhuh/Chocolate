@@ -664,17 +664,17 @@ greenland_area = { #2
 # Eastern Europe    			 	   #
 ########################################
 
-estonia_ingria_area = { #3
-	36 1834 1842
-}
+#estonia_ingria_area = { #3
+#	36 1834 1842
+#}
 
-livonia_area = { #4
-	37 38 273 4241
-}
+#livonia_area = { #4
+#	37 38 273 4241
+#}
 
-curonia_area = { #3
-	35 39 1935
-}
+#curonia_area = { #3
+#	35 39 1935
+#}
 
 #east_prussia_area = { #5
 #	40 41 767 2958 42
@@ -3948,15 +3948,9 @@ denmark_area = { #4 +Bornholm
 	12 14 1981 1983 5522
 }
 
-#OTHER
+############
+#Balkans
 
-piedmont_area = { #4
-	103 1875 2981 4727 5541
-}
-
-west_prussia_area = { #3 (West Prussia)
-	42 1841 2958
-}
 
 bosnia_area = { #5
 	140 1828 3002 5563 5565
@@ -3996,14 +3990,34 @@ moldavia_area = { #5
 	268 4529 4530 5581
 }
 
-east_prussia_area = { #5
-	40 41 5549 767 
-}
-
 slavonia_area = { #4
 	152 4756 1767 4173 5576
 }
 
+############
+#Baltics
+
+west_prussia_area = { #3 (West Prussia)
+	42 1841 2958
+}
+
+east_prussia_area = { #5
+	40 41 5549 767 
+}
+
+estonia_ingria_area = { #3
+	35 36 1834 1842 5583 5587
+}
+
+livonia_area = { #4
+	37 38 273 4241 5585
+}
+
+curonia_area = { #3
+	39 1935 5584 5586
+}
+
+############
 #Iberia
 
 extremadura_area = {
@@ -4027,6 +4041,10 @@ alentejo_area = { #5
 	229 230 4150
 }
 
+#OTHER
+piedmont_area = { #4
+	103 1875 2981 4727 5541
+}
 
 ##############
 #NEW
@@ -4087,7 +4105,7 @@ bessarabia_area = {
 #############################
 
 unused_area = { 
-	5583 5584 5585 5586 5587 5588 5589
+	5588 5589
 	5590 5591 5592 5593 5594 5595 5596 5597 5598 5599
 }
 

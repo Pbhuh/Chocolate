@@ -47,9 +47,15 @@ SEV = "countries/Sevilla.txt"
 CRD = "countries/Cordoba.txt"
 TLD = "countries/Toledo.txt" 
 
-#OTHER
+#Baltics
 LTV = "countries/Latvia.txt"
 LTG = "countries/Latgallia.txt"
+OSL = "countries/OselWiek.txt"
+DRP = "countries/Dorpat.txt"
+RGA = "countries/RigaBishop.txt"
+
+#Other
+HAL = "countries/Halych.txt"
 OPV = "countries/Opava.txt"
 TCN = "countries/Teschen.txt"
 

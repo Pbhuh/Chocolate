@@ -34,6 +34,8 @@
  estate_nobles_silesian_strong_duchies:0 "Silesian Strong Duchies"
  estate_nobles_silesian_strong_duchies_desc:0 "Silesia is a decentralized region in which local dukes and counts have some independence. They have sworn fealty to us. This system has its benefits but makes maintaining the many local rulers a significant challenge."
  does_not_dummy_estates_tooltip: "These estates do not have this feature enabled"
+ estate_church_livonian_confederation: "Livonian Confederation"
+ estate_church_livonian_confederation_desc: "Our nation is a confederation of multiple bishoprics."
  
  #PEASANTRY
  

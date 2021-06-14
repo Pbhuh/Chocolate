@@ -1,8 +1,8 @@
-#162 - Zemplén
+#5574 - Bereg
 
 owner = HUN
 controller = HUN 
-culture = slovak
+culture = rusyn
 religion = catholic
 capital = "Munkács"
 trade_goods = grain

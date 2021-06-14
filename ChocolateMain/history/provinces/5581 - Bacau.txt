@@ -2,9 +2,9 @@
 
 owner = MOL
 controller = MOL
-culture = romanian
+culture = moldovan
 religion = orthodox
-capital = "Bacău"
+capital = "Bacau"
 trade_goods = wine
 hre = no
 base_tax = 2

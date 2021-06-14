@@ -2,7 +2,7 @@
 
 owner = HUN
 controller = HUN 
-culture = transylvanian #Szeklers
+culture = hungarian
 religion = catholic
 capital = "Targu Mures"
 trade_goods = wool

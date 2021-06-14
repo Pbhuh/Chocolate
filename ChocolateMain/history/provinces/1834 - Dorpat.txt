@@ -1,10 +1,8 @@
 #Dorpat
 
-owner = LIV
-controller = LIV
-add_core = LIV
-add_core = LVA
-add_core = EST
+owner = DRP
+controller = DRP
+add_core = DRP
 culture = estonian
 religion = catholic
 hre = no

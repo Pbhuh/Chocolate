@@ -33,6 +33,9 @@
  
  #Countries
  BRE: "Bremen-City"
+ VOL: "Volhynia"
+ VOL_ADJ: "Volhynian"
+ RIG: "Riga-City"
  
  #Formables, Flags
  british_nation_diplomatically_title:0 "@GBR Form British Nation Diplomatically"
@@ -46,6 +49,8 @@
  ryazanian: "Severian"
  saxon: "Upper Saxon"
  ruthenian: "Kievan"
+ carpathian: "Romanian"
+ romanian: "Vlach"
  
  #MISSIONS
  #dutch 

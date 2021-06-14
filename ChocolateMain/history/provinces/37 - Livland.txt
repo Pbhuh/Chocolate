@@ -1,18 +1,18 @@
 #273 - Livland
 
-owner = LIV
-controller = LIV
-culture = estonian #in reality Livonian, but estonian is closer
+owner = RGA
+controller = RGA
+add_core = LVA
+culture = livonian
 religion = catholic
-capital = "Fellin"
+capital = "Lemsal"
 trade_goods = livestock
 hre = no
-base_tax = 6 
-base_production = 6
-base_manpower = 4
+base_tax = 4
+base_production = 4
+base_manpower = 2
 is_city = yes
-add_core = LIV
-add_core = LVA
+add_core = RGA
 discovered_by = western
 discovered_by = eastern
 

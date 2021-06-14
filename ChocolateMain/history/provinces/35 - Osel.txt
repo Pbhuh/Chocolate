@@ -1,8 +1,8 @@
 #Ösel and Dagö, incl. Sonnenburg and Arensburg.
 
-owner = LIV
-controller = LIV
-add_core = LIV
+owner = OSL
+controller = OSL
+add_core = OSL
 add_core = EST
 culture = estonian
 religion = catholic
@@ -25,7 +25,7 @@ discovered_by = eastern
 	owner = DAN
 	controller = DAN
 	add_core = DAN
-	remove_core = LIV
+	remove_core = OSL
 } # Danish purchase
 1568.7.25 = { controller = SWE } # Nordic Seven-year War
 1570.12.13 = { controller = DAN } # The Peace of Stettin
