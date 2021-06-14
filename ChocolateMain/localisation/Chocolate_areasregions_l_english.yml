@@ -40,6 +40,15 @@
  subcarpathia_area: "Subcarpathia"
  subcarpathia_area_name: "Subcarpathia"
  subcarpathia_area_adj: "Subcarpathian"
+ 
+ oltenia_area: "Oltenia"
+ oltenia_area_name: "Oltenia"
+ oltenia_area_adj: "Oltenian"
+ 
+ bessarabia_area: "Bessarabia"
+ bessarabia_area_name: "Bessarabia"
+ bessarabia_area_adj: "Bessarabian"
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"

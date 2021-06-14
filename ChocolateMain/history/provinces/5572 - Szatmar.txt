@@ -1,10 +1,10 @@
-#157 - Bihar
+#5572 - Szatmar
 
 owner = HUN
 controller = HUN 
 culture = transylvanian
 religion = orthodox
-capital = "Oradea"
+capital = "Nagykároly"
 trade_goods = naval_supplies
 hre = no
 base_tax = 3

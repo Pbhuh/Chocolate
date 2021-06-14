@@ -303,6 +303,8 @@ carpathia_region = {
 		moldavia_area
 		partium_area
 		subcarpathia_area
+		oltenia_area
+		bessarabia_area
 	}
 }
 
