@@ -6,35 +6,14 @@
  Chocolate_generic.1.desc: "With the revolution in full swing we must change our traditions and ambitions and lead our nation to glory!"
  Chocolate_generic.1.a: "For the People!" 
  
- Chocolate_generic.2.t: "Treachery in Austria" 
- Chocolate_generic.2.desc: "With our nephew Ladislaus Postumus elected as king in Hungary, he has taken Austria Proper with him. There is an eminent risk of these lands to fall to Hungary."
- Chocolate_generic.2.a: "We cannot allow this." 
+ Chocolate_generic.2.t: "Colony of Virginia" 
+ Chocolate_generic.2.desc: "With our recent colonialization of the Eastern American Coast, a new colony has formed."
+ Chocolate_generic.2.a: "Glorious!" 
  
- Chocolate_generic.3.name: "Ladislaus Posthumus, Ruler of Hungary and Austria" 
- Chocolate_generic.3.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well, but he was born after the death of his father. Through a string of lucky circumstances, we have once more been able to unify Hungary and Austria under a Habsburg Ruler. All is not well though, the Styrian Duke Frederick III has laid claim on most of the Austrian Lands."
- Chocolate_generic.3.a: "We have no need of the Austrian Lands any longer." 
- Chocolate_generic.3.b: "We won't surrender an Inch." 
+ Chocolate_generic.2.t: "Colony of New England" 
+ Chocolate_generic.2.desc: "With our recent colonialization of the Eastern American Coast, a new colony has formed."
+ Chocolate_generic.2.a: "Glorious!" 
  
- Chocolate_generic.4.t: "Unrest amongst the Nobility" 
- Chocolate_generic.4.desc: "The Nobles have become uneasy with our situation. They prefer a more capable ruler to take control. A nearby Habsburg Ruler could perhaps make a better ruler. He should take the Throne and defend the lands."
- Chocolate_generic.4.a: "We must accept their wishes." 
- Chocolate_generic.4.b: "We have no concern about some random Nobles." 
-
- Chocolate_generic.5.t: "The Sale of Fribourg" 
- Chocolate_generic.5.desc: "Our influence over Fribourg is declining and the Savoyards are getting more and more influence over them. They might be willing to purchase the lands from us."
- Chocolate_generic.5.a: "Offer to Sell Fribourg to Savoy" 
- Chocolate_generic.5.b: "We don't need any more money." 
-
- Chocolate_generic.500.t: "The Sale of Fribourg" 
- Chocolate_generic.500.desc: "With the dwindling influence of Further Austria over Fribourg, they have opted to offer us to buy it instead."
- Chocolate_generic.500.a: "We will purchase Fribourg" 
- Chocolate_generic.500.b: "We see no need of this province" 
-
- Chocolate_generic.6.t: "Oath of Allegiance to Poland" 
- Chocolate_generic.6.desc: "Ever since the Second Peace of Thorn, the Polish kings demand we swear an Oath of Allegiance to the Polish King."
- Chocolate_generic.6.a: "Repledge our Allegiance" 
- Chocolate_generic.6.b: "It's time we no longer bow down to them." 
-
  Chocolate_generic.7.t: "The Next Bishop"
  Chocolate_generic.7.desc: "While we already have a successor to the bishopric, we can instead opt to elect a foreign bishop as our new bishop"
  Chocolate_generic.7.a: "We shall keep our current heir as successor."
@@ -44,16 +23,6 @@
  Chocolate_generic.70.desc: "With the death of the last bishop, our union has been broken. We must now decide whether or not we want to stay as a subject or go our own path."
  Chocolate_generic.70.a: "We will go on our own."
  Chocolate_generic.70.b: "We shall renew our Union."
- 
- Chocolate_generic.8.t: "The silting of the Zwin Estuary"
- Chocolate_generic.8.desc: "The Zwin estuary has been the gateway for Brugge to the sea, however, recent natural events have made it silt up more and more. If we do not do something then Brugge will fall as the primary center of trade of the lowlands."
- Chocolate_generic.8.a: "We cannot afford to spend money to keep the Zwin estuary from silting up."
- Chocolate_generic.8.b: "We must dig a new canal to never have to deal with the issue again."
- 
- Chocolate_generic.9.t: "The Sacking of Antwerp"
- Chocolate_generic.9.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. Our city has been devastated and merchants are fleeing."
- Chocolate_generic.9.a: "There is nothing we can do."
- Chocolate_generic.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
  
  Chocolate_generic.10.t: "Belgian Chocolate"
  Chocolate_generic.10.desc: "Our merchants have recently come across a new fruit they named Cocoa, while it looks very unpleasant to eat. The merchants tell us that with the right ingredients, you can make a delicious sweet."
@@ -68,6 +37,47 @@
  Chocolate_generic.12.t: "Reformist Schools of Thought"
  Chocolate_generic.12.desc: "With our recent conversion to the Reformed Faith we have chosen the most suitable school of thought for our nation."
  Chocolate_generic.12.a: "We will be dedicated to this school."
+ 
+ #
+ 
+ Chocolate_railroad.2.t: "Treachery in Austria" 
+ Chocolate_railroad.2.desc: "With our nephew Ladislaus Postumus elected as king in Hungary, he has taken Austria Proper with him. There is an eminent risk of these lands to fall to Hungary."
+ Chocolate_railroad.2.a: "We cannot allow this." 
+ 
+ Chocolate_railroad.3.name: "Ladislaus Posthumus, Ruler of Hungary and Austria" 
+ Chocolate_railroad.3.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well, but he was born after the death of his father. Through a string of lucky circumstances, we have once more been able to unify Hungary and Austria under a Habsburg Ruler. All is not well though, the Styrian Duke Frederick III has laid claim on most of the Austrian Lands."
+ Chocolate_railroad.3.a: "We have no need of the Austrian Lands any longer." 
+ Chocolate_railroad.3.b: "We won't surrender an Inch." 
+ 
+ Chocolate_railroad.4.t: "Unrest amongst the Nobility" 
+ Chocolate_railroad.4.desc: "The Nobles have become uneasy with our situation. They prefer a more capable ruler to take control. A nearby Habsburg Ruler could perhaps make a better ruler. He should take the Throne and defend the lands."
+ Chocolate_railroad.4.a: "We must accept their wishes." 
+ Chocolate_railroad.4.b: "We have no concern about some random Nobles." 
+
+ Chocolate_railroad.5.t: "The Sale of Fribourg" 
+ Chocolate_railroad.5.desc: "Our influence over Fribourg is declining and the Savoyards are getting more and more influence over them. They might be willing to purchase the lands from us."
+ Chocolate_railroad.5.a: "Offer to Sell Fribourg to Savoy" 
+ Chocolate_railroad.5.b: "We don't need any more money." 
+
+ Chocolate_railroad.500.t: "The Sale of Fribourg" 
+ Chocolate_railroad.500.desc: "With the dwindling influence of Further Austria over Fribourg, they have opted to offer us to buy it instead."
+ Chocolate_railroad.500.a: "We will purchase Fribourg" 
+ Chocolate_railroad.500.b: "We see no need of this province" 
+
+ Chocolate_railroad.6.t: "Oath of Allegiance to Poland" 
+ Chocolate_railroad.6.desc: "Ever since the Second Peace of Thorn, the Polish kings demand we swear an Oath of Allegiance to the Polish King."
+ Chocolate_railroad.6.a: "Repledge our Allegiance" 
+ Chocolate_railroad.6.b: "It's time we no longer bow down to them." 
+
+ Chocolate_railroad.8.t: "The silting of the Zwin Estuary"
+ Chocolate_railroad.8.desc: "The Zwin estuary has been the gateway for Brugge to the sea, however, recent natural events have made it silt up more and more. If we do not do something then Brugge will fall as the primary center of trade of the lowlands."
+ Chocolate_railroad.8.a: "We cannot afford to spend money to keep the Zwin estuary from silting up."
+ Chocolate_railroad.8.b: "We must dig a new canal to never have to deal with the issue again."
+ 
+ Chocolate_railroad.9.t: "The Sacking of Antwerp"
+ Chocolate_railroad.9.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. Our city has been devastated and merchants are fleeing."
+ Chocolate_railroad.9.a: "There is nothing we can do."
+ Chocolate_railroad.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
  
  #
  

@@ -1,6 +1,6 @@
 Move Basse-Navarre to France in 1648
 Add in interesting stuff with Navarre and Foix
-Add in second Hainaut province
 Fix Breslau history
 Fix Romanian Formable
+Fix Dutch Revolt Disaster
 Add a disaster for Partition of Hungary

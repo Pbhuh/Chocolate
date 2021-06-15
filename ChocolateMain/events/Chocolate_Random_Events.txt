@@ -37,256 +37,143 @@ country_event = { #French Revolutionary Ideas
 	}
 }
 
-country_event = { #Styrian Response to Hungarian-Austrian Union
+country_event = { #Form Virginia Colony
 	id = Chocolate_generic.2
 	title = Chocolate_generic.2.t
 	desc = Chocolate_generic.2.desc
-	picture = ACCUSATION_eventPicture
+	picture = REVOLUTION_eventPicture
 	
-	is_triggered_only = yes
 	fire_only_once = yes
-			
+	
+	trigger = {
+		OR = {
+			is_colonial_nation_of = ENG
+			is_colonial_nation_of = GBR
+		}
+		any_owned_province = {
+			OR = { 
+				area = chesapeake_area
+				area = carolinas_area
+				area = maryland_area
+			}
+		}
+		capital_scope = {
+			colonial_region = eastern_america_region
+		}
+		is_at_war = no
+	}
+	
+	mean_time_to_happen = {
+		months = 24
+	}
+	
 	option = {
+		ai_chance = { factor = 1 }
 		name = Chocolate_generic.2.a
-		ai_chance = { factor = 1 }
-		134 = { add_core = ROOT }
-		133 = { add_core = ROOT }
-		1770 = { add_core = ROOT }
-		4761 = { add_core = ROOT }
-		4762 = { add_core = ROOT }
-	}
-}
-
-country_event = { #Ladislaus Becomes King
-	id = Chocolate_generic.3
-	title = Chocolate_generic.3.name
-	desc = Chocolate_generic.3.desc
-	#picture = DEATH_OF_HEIR_eventPicture
-	picture = BATTLE_eventPicture
-	
-	major = yes
-
-	mean_time_to_happen = {
-		months = 12
-	}
-
-	fire_only_once = yes
-
-	trigger = {
-		tag = HUN
-		is_year = 1450
-		NOT = { is_year = 1457 }
-		OR = {
-			has_heir = "Ladislaus Postumus"
-			has_ruler = "Ladislaus Postumus I"
-		}
-		HAB = {
-			OR = {
-				has_heir = "Ladislaus Postumus"
-				has_ruler = "Ladislaus Postumus"
-			}
-		}
-		NOT = { has_country_flag = hun_has_had_matthias_corvinus_event }
-		is_lesser_in_union = no
-	}
-	
-	option = { #Give up Austria
-		name = Chocolate_generic.3.a
-		ai_chance = { factor = 1 }
-		STY = { inherit = HAB }
-	}
-	option = { #Make Austria a Union
-		name = Chocolate_generic.3.b	
-		ai_chance = { factor = 1 }
-		create_union = HAB
-		hidden_effect = {
-			STY = { country_event = { id = Chocolate_generic.2 days = 1 } }
-		}
-	}
-}
-
-country_event = { #Nobles in Tirol force Maximilian to get on the throne
-	id = Chocolate_generic.4
-	title = Chocolate_generic.4.t
-	desc = Chocolate_generic.4.desc
-	picture = DIPLOMACY_eventPicture
-	
-	fire_only_once = yes
-	
-	trigger = {
-		is_year = 1480
-		NOT = { 
-			stability = 3 
-			is_year = 1500
-		}
-		tag = TIR
-		OR = {
-		dynasty = HAB
-		dynasty = STY
-		}
-	}
-	
-	option = {
-		name = Chocolate_generic.4.a
-		ai_chance = { factor = 2 }
-		if = { limit = { STY = { exists = yes } }
-		STY = { inherit = ROOT }
-		}
-		if = { limit = { HAB = { exists = yes } }
-		HAB = { inherit = ROOT }
-		}
-	}
-	
-	option = {
-		name = Chocolate_generic.4.b
-		ai_chance = { 
-			factor = 1 
-			modifier = {
-				factor = 4
-				total_development = 120
-			}
-		}
-		add_estate_loyalty = {
-			estate = estate_nobles
-			loyalty = -30
-		}
-	}
-}
-
-country_event = { #Fribourg falls under Savoyard influence
-	id = Chocolate_generic.5
-	title = Chocolate_generic.5.t
-	desc = Chocolate_generic.5.desc
-	picture = ECONOMY_eventPicture
-	
-	major = yes
-	major_trigger = {
-		tag = SAV
-	}
-	fire_only_once = yes
-	
-	trigger = {
-		tag = GAU
-		is_year = 1450
-		NOT = {
-			is_year = 1480
-		}
-		owns = 4721
-	}
-	
-	mean_time_to_happen = {
-		months = 36
-	}
-	
-	option = { #Sell Fribourg to Savoy
-		name = Chocolate_generic.5.a
-		ai_chance = { 
-			factor = 1
-			modifier = {
-				factor = 10
-				num_of_loans = 1
-			}
-			modifier = {
-				factor = 0
-				total_development = SAV
-			}
-		}
-		tooltip = { 
-		4721 = { cede_province = SAV }
-		}
-		hidden_effect = {
-			country_event = { id = Chocolate_generic.500 }
-		}
-	}
-	
-	option = { #Keep Fribourg
-		name = Chocolate_generic.5.b
-		ai_chance = { 
-			factor = 1
-		}
-		add_prestige = 10
-	}
-}
-
-
-country_event = { #Fribourg falls under Savoyard influence Response
-	id = Chocolate_generic.500
-	title = Chocolate_generic.500.t
-	desc = Chocolate_generic.500.desc
-	picture = ECONOMY_eventPicture
-	
-	is_triggered_only = yes
-	major = yes
-	major_trigger = {
-		owns = 4721
-	}
-	trigger = {
-		tag = SAV
-	}
-	
-	option = { #Sell Fribourg to Savoy
-		name = Chocolate_generic.500.a
-		ai_chance = { 
-			factor = 10
-			modifier = {
-				factor = 0
-				num_of_loans = 3
-			}
-		}
-		4721 = { cede_province = SAV remove_core = ROOT }
-	}
-	
-	option = { 
-		name = Chocolate_generic.5.b
-		ai_chance = { 
-			factor = 1
-		}
-	}
-}
-
-country_event = { #Pledge Alligence to Poland
-	id = Chocolate_generic.6
-	title = Chocolate_generic.6.t
-	desc = Chocolate_generic.6.desc
-	picture = CONQUEST_eventPicture
-		
-	is_triggered_only = yes
-	major = yes
-	major_trigger = {
-		tag = POL
-	}
-	trigger = {
-		tag = TEU
-		has_country_flag = CHO_SubjectPol
-	}
-	
-	option = { #Renew Pledge
-		name = Chocolate_generic.6.a
-		ai_chance = { 
-			factor = 10
-			modifier = {
-				factor = 0	
+		every_owned_province = {
+			limit = {
 				OR = {
-					total_development = POL
-					army_size = POL
+					area = chesapeake_area
+					area = carolinas_area
+					area = maryland_area
+					area = great_valley_area
+					area = south_carolina_area
+					area = south_carolina_piedmont_area
+					area = piedmont_north_america_area
+				}
+			}
+			cede_province = VIR
+			add_core = VIR
+			remove_core = ROOT
+		}
+		if = {
+			limit = { 
+				is_colonial_nation_of = ENG
+			}				
+			ENG = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = VIR
 				}
 			}
 		}
-		grant_independence = yes
-		POL = { create_march = TEU }
-		country_event = {
-			id = Chocolate_generic.6
-			days = 3650
+		else = {
+			GBR = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = VIR
+				}
+			}
 		}
 	}
+}
+
+country_event = { #Form New England Colony
+	id = Chocolate_generic.3
+	title = Chocolate_generic.3.t
+	desc = Chocolate_generic.3.desc
+	picture = REVOLUTION_eventPicture
 	
-	option = { #Go our own way
-		name = Chocolate_generic.6.b
-		ai_chance = { 
-			factor = 1
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			is_colonial_nation_of = ENG
+			is_colonial_nation_of = GBR
 		}
-		TEU { grant_independence = yes }
-		set_country_flag = CHO_SubjectPol
+		any_owned_province = {
+			OR = { 
+				area = maine_area
+				area = great_woods_area
+				area = massachusetts_bay_area
+				area = connecticut_valley_area
+			}
+		}
+		capital_scope = {
+			colonial_region = eastern_america_region
+		}
+		is_at_war = no
+	}
+	
+	mean_time_to_happen = {
+		months = 24
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.3.a
+		every_owned_province = {
+			limit = {
+				OR = {
+					area = maine_area
+					area = great_woods_area
+					area = massachusetts_bay_area
+					area = connecticut_valley_area
+				}
+			}
+			cede_province = NEW
+			add_core = NEW
+			remove_core = ROOT
+		}
+		if = {
+			limit = { 
+				is_colonial_nation_of = ENG
+			}				
+			ENG = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = NEW
+				}
+			}
+		}
+		else = {
+			GBR = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = NEW
+				}
+			}
+		}
 	}
 }
 
@@ -427,10 +314,6 @@ country_event = { #Reform Union
 	immediate = {
 		set_country_flag = CHO_decide_on_bishop
 		set_country_flag = CHO_avoid_spam
-		OVERLORD = {
-			save_event_target_as = CHO_current_overlord
-		}
-		grant_independence = yes
 	}
 	
 	option = { #Select our current Heir as successor
@@ -439,6 +322,7 @@ country_event = { #Reform Union
 			factor = 4
 		}
 		clr_country_flag = CHO_decide_on_bishop
+		grant_independence = yes
 		country_event = {
 			id = Chocolate_generic.7
 		}
@@ -456,99 +340,10 @@ country_event = { #Reform Union
 				}
 			}
 		}
-		event_target:CHO_current_overlord = { 
-			create_union = ROOT
-		}
+		#event_target:CHO_current_overlord = { 
+		#	create_union = ROOT
+		#}
 		clr_country_flag = CHO_decide_on_bishop
-	}
-}
-
-country_event = { #Move Brugge COT to Antwerp
-	id = Chocolate_generic.8
-	title = Chocolate_generic.8.t
-	desc = Chocolate_generic.8.desc
-	picture = HARBOUR_eventPicture
-	
-	fire_only_once = yes
-	
-	trigger = {
-		owns = 90
-		is_year = 1475
-		NOT = { is_year = 1525 }
-	}
-	
-	mean_time_to_happen = {
-		months = 36
-	}
-	
-	option = { #Let it happen
-		name = Chocolate_generic.8.a
-		ai_chance = { factor = 10 }
-		90 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
-		1744 = { add_center_of_trade_level = 2 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 }
-		set_global_flag = CHO_brugge_antwerp_switch_happened
-	}
-	
-	option = { #Create a new canal
-		name = Chocolate_generic.8.b
-		ai_chance = { 
-			factor = 1
-			modifier = { 
-				factor = 20
-				treasury = 500
-				NOT = {
-					num_of_loans = 1
-				}
-			}
-		}
-		add_treasury = -1000
-	}
-}
-
-country_event = { #Move Antwerp COT to Amsterdam
-	id = Chocolate_generic.9
-	title = Chocolate_generic.9.t
-	desc = Chocolate_generic.9.desc
-	picture = CITY_VIEW_eventPicture
-	
-	fire_only_once = yes
-	
-	trigger = {
-		owns = 1744
-		1744 = { 
-			devastation = 25
-			NOT = { controlled_by = ROOT }
-		}
-		current_age = age_of_reformation
-		has_global_flag = CHO_brugge_antwerp_switch_happened
-	}
-	
-	mean_time_to_happen = {
-		months = 36
-	}
-	
-	option = { #Let it happen
-		name = Chocolate_generic.9.a
-		ai_chance = { 
-			factor = 10
-		}
-		1744 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
-		97 = { add_center_of_trade_level = 3 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 }
-	}
-	
-	option = { #Restore Antwerp
-		name = Chocolate_generic.9.b
-		ai_chance = { 
-			factor = 1
-			modifier = { 
-				factor = 20
-				treasury = 500
-				NOT = {
-					num_of_loans = 1
-				}
-			}
-		}
-		add_treasury = -1000
 	}
 }
 

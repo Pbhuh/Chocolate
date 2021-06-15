@@ -49,6 +49,10 @@
  bessarabia_area_name: "Bessarabia"
  bessarabia_area_adj: "Bessarabian"
  
+ herzegovina_area: "Herzegovina"
+ herzegovina_area_name: "Herzegovina"
+ herzegovina_area_adj: "Herzegovinan"
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"
