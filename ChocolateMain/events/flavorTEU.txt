@@ -225,16 +225,13 @@ country_event = {
 		DNZ = { 
 			declare_war_with_cb = {
 				who = TEU
-				casus_belli = cb_core
-				war_goal_province = 43
+				casus_belli = cb_independence_war
 			}
 		}
 		custom_tooltip = flavor_teu.1.tooltip
 		hidden_effect = {
 			POL = {
 				country_event = { id = flavor_teu.2 }
-			}
-			POL = {
 				create_guarantee = DNZ
 			}
 		}
@@ -286,6 +283,12 @@ country_event = {
 		add_opinion = {
 			who = DNZ
 			modifier = supported_prussian_confederation
+		}
+		POL = {
+			join_all_offensive_wars_of = DNZ
+		}
+		LIT = {
+			white_peace = TEU
 		}
 		DNZ = {
 			add_opinion = {
