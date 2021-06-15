@@ -690,8 +690,23 @@ fortress_of_luxemburg = {
 
 	#can we build it?
 	build_trigger = {
-		owner = {
-			technology_group = western
+		#owner = {
+		#	technology_group = western
+		#}
+		culture_group = french
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
+		}
+		culture_group = germanic
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
+		}
+		culture_group = iberian
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
 		}
 	}
 
@@ -707,15 +722,39 @@ fortress_of_luxemburg = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		owner = {
-			technology_group = western
+		culture_group = french
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
+		}
+		culture_group = germanic
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
+		}
+		culture_group = iberian
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
 		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		owner = {
-			technology_group = western
+		culture_group = french
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
+		}
+		culture_group = germanic
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
+		}
+		culture_group = iberian
+		OR = {
+				has_owner_culture = yes
+				has_owner_accepted_culture = yes
 		}
 	}
 

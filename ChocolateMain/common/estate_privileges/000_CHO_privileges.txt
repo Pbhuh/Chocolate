@@ -537,8 +537,10 @@ estate_peasants_homeland_defense = {
 		NOT = { has_estate_privilege = estate_peasants_homeland_defense }
 		NOT = { has_estate_privilege = estate_peasants_frisian_karelsprivilege }
 		NOT = { 
+			AND = {
 			primary_culture = frisian
 			is_part_of_hre = yes
+			}
 		}
 	}
 	on_granted = {

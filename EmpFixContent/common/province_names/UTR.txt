@@ -1,2 +1,0 @@
-98 = "Sticht"
-4381 = "Oversticht"

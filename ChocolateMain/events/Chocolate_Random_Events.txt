@@ -524,7 +524,7 @@ country_event = { #Set schools for Reformed
 				limit = { OR = { tag = NED primary_culture = dutch primary_culture = flemish primary_culture = frisian }}
 				set_religious_school = {
 					group = christian
-					school = calvinist_school
+					school = dutch_reformed_school
 				}
 			}
 			else_if = {
@@ -539,6 +539,20 @@ country_event = { #Set schools for Reformed
 				set_religious_school = {
 					group = christian
 					school = presbytarian_school
+				}
+			}
+			else_if = {
+				limit = { OR = { culture_group = french } }
+				set_religious_school = {
+					group = christian
+					school = huguenots_school
+				}
+			}
+			else_if = {
+				limit = { primary_culture = swiss }
+				set_religious_school = {
+					group = christian
+					school = zwinglian_school
 				}
 			}
 			else = {
@@ -578,7 +592,7 @@ country_event = { #Set schools for Reformed
 				}
 			}
 			else_if = {
-				limit = { OR = { culture_group = french culture_group = occitan } }
+				limit = { OR = { culture_group = french } }
 				set_religious_school = {
 					group = christian
 					school = huguenots_school
@@ -652,6 +666,35 @@ country_event = { #
 	}
 	
 }
+
+
+#Restore Default Names
+country_event = {
+	id = Chocolate_generic.92
+	title = "Chocolate_generic.92.t"
+	desc = "Chocolate_generic.92.d"
+	picture = COURT_eventPicture
+
+	trigger = {
+		OR = {
+			tag = STY
+			tag = TIR
+		}
+		NOT = {
+			dynasty = "von Habsburg"
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { #Restore Country Name
+		name = "Chocolate_generic.92.a"
+		restore_country_name = yes
+	}
+}
+
 
 country_event = { #Force Religion
 	id = Chocolate_generic.500

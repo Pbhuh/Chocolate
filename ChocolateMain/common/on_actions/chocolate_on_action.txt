@@ -312,5 +312,74 @@ on_dependency_gained = {
 			}# States General falls under a PU
 		}
 	}
-	CHO_add_vassal_modifier = yes
+	#CHO_add_vassal_modifier = yes
+}
+
+
+# this = Released country, FROM = Releasing country
+on_country_released = {
+	clear_chocolate_flags = yes
+	THIS = { restore_country_name = yes }
+	if = {
+		limit = {
+			tag = PAP
+		}
+		change_government = theocracy
+		change_religion = catholic
+		add_government_reform = papacy_reform
+		adopt_reform_progress = FROM
+	}
+	if = {
+		limit = {
+			FROM = { has_reform = religious_permanent_revolution_reform }
+			NOT = { tag = PAP }
+		}
+		change_religion = FROM
+		adopt_reform_progress = FROM
+		add_country_modifier = {
+			name = global_holy_war_released_modifier
+			duration = 3650
+			hidden = yes
+		}
+		capital_scope = {
+			change_religion = FROM
+		}
+	}
+}
+
+# Nation annexed.
+# FROM is the nation being annexed
+on_annexed = {
+	events = {
+		celestial_empire_events.1 # Empire dismantled
+	}
+	on_annexed_estate_privileges_effect = yes
+	FROM = {
+		if = {
+			limit = { is_emperor_of_china = yes }
+			dismantle_empire_of_china = yes
+			set_global_flag = empire_of_china_dismantled
+		}
+		if = {
+			limit = { has_country_modifier = legatus_natus }
+			remove_country_modifier = legatus_natus
+			set_global_flag = no_legatus_natus
+		}
+		if = {
+			limit = { has_country_modifier = primas_germaniae }
+			remove_country_modifier = primas_germaniae
+			set_global_flag = no_primas_germaniae
+		}
+	}
+	FROM = { restore_country_name = yes }
+	clear_chocolate_flags = yes
+}
+
+# Nation is integrated after being in union
+on_integrate = {
+	events = {
+		610
+	}
+	FROM = { restore_country_name = yes }
+	clear_chocolate_flags = yes
 }
