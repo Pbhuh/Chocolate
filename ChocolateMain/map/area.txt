@@ -524,21 +524,21 @@ central_italy_area = { #3
 # British Isles			 			   #
 ########################################
 
-munster_area = { #3
-	4118 4377 4378
-}
+#munster_area = { #3
+#	4118 4377 4378
+#}
 
-connacht_area = { #3
-	375 376 4119
-}
+#connacht_area = { #3
+#	375 376 4119
+#}
 
-leinster_area = { #4
-	373 374 4120 4379
-}
+#leinster_area = { #4
+#	373 374 4120 4379
+#}
 
-ulster_area = { #3
-	372 4121 4380
-}
+#ulster_area = { #3
+#	372 4121 4380
+#}
 
 kingdom_of_the_isles_area = { #3
 	253 4364 4365
@@ -3923,6 +3923,25 @@ scottish_marches_area = { #4
 
 wessex_area = { #5
 	233 234 4130 4373 4374 5532
+}
+
+############
+#Ireland
+
+munster_area = { #6
+	375 4118 4378 5626 5627 5629
+}
+
+connacht_area = { #3
+	 376 4119 5634
+}
+
+leinster_area = { #6
+	373 374 4120 4377 4379 5628
+}
+
+ulster_area = { #7
+	372 4121 4380 5630 5631 5632 5633
 }
 
 ############

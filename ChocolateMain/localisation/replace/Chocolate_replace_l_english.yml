@@ -17,6 +17,13 @@
  PROV4741:1 "Halberstadt"
  PROV4765:1 "Colmar"
  PROV4770:1 "Den Bosch"
+ 
+ PROV276:1 "Connacht"
+ PROV375:1 "Thomond"
+ PROV373:1 "Dublin"
+ PROV4121:1 "Down"
+ PROV4377:1 "Kilkenny"
+ PROV4379:1 "Offaly"
   
  PROV_ADJ12:1 "Copenhagener"
  PROV_ADJ170:1 "Brest"
@@ -36,6 +43,7 @@
  VOL: "Volhynia"
  VOL_ADJ: "Volhynian"
  RIG: "Riga-City"
+ MCM:1 "South Munster"
  
  #Formables, Flags
  british_nation_diplomatically_title:0 "@GBR Form British Nation Diplomatically"
