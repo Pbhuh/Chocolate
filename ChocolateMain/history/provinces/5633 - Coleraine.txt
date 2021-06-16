@@ -5,8 +5,8 @@
 #Core Details
 capital = "Coleraine"
 is_city = yes
-owner = TYR
-controller = TYR
+owner = CLR
+controller = CLR
 
 #Demographics
 culture = irish
@@ -19,7 +19,7 @@ base_manpower = 2
 trade_goods = fish
 
 #Cores and Occupation (Alphabetical after current)
-add_core = TYR
+add_core = CLR
 
 #Other Political
 hre = no

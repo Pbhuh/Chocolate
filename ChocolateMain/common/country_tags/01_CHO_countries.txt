@@ -54,6 +54,15 @@ OSL = "countries/OselWiek.txt"
 DRP = "countries/Dorpat.txt"
 RGA = "countries/RigaBishop.txt"
 
+#Ireland
+MYO = "countries/Mayo.txt"
+FMG = "countries/Fermanagh.txt"
+OEL = "countries/Oriel.txt"
+CLR = "countries/Coleraine.txt"
+CLN = "countries/Clandeboye.txt"
+WTR = "countries/Waterford.txt"
+WXF = "countries/Wexford.txt"
+
 #Other
 HAL = "countries/Halych.txt"
 OPV = "countries/Opava.txt"

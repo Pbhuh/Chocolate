@@ -1,14 +1,14 @@
-#376 - Connaught
+#376 - Galway
 
 owner = CNN
 controller = CNN
 culture = irish
 religion = catholic
 hre = no
-base_tax = 4
-base_production = 4
+base_tax = 3
+base_production = 3
 trade_goods = livestock
-base_manpower = 4
+base_manpower = 2
 capital = "Galway"
 is_city = yes
 add_core = CNN

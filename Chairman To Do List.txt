@@ -10,4 +10,26 @@ Add Fermanagh
 Add Oriel
 Add Clandeboye
 Add Coleraine
-Add Mayo maybe?
+Add Mayo
+Wexford and Waterford tags for cores
+New Hiberno-Norman culture?
+Positions
+Adjacencies
+Trade Nodes and Charters
+England -> Kildare Guarantee
+Trade goods
+Ireland region?
+Dev balance
+Assign more specific terrains
+Tag histories
+Make Ulster Iveagh
+
+
+New Brythonic Group
+Rename Celtic to Gaelic. 
+Seperate Basque Group
+Seperate Hungarian group
+Split out Albanian?
+New Turkish group
+Split Maghrebi group
+New Finno-Ugric group

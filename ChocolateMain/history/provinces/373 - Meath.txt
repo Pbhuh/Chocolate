@@ -1,4 +1,4 @@
-#373 - Meath
+#373 - The Pale and Dublin
 
 owner = ENG
 controller = ENG

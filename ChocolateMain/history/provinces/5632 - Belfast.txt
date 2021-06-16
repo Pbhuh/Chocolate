@@ -5,8 +5,8 @@
 #Core Details
 capital = "Belfast"
 is_city = yes
-owner = TYR
-controller = TYR
+owner = CLN
+controller = CLN
 
 #Demographics
 culture = irish
@@ -19,7 +19,7 @@ base_manpower = 3
 trade_goods = fish
 
 #Cores and Occupation (Alphabetical after current)
-add_core = TYR
+add_core = CLN
 
 #Other Political
 hre = no
