@@ -16,7 +16,7 @@ black_sea_area = {
 }
 
 baltic_area = {
-	1252 1253 1254 1255 1256 1257 1926 1927 1928 5600
+	1252 1253 1254 1255 1256 1257 1926 1927 1928 5600 4235
 }
 
 kattegat_area = { #Kattegat, Skagerrak, Sound and Belts
