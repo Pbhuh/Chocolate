@@ -1,13 +1,22 @@
 JP To Do List
 
 Ireland
-Terrain?
-Climate?
 histories
-Change capitals for Irish tags
-Dev balance
-Add Fermanagh
-Add Oriel
-Add Clandeboye
-Add Coleraine
-Add Mayo maybe?
+New Hiberno-Norman culture?
+Positions
+Trade Nodes and Charters
+England -> Kildare Guarantee
+Ireland region?
+Assign more specific terrains
+Tag histories
+Make Ulster Iveagh
+localised naming
+
+New Brythonic Group
+Rename Celtic to Gaelic. 
+Seperate Basque Group
+Seperate Hungarian group
+Split out Albanian?
+New Turkish group
+Split Maghrebi group
+New Finno-Ugric group

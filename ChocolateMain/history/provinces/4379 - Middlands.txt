@@ -1,15 +1,15 @@
-#4379 - Offaly, Longford, Westmeath, Laois
+#4379 - Offaly, Longford, Westmeath
 
 owner = FLY
 controller = FLY
 culture = irish
 religion = catholic
 hre = no
-base_tax = 4
-base_production = 4
+base_tax = 2
+base_production = 3
 trade_goods = livestock
 base_manpower = 2
-capital = "Annaly"
+capital = "Daingean"
 is_city = yes
 add_core = FLY
 discovered_by = western

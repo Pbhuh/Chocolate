@@ -5,8 +5,8 @@
 #Core Details
 capital = "Enniskillen"
 is_city = yes
-owner = TYR
-controller = TYR
+owner = FMG
+controller = FMG
 
 #Demographics
 culture = irish
@@ -16,10 +16,10 @@ religion = catholic
 base_tax = 2
 base_production = 2
 base_manpower = 2
-trade_goods = grain
+trade_goods = livestock
 
 #Cores and Occupation (Alphabetical after current)
-add_core = TYR
+add_core = FMG
 
 #Other Political
 hre = no

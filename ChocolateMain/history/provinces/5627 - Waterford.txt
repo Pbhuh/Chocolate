@@ -17,9 +17,11 @@ base_tax = 4
 base_production = 3
 base_manpower = 2
 trade_goods = naval_supplies
+center_of_trade = 1
 
 #Cores and Occupation (Alphabetical after current)
 add_core = ENG
+add_core = WTR
 
 #Other Political
 hre = no

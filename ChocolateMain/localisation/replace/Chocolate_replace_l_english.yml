@@ -19,10 +19,11 @@
  PROV4770:1 "Den Bosch"
  
  PROV276:1 "Connacht"
- PROV375:1 "Thomond"
  PROV373:1 "Dublin"
+ PROV375:1 "Thomond"
+ PROV376:1 "Galway"
  PROV4121:1 "Down"
- PROV4377:1 "Kilkenny"
+ PROV4377:1 "Ossory"
  PROV4379:1 "Offaly"
   
  PROV_ADJ12:1 "Copenhagener"
