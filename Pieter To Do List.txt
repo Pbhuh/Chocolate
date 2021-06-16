@@ -1,6 +1,6 @@
-Move Basse-Navarre to France in 1648
 Add in interesting stuff with Navarre and Foix
-Fix Breslau history
+Fix Crash < Potentially to do with Religion, On Action or Hungary Events.
+Also maybe with Missions
 Fix Dutch Revolt Disaster
 Add a disaster for Partition of Hungary
-South Munster -> Desmond event if Desmond deaded.
+Look into HRE imperial authority gain

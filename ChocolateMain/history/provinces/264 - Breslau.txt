@@ -27,10 +27,14 @@ center_of_trade = 2
 1470.1.1 = {
 	trade_goods = paper
 }
-1526.8.30 = { owner = HAB controller = HAB add_core = HAB }
 1523.1.1 = { religion = protestant }
 1648.1.1 = { unrest = 0 }
  # Lost big part of its population during the Thirty years war
+1675.11.21 = {
+	owner = HAB
+	controller = HAB
+	add_core = HAB
+} # Annexed by the Habsburgs, death of the last Piast duke
 1694.1.1 = { unrest = 4 } # Religious oppositions
 1742.1.1 = { owner = PRU controller = PRU add_core = PRU } # Peace of Breslau, 1 st Silesian war against Austria
 1750.1.1 = {  base_tax = 16 

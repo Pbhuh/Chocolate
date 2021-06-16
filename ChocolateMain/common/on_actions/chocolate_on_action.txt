@@ -298,24 +298,6 @@ on_create_vassal = {
 	CHO_add_vassal_modifier = yes
 }
 
-# ROOT = Overlord, FROM = Minor
-on_dependency_gained = {
-	if = {
-		limit = {
-			FROM = {
-				has_reform = dutch_republic
-			}
-		}
-		ROOT = {
-			country_event = {
-				id = dutch_republic.31
-			}# States General falls under a PU
-		}
-	}
-	#CHO_add_vassal_modifier = yes
-}
-
-
 # this = Released country, FROM = Releasing country
 on_country_released = {
 	clear_chocolate_flags = yes

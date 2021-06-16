@@ -80,6 +80,12 @@
  emp_ned_leiden_university_title: "[Root.GetUniNameNetherlands] University"
  emp_ned_leiden_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
  
+ #Areas and Regions
+ 
  transylvania_area: "Transylvania"
  transylvania_area_name: "Transylvania"
  transylvania_area_adj: "Transylvanian"
+ 
+ savoy_dauphine_area: "Savoy"
+ savoy_dauphine_area_name: "Savoy"
+ savoy_dauphine_area_adj: "Savoyard"

@@ -18,10 +18,58 @@ estate_peasants = {
 }
 
 
+estate_guilds = {
+	modifier_definition = {
+		type = loyalty
+		key = guilds_loyalty_modifier
+		trigger = {
+			has_estate = estate_guilds
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = guilds_influence_modifier
+		trigger = {
+			has_estate = estate_guilds
+		}
+	}
+}
 
 
+estate_aristocracy = {
+	modifier_definition = {
+		type = loyalty
+		key = aristocracy_loyalty_modifier
+		trigger = {
+			has_estate = estate_aristocracy
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = aristocracy_influence_modifier
+		trigger = {
+			has_estate = estate_aristocracy
+		}
+	}
+}
 
 
+estate_traders = {
+	modifier_definition = {
+		type = loyalty
+		key = traders_loyalty_modifier
+		trigger = {
+			has_estate = estate_traders
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = traders_influence_modifier
+		trigger = {
+			has_estate = estate_traders
+		}
+	}
+}
 
 #estate_brahmins = {
 #	modifier_definition = {

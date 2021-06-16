@@ -3762,15 +3762,15 @@ north_brabant_area = { #REWORKED TO LIMBURG
 
 ########
 #France
-switzerland_area = { #4
+switzerland_area = { #6
 	165 166 1869 1870 5511 5527
 }
 
-romandie_area = { #3
-	1867 1871 4720 4721 5513
+romandie_area = { #4
+	1867 1871 4720 4721
 }
 
-bourgogne_area = { #3
+bourgogne_area = { #5
 	color = { 144 0 32 }
 	191 192 1877 4392 5509
 }
@@ -3809,9 +3809,10 @@ brittany_area = { #5
 	169 170 171 172 4384 5526
 }
 
-savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
-	203 204 205 4719 5528
+savoy_dauphine_area = { #3 Savoy
+	205 4719 5513 5541
 }
+
 
 picardy_area = { #4
 	87 88 89 1743 5504
@@ -4060,11 +4061,6 @@ alentejo_area = { #5
 	229 230 4150
 }
 
-#OTHER
-piedmont_area = { #4
-	103 1875 2981 4727 5541
-}
-
 ##############
 #NEW
 
@@ -4119,6 +4115,10 @@ oltenia_area = {
 
 bessarabia_area = {
 	1756 2405 5582
+}
+
+dauphine_area = {
+	203 204 5528
 }
 
 #############################

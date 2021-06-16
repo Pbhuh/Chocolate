@@ -261,7 +261,7 @@ country_event = { #Poland Vassalizes Teutonic Order
 		TEU = {
 			set_country_flag = CHO_SubjectPol
 			country_event = {
-				id = Chocolate_generic.6
+				id = Chocolate_railroad.6
 				days = 3650
 			}
 		}

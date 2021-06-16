@@ -1,12 +1,14 @@
-
+1 = {
+	governing_capacity_modifier = -0.5
+}
 2 = {
 	diplomats = 1
-	governing_capacity = 750
+	#governing_capacity = 750
 	global_autonomy = -0.025
 }
 
 3 = {
-	governing_capacity = 1500
+	governing_capacity_modifier = 0.75
 	global_autonomy = -0.05
 	max_absolutism = 5
 	free_leader_pool = 1
