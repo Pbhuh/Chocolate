@@ -1,4 +1,4 @@
-#4379 - Offaly, Longford, Westmeath, Laois
+#4379 - Offaly, Longford, Westmeath
 
 owner = FLY
 controller = FLY
@@ -9,7 +9,7 @@ base_tax = 2
 base_production = 3
 trade_goods = livestock
 base_manpower = 2
-capital = "Annaly"
+capital = "Daingean"
 is_city = yes
 add_core = FLY
 discovered_by = western

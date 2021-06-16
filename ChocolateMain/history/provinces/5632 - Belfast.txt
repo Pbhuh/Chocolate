@@ -16,7 +16,8 @@ religion = catholic
 base_tax = 4
 base_production = 3
 base_manpower = 3
-trade_goods = fish
+trade_goods = livestock
+center_of_trade = 1
 
 #Cores and Occupation (Alphabetical after current)
 add_core = CLN

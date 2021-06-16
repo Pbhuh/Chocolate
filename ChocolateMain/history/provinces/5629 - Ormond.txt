@@ -3,7 +3,7 @@
 #Region - 
 
 #Core Details
-capital = "Ormond"
+capital = "Nenagh"
 is_city = yes
 owner = ORD
 controller = ORD
