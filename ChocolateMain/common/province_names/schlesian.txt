@@ -186,3 +186,9 @@
 4747 = "Drawsko"
 4778 = "Zgorzelice"
 4720 = "Genewa"
+
+# # #
+#Choco
+5555 = { "Ôpawa" "Ôpawa" }
+5556 = { "Cieszyn" "Cieszyn" } #Default to Polish
+5557 = { "Swidnica" "Swidnica" }

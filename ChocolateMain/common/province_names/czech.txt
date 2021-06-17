@@ -342,3 +342,13 @@
 4762 = "Vídensky les"
 4765 = "Mylhúzy"
 4778 = "Zhorelec"
+
+# # #
+#Choco
+5555 = { "Opava" "Opava" }
+5556 = { "Tešín" "Tešín" } #Default to Polish
+5557 = { "Svídnice" "Svídnice" }
+
+5554 = { "Žatec" "Žatec" }
+5561 = "Práchensko"
+5562 = { "Znojmo" "Znojmo" }

@@ -196,3 +196,9 @@
 4765 = "Miluza"
 4773 = "Getynga"
 4778 = "Zgorzelice"
+
+# # #
+#Choco
+5555 = { "Opawa" "Opawa" }
+5556 = { "Cieszyn" "Cieszyn" }
+5557 = { "Swidnica" "Swidnica" }

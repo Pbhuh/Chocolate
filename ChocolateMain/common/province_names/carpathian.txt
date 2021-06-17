@@ -1,0 +1,21 @@
+#Romanian Group
+
+156 = "Timis"
+157 = "Bihor"
+158 = "Mures"
+268 = "Suceava"
+1756 = "Basarabia"
+1951 = "Hunedoara"
+1952 = "Maramures"
+2405 = "Tighina"
+
+#
+
+# # #
+#Choco
+
+#5570 = { "Arad" "Arad" }
+5572 = { "Sătmar" "Carei" }
+5575 = { "Caraș" "Reșița" }
+5577 = { "Cluj" "Cluj" }
+5578 = { "Bistrița" "Bistrița" }
