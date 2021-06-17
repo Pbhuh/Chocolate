@@ -728,13 +728,13 @@ kuyavia_area = {
 	4523 1859 4524 4528
 }
 
-samogitia_area = { #4
-	270 271 1936 4534 
-}
+#samogitia_area = { #4
+#	270 271 1936 4534 
+#}
 
-lithuania_area = { #5
-	272 770 4535 4536
-}
+#lithuania_area = { #5
+#	272 770 4535 4536
+#}
 
 west_dniepr_area = { #4 Right Bank Ukraine
 	280 1942 1944 4247
@@ -910,9 +910,9 @@ lusatia_area = { #3
 #	265 4237 4726
 #}
 
-south_saxony_area = { #4
-	59 61 4744 62
-}
+#south_saxony_area = { #4
+#	59 61 4744 62
+#}
 
 upper_bavaria_area = { #4
 	color = { 180 220 220 }
@@ -931,36 +931,36 @@ east_bavaria_area = { #3
 #	70 4713 4712
 #}
 
-franconia_area = { #4 (Lower Franconia)
-	color = { 121 49 117 }
-	4718 4715 71 79
-}
+#franconia_area = { #4 (Lower Franconia)
+#	color = { 121 49 117 }
+#	4718 4715 71 79
+#}
 
-upper_franconia_area = { #4
-	66 67 4716 4717
-}
+#upper_franconia_area = { #4
+#	66 67 4716 4717
+#}
 
 upper_swabia_area = { #4 (East Swabia)
 	68 1868 4711 1872
 }
 
-northern_saxony_area = { #4 (Saxe-Altmark)
-	color = { 229 20 20 }
-	52 58 2964 4741 4742
-}
+#northern_saxony_area = { #4 (Saxe-Altmark)
+#	color = { 229 20 20 }
+#	52 58 2964 4741 4742
+#}
 
-thuringia_area = { #3
-	63 2965 4743
-}
+#thuringia_area = { #3
+#	63 2965 4743
+#}
 
 neumark_area = { #3
 	color = { 234 232 44 }
 	49 2969 4747
 }
 
-mittelmark_area = { #5
-	50 51 1759 4748 2993
-}
+#mittelmark_area = { #5
+#	50 51 1759 4748 2993
+#}
 
 #vorpommern_area = { #4
 #	47 2994 4745 1858 
@@ -979,9 +979,9 @@ austria_proper_area = { #5
 	133 134 1770 4761 4762
 }
 
-inner_austria_area = { #4
-	128 132 1863 4759
-}
+#inner_austria_area = { #4
+#	128 132 1863 4759
+#}
 
 carinthia_area = { #4 # Carniola in-game
 	color = { 46 217 110 }
@@ -1004,17 +1004,17 @@ alsace_area = { #3
 	75 1880 4765
 }
 
-palatinate_area = { #3
-	77 1761 4767
-}
+#	palatinate_area = { #3
+#	77 1761 4767
+#}
 
-north_rhine_area = { #4
-	84 85 2975 83
-}
+#north_rhine_area = { #4
+#	84 85 2975 83
+#}
 
-lower_rhineland_area = { #4
-	80 1760 1878 4768
-}
+#lower_rhineland_area = { #4
+#	80 1760 1878 4768
+#}
 
 #westphalia_area = { #3 (South Westphalia)
 #	82 2972 4775
@@ -3736,7 +3736,7 @@ transvaal_area = { #4
 #Low Countries
 
 wallonia_area = { #4
-	91 93 94 1866 5505 5558
+	91 1866 5558
 }
 
 frisia_area = { #5
@@ -3813,7 +3813,6 @@ savoy_dauphine_area = { #3 Savoy
 	205 4719 5513 5541
 }
 
-
 picardy_area = { #4
 	87 88 89 1743 5504
 }
@@ -3870,8 +3869,8 @@ inner_austria_area = { #4
 	128 132 1863 4759 5529
 }
 
-thuringia_area = { #3
-	63 2965 4716 4743   
+thuringia_area = { #5
+	63 4716 4743 5694 5695
 }
 
 franconia_area = { #4 (Lower Franconia)
@@ -3884,27 +3883,36 @@ upper_franconia_area = { #4
 }
 
 hesse_area = { #5
-	81 1762 1876 4774
+	81 1762 1876 4774 5691
 }
 
 north_rhine_area = { #4
 	84 85 2975 1878 4768
 }
 
-lower_rhineland_area = { #4
-	80 83 1760 
-}
-
-palatinate_area = { #3
+palatinate_area = { #6
 	77 1761 4767 78 4718 5515
 }
 
-lower_swabia_area = { #3 (West Swabia)
+lower_swabia_area = { #5 (West Swabia)
 	70 4713 4712 5551 5552
 }
 
-braunschweig_area = { #4
-	57 1758 4773 5553
+braunschweig_area = { #5
+	57 1758 4773 5553 4742
+}
+
+lower_rhineland_area = { #4
+	80 1760 5692 83
+}
+
+south_saxony_area = { #5
+	59 61 4744 62 2965
+}
+
+northern_saxony_area = { #4 (Saxe-Altmark)
+	color = { 229 20 20 }
+	52 58 2964 4741 5693
 }
 
 ############
@@ -4021,20 +4029,28 @@ west_prussia_area = { #3 (West Prussia)
 	42 1841 2958
 }
 
-east_prussia_area = { #5
+east_prussia_area = { #4
 	40 41 5549 767 
 }
 
-estonia_ingria_area = { #3
-	35 36 1834 1842 5583 5587
+estonia_ingria_area = { #5
+	35 36 1842 5587 5589
 }
 
-livonia_area = { #4
-	37 38 273 4241 5585
+livonia_area = { #5
+	37 38 1834 4241 5583
 }
 
-curonia_area = { #3
-	39 1935 5584 5586
+curonia_area = { #5
+	39 1935 5584 5586 5588
+}
+
+samogitia_area = { #4
+	271 5591 1936 
+}
+
+lithuania_area = { #5
+	4534 770 4535 5594
 }
 
 ############
@@ -4121,11 +4137,26 @@ dauphine_area = {
 	203 204 5528
 }
 
+latgallia_area = {
+	273 5585 5590
+}
+
+dzukija_area = {
+	272 4536 5595
+}
+
+sudovia_area = {
+	270 5592 5593
+}
+
+luxemburg_liege_area = {
+	93 94 5505 5690
+}
+
 #############################
 
 unused_area = { 
-	5588 5589
-	5590 5591 5592 5593 5594 5595 5596 5597 5598 5599
+	5596 5597 5598 5599
 }
 
 #############################
@@ -4226,9 +4257,6 @@ western_ireland_area = {
 
 
 seine_area = {
-}
-
-luxemburg_liege_area = {
 }
 
 coromandel_area = {

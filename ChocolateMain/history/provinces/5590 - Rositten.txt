@@ -1,4 +1,4 @@
-#273 - Latgalia / Inflanty Duchy
+#5590 - Rositten
 
 owner = RGA
 controller = RGA
@@ -6,7 +6,7 @@ add_core = RGA
 add_core = LTV
 culture = latvian
 religion = catholic
-capital = "Kokushusen"
+capital = "Rositten"
 trade_goods = livestock
 hre = no
 base_tax = 3

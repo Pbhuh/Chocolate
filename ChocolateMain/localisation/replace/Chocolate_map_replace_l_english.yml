@@ -11,10 +11,10 @@
  PROV189:1 "Nancy"
  PROV204:1 "Grenoble"
  PROV210:1 "Pamplona"
+ PROV271:1 "Varniai"
  PROV1775:1 "Kiel"
  PROV4381:1 "Overijssel"
  PROV4740:1 "Ticino"
- PROV4741:1 "Halberstadt"
  PROV4765:1 "Colmar"
  PROV4770:1 "Den Bosch"
  
@@ -35,7 +35,6 @@
  PROV_ADJ1775:1 "Kieler"
  PROV_ADJ4381:1 "Overijsselian"
  PROV_ADJ4740:1 "Ticinoan"
- PROV_ADJ4741:1 "Halberstadter"
  PROV_ADJ4765:1 "Colmarian"
  PROV_ADJ4770:1 "Den Boschs 
  

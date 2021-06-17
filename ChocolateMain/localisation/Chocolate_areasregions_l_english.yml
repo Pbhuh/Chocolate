@@ -53,6 +53,18 @@
  herzegovina_area_name: "Herzegovina"
  herzegovina_area_adj: "Herzegovinan"
  
+ sudovia_area: "Sudovia"
+ sudovia_area_name: "Sudovia"
+ sudovia_area_adj: "Sudovian"
+ 
+ dzukija_area: "Dainava"
+ dzukija_area_name: "Dainava"
+ dzukija_area_adj: "Dainavan"
+ 
+ latgallia_area: "Latgallia"
+ latgallia_area_name: "Latgallia"
+ latgallia_area_adj: "Latgallian"
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"

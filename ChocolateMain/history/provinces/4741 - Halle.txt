@@ -1,4 +1,4 @@
-# 4741 - Halberstadt
+# 4741 - Halle
 
 owner = MAG
 controller = MAG
@@ -10,7 +10,7 @@ base_tax = 6
 base_production = 6
 trade_goods = salt #the name "Halle" apparently might even derive from the Indo-Germanic word for salt
 base_manpower = 2
-capital = "Halberstadt"
+capital = "Halle"
 is_city = yes
 
 

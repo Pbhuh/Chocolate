@@ -36,19 +36,19 @@ estate_guilds = {
 }
 
 
-estate_aristocracy = {
+estate_aristocrats = {
 	modifier_definition = {
 		type = loyalty
-		key = aristocracy_loyalty_modifier
+		key = aristocrats_loyalty_modifier
 		trigger = {
-			has_estate = estate_aristocracy
+			has_estate = estate_aristocrats
 		}
 	}
 	modifier_definition = {
 		type = influence
-		key = aristocracy_influence_modifier
+		key = aristocrats_influence_modifier
 		trigger = {
-			has_estate = estate_aristocracy
+			has_estate = estate_aristocrats
 		}
 	}
 }

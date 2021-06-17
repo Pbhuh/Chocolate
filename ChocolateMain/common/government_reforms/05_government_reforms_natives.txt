@@ -128,7 +128,7 @@ native_martial_tradition_reform = {
 native_oral_tradition_reform = {
 	icon = "native_oral_tradition_reform"
 	modifiers = {
-		monthly_reform_progress_modifier = 0.25
+		monthly_reform_progress_modifier = 0.15 #nerfing gov growth
 	}
 
 	ai = {
