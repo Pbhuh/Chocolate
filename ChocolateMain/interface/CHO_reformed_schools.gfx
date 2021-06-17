@@ -28,6 +28,10 @@ spriteTypes = {
 		name = "GFX_icon_reformed_school_huguenots"
 		texturefile = "gfx/interface/icon_reformed_school_huguenots.dds"
 	}	
+	spriteType = {
+		name = "GFX_icon_dummy_christian_school"
+		texturefile = "gfx/interface/icon_dummy_christian_school.dds"
+	}	
 }	
 
 

@@ -650,13 +650,13 @@ country_event = { #Set schools for Reformed
 }
 
 
-country_event = { #Set schools for Reformed
+country_event = { #Reset Schools
 	id = Chocolate_generic.13
 	title = Chocolate_generic.13.t
 	desc = Chocolate_generic.13.desc
 	picture = PROTESTANT_GREAT_REFORMER_eventPicture
 	
-	is_triggered_only = yes
+	hidden = yes
 	
 	trigger = {
 		OR = {
@@ -688,13 +688,17 @@ country_event = { #Set schools for Reformed
 		NOT = {
 			religion = reformed
 		}
-		ALWAYS = no
+	}
+	
+	mean_time_to_happen = {
+		days = 1
 	}
 	
 	immediate = {
 		hidden_effect = {
 			set_religious_school = {
 				group = christian
+				school = dummy_christian_school
 			}
 		}
 	}
@@ -707,6 +711,7 @@ country_event = { #Set schools for Reformed
 		tooltip = {
 			set_religious_school = {
 				group = christian
+				school = dummy_christian_school
 			}
 		}
 	}

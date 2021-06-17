@@ -97,7 +97,7 @@ country_decisions = {
 						}
 					}
 					if = {
-						limit = { OR = { has_core = WAL has_core = MOL has_core = TRA } }
+						limit = { OR = { is_core = WAL is_core = MOL is_core = TRA } }
 						remove_core = WAL
 						remove_core = MOL
 						remove_core = TRA
