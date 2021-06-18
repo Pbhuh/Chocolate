@@ -1,14 +1,3 @@
-372 = "Tir Eoghain"
-373 = "Mide"
-374 = "Laighin"
-375 = "Tuadhmhumhain"
-376 = "Connacht"
-4119 = "Sligeach"
-4120 = "Cill Dara"
-4121 = "Ulaidh"
-4378 = "Deas-Mhumhain"
-4379 = "PROVINCE4379IRISH"
-
 236 = "Londain" #London
 4373 = "Diabhal" #Devon
 233 = "Corn na Breataine" #Cornwall

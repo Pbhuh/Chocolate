@@ -1,1 +1,25 @@
 #Gaelic Group, overridden by irish.txt and highland_scottish.txt
+
+#Ireland
+372 = { "Tír Eoghain" "Dún Geanainn" }
+373 = { "Duibhlinn" "Duibhlinn" }
+374 = { "Laighin" "Fearna Mór Maedhóg" }
+375 = { "Tuadhmhumhain" "Cluain Ráda" }
+376 = { "Gaillimh" "Gaillimh" }
+4118 = { "Corcaigh" "Corcaigh" }
+4119 = { "Sligeach" "Sligeach" }
+4120 = { "Cill Dara" "Cill Dara" }
+4121 = { "Uíbh Eachach" "Ráth Fraoileann" }
+4377 = { "Osraige" "Cill Chainnigh" }
+4378 = { "Deasmhumhain" "Cill Airne" }
+4379 = { "Uí Failge" "An Daingean" }
+4380 = { "Tír Chonaill" "Dún na nGall" }
+5626 = { "Luimneach" "Luimneach" }
+5627 = { "Port Láirge" "Port Láirge" }
+5628 = { "Loch Garman" "Loch Garman"}
+5629 = { "Urmumhain" "Aonach Urmhumhan" }
+5630 = { "Fir Manach" "Inis Ceithleann" }
+5631 = { "Muineachán" "Muineachán" }
+5632 = { "Aontroim" "Béal Feirste" }
+5633 = { "Cúil Rathain" "Cúil Rathain" } 
+5634 = { "Maigh Eo" "Cill Mheáin" }

@@ -172,9 +172,6 @@
 2670 = { "Toronto" "York" }
 2671 = "Ronde"
 
-#Ireland
-4379 = "King's County"
-
 #Italy
 104 = { "Milan" "Milan" }
 4729 = { "Padua" "Padua" }

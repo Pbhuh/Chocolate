@@ -925,6 +925,15 @@ british	= {
 			Una
 		}
 	}
+	hiberno_norman = { 
+		primary = KID
+		dynasty_names = {
+		}
+		male_names = {
+		}
+		female_names = {
+		}
+	}
 }
 
 brythonic = {

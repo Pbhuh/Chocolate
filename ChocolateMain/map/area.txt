@@ -3736,7 +3736,7 @@ transvaal_area = { #4
 #Low Countries
 
 wallonia_area = { #4
-	91 1866 5558
+	91 1866 5558 5689
 }
 
 frisia_area = { #5
@@ -3748,7 +3748,7 @@ holland_area = { #4
 }
 
 flanders_area = { #3
-	90 1865 4769 5525
+	90 1865 4769 5525 5688
 }
 
 brabant_area = { #3

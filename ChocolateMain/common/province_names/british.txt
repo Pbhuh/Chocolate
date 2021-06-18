@@ -1,5 +1,30 @@
 #British Group, overridded by english.txt, ENG.txt, scottish.txt and (for now) welsh.txt
 
+#Ireland
+372 = { "Tyrone" "Omagh" }
+373 = { "Dublin" "Dublin" }
+374 = { "Wicklow" "Wicklow" }
+375 = { "Clare" "Ennis" }
+376 = { "Galway" "Galway" }
+4118 = { "Cork" "Cork" }
+4119 = { "Sligo" "Sligo" }
+4120 = { "Kildare" "Kildare" }
+4121 = { "Down" "Downpatrick" }
+4377 = { "Kilkenny" "Kilkenny" }
+4378 = { "Desmond" "Killarney" }
+4379 = { "King's County" "Philipstown" }
+4380 = { "Donegal" "Donegal" }
+5626 = { "Limerick" "Limerick" }
+5627 = { "Waterford" "Waterford" }
+5628 = { "Wexford" "Wexford"}
+5629 = { "Tipperary" "Tipperary" }
+5630 = { "Fermanagh" "Enniskillen" }
+5631 = { "Monaghan" "Monaghan" }
+5632 = { "Antrim" "Belfast" }
+5633 = { "Londonderry" "Londonderry" } #Look, I know this is controversial. But this is the official name given by the English/British. The Irish name will be Coleraine (in Irish), and the Hiberno-Norman will be Coleraine too. The British names represent the names when they fully shired Ireland
+5634 = { "Mayo" "Kilmaine" }
+
+
 356 = "Benghazi"
 357 = "Derna"
 358 = {"Alexandria" "Alexandria" }

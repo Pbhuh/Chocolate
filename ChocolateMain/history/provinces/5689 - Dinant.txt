@@ -1,0 +1,37 @@
+#5689 - Dinant
+#Area - 
+#Region - 
+
+#Core Details
+capital = "Dinant"
+is_city = yes
+owner = LIE
+controller = LIE
+
+#Demographics
+culture = walloon
+religion = catholic
+
+#Development and Trade
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = grain
+
+#Cores and Occupation (Alphabetical after current)
+add_core = LIE
+
+#Other Political
+hre = yes
+
+#Fort/Other Buildings
+
+#Special Modifiers
+
+#Discoveries
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+
+#Histories

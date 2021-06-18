@@ -9,7 +9,7 @@ owner = ENG
 controller = ENG
 
 #Demographics
-culture = english
+culture = hiberno_norman
 religion = catholic
 
 #Development and Trade
