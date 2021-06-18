@@ -52,7 +52,14 @@ spriteTypes = {
 		name = "GFX_great_project_holy_trinity_olomouc"
 		texturefile = "gfx//interface//great_projects//great_project_holy_trinity.dds"
 	}
-	
+	spriteType = {
+		name = "GFX_great_project_white_house"
+		texturefile = "gfx//interface//great_projects//great_project_white_house.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_gyeongbokgung_palace"
+		texturefile = "gfx//interface//great_projects//great_project_gyeongbokgung.dds"
+	}
 	###
 	#Vanilla stolen
 	

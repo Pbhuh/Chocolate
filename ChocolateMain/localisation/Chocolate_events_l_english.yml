@@ -43,6 +43,10 @@
  Chocolate_generic.12.a: "We will be dedicated to this school."
  
  #
+ Chocolate_railroad.1.t: "The Bishop of Liège"
+ Chocolate_railroad.1.desc: "With our friendly relations with and influence over the Pope, we can arrange that a friendly noble becomes the Bishop there, giving us influence over the Bishopric."
+ Chocolate_railroad.1.a: "Louis de Bourbon seems like an excellent choice."
+ Chocolate_railroad.1.b: "We won't interfere with the affairs of Liège."
  
  Chocolate_railroad.2.t: "Treachery in Austria" 
  Chocolate_railroad.2.desc: "With our nephew Ladislaus Postumus elected as king in Hungary, he has taken Austria Proper with him. There is an eminent risk of these lands to fall to Hungary."
@@ -115,5 +119,9 @@
  Chocolate_war.6.a: "Force them to become a March of us."
  Chocolate_war.6.b: "Leave them be."
  
+ Chocolate_war.7.t: "Wars of Liège"
+ Chocolate_war.7.desc: "The populous grows more restless by the day as the Burgundian Appointed Bishop is not supported by the people, who see it for the illegitimate act is was."
+ Chocolate_war.7.a: "We must overthrow the Burgundian Rule and declare our independance once more!"
+ Chocolate_war.7.b: "We stand behind the Bishop"
  
  #Second Peace of Thorn (1466)

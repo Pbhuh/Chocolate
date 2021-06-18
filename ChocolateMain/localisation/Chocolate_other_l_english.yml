@@ -27,6 +27,9 @@
  livonian: "Livonian"
  brythonic:0 "Brythonic"
  hiberno_norman:0 "Old English"
+ lorrain:0 "Lorrain"
+ poitevin:0 "Poitevin"
+ angevin:0 "Angevin" #Or Armorican
  
  #BOOKMARKS
  PeaceWestphalia_BOOKMARK:0 "Peace of Westphalia"
@@ -51,6 +54,8 @@
  moldovan_churches: "Churches of Moldavia"
  florence_cathedral: "Santa Maria del Fiore"
  holy_trinity_olomouc: "Holy Trinity Column"
+ gyeongbokgung_palace: "Gyeongbokgung"
+ white_house: "The White House"
  #STOLEN
  belem_tower:0 "Belem Tower"
  el_escorial:0 "El Escorial"

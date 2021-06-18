@@ -28,12 +28,10 @@ cho_teuton_1 = {
 		position = 2
 		#completed_by = 1466.10.19
 
-		provinces_to_highlight = {
-			
-		}
-
 		trigger = { 
-			
+			HSA = {
+				is_trade_league_leader = no
+			}
 		}
 
 		effect = { 
@@ -68,7 +66,15 @@ cho_teuton_1 = {
 		}
 
 		effect = { 
-			
+			karelia_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			pskov_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			add_mil_power = 100
 		}
 	}
 	
@@ -118,7 +124,7 @@ cho_teuton_2 = {
 		#completed_by = 1800.1.1
 
 		trigger = { 
-			num_of_cavalry = 6
+			num_of_cavalry = 4
 		}
 
 		effect = { 
@@ -141,7 +147,11 @@ cho_teuton_2 = {
 		}
 
 		effect = { 
-			
+			samogitia_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			#military modifier?
 		}
 	}
 
@@ -178,6 +188,7 @@ cho_teuton_2 = {
 		}
 
 		effect = {
+			#navy modifier
 		}
 	}
 	
@@ -188,7 +199,15 @@ cho_teuton_2 = {
 		completed_by = 1800.1.1
 
 		trigger = { 
-			navy_size_percentage = 1.0
+			num_of_heavy_ship = 10
+			NOT = { current_age = age_of_discovery }
+			#baltic_area = {
+			#	every_neighbor_province = {  }
+			#}
+			#all_province = {
+			#	limit = { region = scandinavia_region has_port = yes }
+			#	religion = ROOT
+			#}
 		}
 
 		effect = {
@@ -213,7 +232,15 @@ cho_teuton_5 = {
 		#completed_by = 1447.6.25
 
 		trigger = { 
-			#alliance_with = bra
+			any_known_country = {
+				is_part_of_hre = yes
+				alliance_with = ROOT 
+			}
+			#any_known_country = {
+			#	NOT = { tag = PREV }
+			#	is_part_of_hre = yes
+			#	alliance_with = ROOT 
+			#}
 		}
 
 		effect = { 
@@ -225,13 +252,6 @@ cho_teuton_5 = {
 		required_missions = { cho_teu_strengthen_german_ties }
 		position = 2
 		completed_by = 1800.1.1
-
-		provinces_to_highlight = {
-			OR = {
-				area = curonia_area
-				area = livonia_area
-			}
-		}
 
 		trigger = { 
 			OR = {
@@ -273,7 +293,8 @@ cho_teuton_5_b = {
 		#completed_by = 1569.7.1
 
 		trigger = { 
-			#has_country_flag = secularize
+			has_country_flag = reformed_teutonic_prussia_flag
+			#custom tooltip =
 		}
 
 		effect = { 
@@ -297,7 +318,8 @@ cho_teuton_5_c = {
 		#completed_by = 1569.7.1
 
 		trigger = { 
-			#has_country_flag = secularize
+			#has_country_flag = cho_teu_force_converted_nation
+			all_neighbor_country = { religion = ROOT }
 		}
 
 		effect = { 
@@ -310,7 +332,7 @@ cho_teuton_5_c = {
 		#completed_by = 1569.7.1
 
 		trigger = { 
-			#has_country_flag = secularize
+			is_defender_of_faith_of_tier = 4
 		}
 
 		effect = { 

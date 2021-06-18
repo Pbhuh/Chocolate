@@ -2,6 +2,61 @@
 #events to make history happen more historically
 namespace = Chocolate_railroad
 
+country_event = { #Burgundy secures a bishop on liege
+	id = Chocolate_railroad.1
+	title = Chocolate_railroad.1.t
+	desc = Chocolate_railroad.1.desc
+	picture = CORRUPTION_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		is_year = 1455
+		NOT = { is_year = 1480 }
+		tag = BUR
+		LIE = {	ai = yes }
+		papal_influence = 25
+	}
+
+	mean_time_to_happen = {
+		months = 18
+	}
+	
+	option = {
+		name = Chocolate_railroad.1.a
+		ai_chance = { factor = 1 }
+		add_papal_influence = -25
+		vassalize = LIE
+		add_corruption = 2
+		hidden_effect = {
+			LIE = {
+				define_ruler = {
+					name = "Louis"
+					dynasty = "de Bourbon"
+					adm = 2
+					dip = 1
+					mil = 3
+					age = 18
+					claim = 60
+					fixed = yes
+				}
+				country_event = { 
+					id = Chocolate_war.7
+					days = 3285
+					random = 1000
+				}
+			}
+			
+		}
+	}
+	
+	option = {
+		name = Chocolate_railroad.1.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
 country_event = { #Styrian Response to Hungarian-Austrian Union
 	id = Chocolate_railroad.2
 	title = Chocolate_railroad.2.t

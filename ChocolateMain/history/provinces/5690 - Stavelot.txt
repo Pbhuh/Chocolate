@@ -1,16 +1,17 @@
-#5690 Liège - Principal cities: Stavelot & Malmedy
+#5690 Stavelot - Principal cities: Stavelot & Malmedy
 
 owner = LIE
 controller = LIE
+add_core = STV
 capital = "Stavelot"
 is_city = yes
 culture = wallonian
 religion = catholic
 hre = yes
-base_tax = 4 
-base_production = 4
-trade_goods = glass
-base_manpower = 3
+base_tax = 3
+base_production = 3
+trade_goods = iron #paper maybe?
+base_manpower = 2
 add_core = LIE
 fort_15th = yes
 discovered_by = eastern

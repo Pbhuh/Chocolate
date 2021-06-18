@@ -275,3 +275,52 @@ country_event = { #Poland Vassalizes Teutonic Order
 		}
 	}
 }
+
+country_event = {
+	id = Chocolate_war.7
+	title = Chocolate_war.7.t
+	desc = Chocolate_war.7.desc
+	picture = ANGRY_MOB_eventPicture
+		
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = LIE
+	}
+	
+	option = { #Break away from Burgundy
+		name = Chocolate_war.7.a
+		ai_chance = { 
+			factor = 4
+			modifier = {
+				factor = 0
+				NOT = {
+					army_strength = {
+						who = BUR
+						value = 0.25
+					}
+				}
+			}
+		}
+		#grant_independence = yes
+		declare_war_with_cb = {
+			who = BUR
+			casus_belli = cb_independence_war
+		}
+	}
+	
+	option = { 
+		name = Chocolate_war.7.b
+		ai_chance = { 
+			factor = 2
+		}
+		random_owned_province = {
+			spawn_rebels = {
+				size = 2
+				type = pretender_rebels
+				leader = "Raes"
+				leader_dynasty = "van Heers"
+			}
+		}
+	}
+}

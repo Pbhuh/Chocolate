@@ -1,0 +1,45 @@
+#written by Pieter
+namespace = Chocolate_script
+
+country_event = { #Teuton Mission Check
+	id = Chocolate_script.1
+	title = Chocolate_script.1.t
+	desc = Chocolate_script.1.desc
+	picture = REVOLUTION_eventPicture
+	
+	#hidden = yes
+			
+	immediate = {
+		random_known_country = {
+			limit = { is_force_converted = yes }
+			save_event_target_as = force_converted_check
+		}
+	}
+	
+	trigger = {
+		tag = TEU
+		any_known_country = {
+			is_force_converted = yes
+		}
+		always = no
+	}
+
+	mean_time_to_happen = {
+		months = 12
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_script.1.a
+		if = {
+			limit = {
+				has_won_war_against = {
+					who = event_target:force_converted_check 
+					max_years_since = 25
+				}
+			}
+			set_country_flag = cho_teu_force_converted_nation
+			add_prestige = 25
+		}
+	}
+}

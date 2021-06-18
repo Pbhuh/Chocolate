@@ -4,7 +4,7 @@ owner = FRA
 controller = FRA
 capital = "Angoulême"
 is_city = yes
-culture = cosmopolitan_french
+culture = gascon
 religion = catholic 
 hre = no
 base_tax = 6
@@ -34,6 +34,7 @@ discovered_by = ottoman
 1594.1.1 = { unrest = 10 } # 'Paris vaut bien une messe!', Henri converts to Catholicism
 1598.4.13 = { unrest = 3 } # Edict of Nantes, alot more freedom to the protestants
 1598.5.2 = { unrest = 0 } # Peace of Vervins, formal end to the Wars of Religion
+1600.1.1 = { culture = poitevin } #rough date of transfer of langue doc to oil
 1631.1.1 = { unrest = 3 }
 1634.1.1 = { unrest = 0 }
 1639.1.1 = { unrest = 3 }

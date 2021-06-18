@@ -1743,6 +1743,15 @@ french	= {
 	arpitan = {
 		primary = SAV
 	}
+	lorrain = {
+		primary = LOR
+	}
+	poitevin = {
+		primary = POI
+	}
+	angevin = {
+		#primary = ANJOU
+	}
 	dynasty_names = {
 		"de Valois" "de Bourbon" "de la Tour" "d'Anjou" 
 		"de Lorraine" "de Foix" "de Montfort" "de Blois" "de Penthievre" "de Dreux"

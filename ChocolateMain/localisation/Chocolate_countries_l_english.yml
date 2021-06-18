@@ -1,6 +1,6 @@
 ﻿l_english:
 
- #Europe
+ #GERMANY
  FLD: "Fulda"
  FLD_ADJ: "Fuldan"
  GRZ: "Gorizia"
@@ -9,10 +9,6 @@
  HOY_ADJ: "Hoyan"
  JUL: "Julich"
  JUL_ADJ: "Julicher"
- MTZ: "Metz"
- MTZ_ADJ: "Metzian"
- VDN: "Verdun"
- VDN_ADJ: "Verduns"
  TEC: "Tecklenburg"
  TEC_ADJ: "Tecklenburger"
  CNL: "Carniola"
@@ -33,36 +29,6 @@
  ABT_ADJ: "Abretian"
  CMR: "Colmar"
  CMR_ADJ: "Colmarian"
- HAL: "Galich"
- HAL_ADJ: "Galichian"
- DRP: "Dorpat"
- DRP_ADJ: "Dorpatter"
- OSL: "Osel-Wiek"
- OSL_ADJ: "Osel-Wieker"
- RGA: "Riga"
- RGA_ADJ: "Rigan"
- LTV: "Latvia"
- LTV_ADJ: "Latvian"
- 
- OPV: "Opava"
- TCN: "Teschen"
- TCN_ADJ: "Teschener"
- OPV_ADJ: "Opavan"
-  
- SEV: "Sevilla"
- CRD: "Cordoba"
- TLD: "Toledo"
- EGE: "Eger"
- SEV_ADJ: "Sevillan"
- CRD_ADJ: "Cordoban"
- TLD_ADJ: "Toledan"
- EGE_ADJ: "Egerian"
- 
- DSS: "Hum"
- DSS_ADJ: "Hummian"
- NMO: "Nemours"
- NMO_ADJ: "Nemoursian"
-
  GTN: "Göttingen"
  HLD: "Hildesheim"
  HOH: "Hohenzollern"
@@ -76,6 +42,7 @@
  WLF_ADJ: "Wolfenbütteler"
  FUB_ADJ: "Fürstenberger"
  
+ #LOW COUNTRIES
  CMB: "Cambray"
  CMB_ADJ: "Cambrayan"
  GRN: "Groningen"
@@ -88,7 +55,50 @@
  LBG_ADJ: "Limburger"
  ARS: "Artois"
  ARS_ADJ: "Artesian"
+ STV: "Stavelot-Malmedy"
+ STV_ADJ: "Stavelot-Malmedian"
  
+ #FRANCE
+ MTZ: "Metz"
+ MTZ_ADJ: "Metzian"
+ VDN: "Verdun"
+ VDN_ADJ: "Verduns"
+ NMO: "Nemours"
+ NMO_ADJ: "Nemoursian"
+ POI: "Poitou"
+ POI_ADJ: "Poitou"
+ 
+ #IBERIA
+ SEV: "Sevilla"
+ CRD: "Cordoba"
+ TLD: "Toledo"
+ EGE: "Eger"
+ SEV_ADJ: "Sevillan"
+ CRD_ADJ: "Cordoban"
+ TLD_ADJ: "Toledan"
+ EGE_ADJ: "Egerian"
+ 
+ #BALKANS
+ DSS: "Hum"
+ DSS_ADJ: "Hummian"
+ 
+ #EASTERN EUROPE
+ OPV: "Opava"
+ OPV_ADJ: "Opavan"
+ TCN: "Teschen"
+ TCN_ADJ: "Teschener"
+ HAL: "Galich"
+ HAL_ADJ: "Galichian"
+ DRP: "Dorpat"
+ DRP_ADJ: "Dorpatter"
+ OSL: "Osel-Wiek"
+ OSL_ADJ: "Osel-Wieker"
+ RGA: "Riga"
+ RGA_ADJ: "Rigan"
+ LTV: "Latvia"
+ LTV_ADJ: "Latvian"
+ 
+ #BRITISH ISLES
  MYO:0 "Mayo"
  MYO_adj:0 "Mayoite"
  FMG:0 "Fermanagh"
@@ -104,6 +114,7 @@
  WXF:0 "Wexford"
  WXF_adj:0 "Wexfordian"   
  
+ #OTHER
  NEW: "New England"
  VIR: "Virginia"
  NEW_ADJ: "New Englander"
