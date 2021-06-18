@@ -8,10 +8,6 @@ spriteTypes = {
 		name = "GFX_great_project_dannevirke"	
 		texturefile = "gfx//interface//great_projects//great_project_dannevirke.dds"
 	}
-	spriteType = { #MADE BY AMYZONIS
-		name = "GFX_great_project_kaaba"	
-		texturefile = "gfx//interface//great_projects//great_project_kaaba.dds"
-	}
 	spriteType = {
 		name = "GFX_great_project_fortress_of_luxemburg"	
 		texturefile = "gfx//interface//great_projects//great_project_fortress_of_luxemburg.dds"
@@ -45,15 +41,54 @@ spriteTypes = {
 		texturefile = "gfx//interface//great_projects//great_project_church_suceava.dds"
 	}
 	spriteType = {
-		name = "GFX_great_project_holy_city_jerusalem"	
-		texturefile = "gfx//interface//great_projects//great_project_city_jerusalem.dds"
-	}
-	spriteType = {
-		name = "GFX_great_project_mosque_djenne"	
-		texturefile = "gfx//interface//great_projects//great_project_mosque_djenne.dds"
-	}
-	spriteType = {
 		name = "GFX_great_project_santiago_compostella"	
 		texturefile = "gfx//interface//great_projects//great_project_santiago_compostella.dds"
 	}
+	spriteType = {
+		name = "GFX_great_project_florence_cathedral"
+		texturefile = "gfx//interface//great_projects//great_project_florence_cathedral.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_holy_trinity_olomouc"
+		texturefile = "gfx//interface//great_projects//great_project_holy_trinity.dds"
+	}
+	
+	###
+	#Vanilla stolen
+	
+	spriteType = {
+		name = "GFX_great_project_belem_tower"	
+		texturefile = "gfx//interface//great_projects//great_project_belem_tower.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_potosi"	
+		texturefile = "gfx//interface//great_projects//great_project_potosi.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_el_escorial"	
+		texturefile = "gfx//interface//great_projects//great_project_el_escorial.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_holy_city_jerusalem"	
+		texturefile = "gfx//interface//great_projects//great_project_holy_city_jerusalem.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_kaaba"	
+		texturefile = "gfx//interface//great_projects//great_project_kaaba.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_imperial_city_hue"	
+		texturefile = "gfx//interface//great_projects//great_project_imperial_city_hue.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_great_mosque_djenne"	
+		texturefile = "gfx//interface//great_projects//great_project_great_mosque_djenne.dds"
+	}
+
 }

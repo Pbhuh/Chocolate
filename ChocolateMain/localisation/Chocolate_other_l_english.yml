@@ -49,6 +49,16 @@
  mosque_djenne: "Great Mosque of Djenné"
  holy_city_jerusalem: "Holy City of Jerusalem"
  moldovan_churches: "Churches of Moldavia"
+ florence_cathedral: "Santa Maria del Fiore"
+ holy_trinity_olomouc: "Holy Trinity Column"
+ #STOLEN
+ belem_tower:0 "Belem Tower"
+ el_escorial:0 "El Escorial"
+ potosi:0 "Cerro Rico del Potosí"
+ kaaba:0 "Kaaba"
+ holy_city_jerusalem:0 "Holy City of Jerusalem"
+ great_mosque_djenne:0 "Great Mosque of Djenné"
+ imperial_city_hue:0 "Imperial City of Hue"
  
  #Modifiers
  CHO_belgian_chocolate: "Belgian Chocolate"

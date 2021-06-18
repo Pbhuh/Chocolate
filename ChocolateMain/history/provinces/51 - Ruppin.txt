@@ -1,13 +1,12 @@
 #51 - Ruppin
 
-owner = BRA
-controller = BRA
-add_core = BRA
+owner = RUP
+controller = RUP
 add_core = RUP
 culture = markish
 religion = catholic
 hre = yes
-base_tax = 4 
+base_tax = 4
 base_production = 4
 trade_goods = livestock
 base_manpower = 2
@@ -18,6 +17,7 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 
+1524.1.1 = { owner = BRA controller = BRA add_core = BRA }
 1536.1.1 = { religion = protestant }
 1650.1.1 = { culture = prussian  }
 1701.1.18 = {
@@ -26,6 +26,6 @@ discovered_by = ottoman
 	add_core = PRU
 	remove_core = BRA
 } # Friedrich III becomes king of Prussia
-1725.1.1 = { base_manpower = 6 base_tax = 12 base_production = 12 }
+1725.1.1 = { base_manpower = 5 base_tax = 10 base_production = 10 }
 1730.1.1 = { base_manpower = 8 }
 1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved
