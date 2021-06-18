@@ -18,13 +18,14 @@
  rusyn: "Rusyn"
  red_rus: "Cherven" #Red Rus'
  markish: "Märkish"
- rhaeto_romance: "Romansch" #Rhaeto-Romance
+ rhaeto_romance: "Rhaetian" #Rhaeto-Romance
  kashubian: "Kashubian"
  ingrian: "Ingrian"
  gutnish: "Gutnish"
  siebenburger: "Siebenburger"
  moldovan: "Moldavian"
  livonian: "Livonian"
+ brythonic:0 "Brythonic"
  
  #BOOKMARKS
  PeaceWestphalia_BOOKMARK:0 "Peace of Westphalia"

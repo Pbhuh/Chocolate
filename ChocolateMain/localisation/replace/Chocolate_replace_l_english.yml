@@ -45,6 +45,8 @@
  VOL_ADJ: "Volhynian"
  RIG: "Riga-City"
  MCM:1 "South Munster"
+ ULS:1 "Iveagh"
+ ULC_adj:1 "Iveaghan"
  
  #Formables, Flags
  british_nation_diplomatically_title:0 "@GBR Form British Nation Diplomatically"
@@ -59,7 +61,8 @@
  saxon: "Upper Saxon"
  ruthenian: "Kievan"
  carpathian: "Romanian"
- romanian: "Vlach"
+ romanian: "Wallachian"
+ gaelic:0 "Gaelic"
  
  #MISSIONS
  #dutch 
