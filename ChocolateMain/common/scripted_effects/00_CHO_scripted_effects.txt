@@ -90,11 +90,9 @@ CHO_AlbrechtVI_dies_first = {
 			}
 			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT }
 		}
-		else = {
-			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-		}
+		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 	}
 	else_if = {
 		limit = { 
@@ -123,11 +121,9 @@ CHO_AlbrechtVI_dies_first = {
 				set_ruler = FrederickIII
 			}
 		}
-		else = {
-			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-		}
+		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 	}
 }
 ####
@@ -150,5 +146,13 @@ CHO_add_vassal_modifier = {
 				duration = -1 
 			}
 		}
+	}
+}
+
+clear_chocolate_flags = {
+	if = { limit = { OR = { tag = STY tag = GAU AND = { tag = HAB has_country_flag = CHO_albrecht_friedrich_brothers } } }
+	STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 	}
 }

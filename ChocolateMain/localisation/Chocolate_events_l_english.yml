@@ -10,9 +10,13 @@
  Chocolate_generic.2.desc: "With our recent colonialization of the Eastern American Coast, a new colony has formed."
  Chocolate_generic.2.a: "Glorious!" 
  
- Chocolate_generic.2.t: "Colony of New England" 
- Chocolate_generic.2.desc: "With our recent colonialization of the Eastern American Coast, a new colony has formed."
- Chocolate_generic.2.a: "Glorious!" 
+ Chocolate_generic.3.t: "Colony of New England" 
+ Chocolate_generic.3.desc: "With our recent colonialization of the Eastern American Coast, a new colony has formed."
+ Chocolate_generic.3.a: "Glorious!" 
+ 
+ Chocolate_generic.4.t: "The Earldom of Desmond is no more!" 
+ Chocolate_generic.4.desc: "With the Earldom of Desmond gone, there is nothing stopping us from reclaiming our title of Kings of Desmond."
+ Chocolate_generic.4.a: "Our name will henceforth be Desmond!" 
  
  Chocolate_generic.7.t: "The Next Bishop"
  Chocolate_generic.7.desc: "While we already have a successor to the bishopric, we can instead opt to elect a foreign bishop as our new bishop"

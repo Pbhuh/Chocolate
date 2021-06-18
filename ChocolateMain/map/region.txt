@@ -27,6 +27,7 @@ france_region = {
 		pyrenees_area
 		poitou_area
 		orleans_area
+		dauphine_area
 	}
 }
 
@@ -61,6 +62,7 @@ low_countries_region = {
 		brabant_area
 		north_brabant_area
 		gelre_area
+		luxemburg_liege_area
 	}
 
 }
@@ -229,6 +231,9 @@ baltic_region = {
 		east_prussia_area
 		pomerelia_area
 		samogitia_area
+		dzukija_area
+		sudovia_area
+		latgallia_area
 	}
 }
 

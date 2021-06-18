@@ -192,4 +192,28 @@
 4712 = "Konstanz"
 4764 = "Salzbad"
 
+
+# # #
+#Choco
 4752 = "Pflaum"
+157 = { "Bihar" "Nagyvárad" }
+
+#new provinces
+5555 = { "Troppau" "Troppau" }
+5556 = { "Teschen" "Teschen" } #Default to Polish
+5557 = { "Schweidnitz" "Schweidnitz" }
+
+5554 = { "Saaz" "Saaz" }
+5561 = { "Prachens" "Pisek" }
+5562 = { "Znaim" "Znaim" }
+
+5567 = { "Eisenburg" "Steinamanger" }
+5568 = { "Branau" "Fünfkirchen" }
+5569 = { "Neutra" "Neutra" }
+5571 = { "Kaschau" "Kaschau" }
+5572 = { "Sathmar" "Grosskarol" }
+5573 = { "Gran" "Gran" }
+5574 = { "Berg" "Munkatsch" }
+5575 = { "Karasch" "Reschitz" } #Resicabánya
+5577 = { "Klausenburg" "Klausenburg" }
+5578 = { "Bistritz" "Bistritz" } #Nösen - Siebenburger: Bästerts

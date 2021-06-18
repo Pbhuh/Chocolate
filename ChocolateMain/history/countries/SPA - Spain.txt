@@ -358,11 +358,7 @@ national_focus = MIL
 1640.1.1 = { remove_accepted_culture = sicilian remove_accepted_culture = lombard }
 
 1648.1.1 = {
-	add_country_modifier = { 
-		name = added_gov_capacity 
-		duration = -1
-		hidden = yes
-	}
+	set_government_rank = 3
 }
 
 1649.10.7 = {

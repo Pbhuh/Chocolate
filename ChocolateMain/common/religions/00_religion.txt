@@ -271,6 +271,31 @@ christian = {
 			missionaries = 1
 			tolerance_heretic = 1
 		}
+		dummy_christian_school = {
+			potential_invite_scholar = {
+			}
+
+			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
+			can_invite_scholar = {
+				always = no
+			}
+
+			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
+			on_invite_scholar = {
+				adm_power_cost = 50
+				clear_religious_scholar_modifiers_effect = yes
+				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
+				add_country_modifier = { name = baptists_scholar_modifier duration = 7300 }
+			}
+
+			# If you don't set this it will expand on_invite_scholar effect which might be super big
+			invite_scholar_modifier_display = dummy_christian_scholar_modifier
+
+			picture = "GFX_icon_dummy_christian_school"
+
+			# religion_sub_modifier = no is possible, will hide icon in religious screen
+			religion_sub_modifier = no
+		}
 	}
 	
 	catholic = {

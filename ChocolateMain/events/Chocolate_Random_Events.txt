@@ -58,7 +58,7 @@ country_event = { #Form Virginia Colony
 			}
 		}
 		capital_scope = {
-			colonial_region = eastern_america_region
+			colonial_region = colonial_eastern_america
 		}
 		is_at_war = no
 	}
@@ -130,7 +130,7 @@ country_event = { #Form New England Colony
 			}
 		}
 		capital_scope = {
-			colonial_region = eastern_america_region
+			colonial_region = colonial_eastern_america
 		}
 		is_at_war = no
 	}
@@ -200,6 +200,32 @@ country_event = { #Update Teutonic Missions
 	}
 }
 
+country_event = { #Rename South Munster > Desmond
+	id = Chocolate_generic.5
+	title = Chocolate_generic.5.t
+	desc = Chocolate_generic.5.desc
+	picture = REVOLUTION_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = MCM
+		DMS = {
+			exists = no
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 6
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.5.a
+		override_country_name = DESMOND
+	}
+}
+
 country_event = { #Form union with Other Bishoprics
 	id = Chocolate_generic.7
 	title = Chocolate_generic.7.t
@@ -219,6 +245,7 @@ country_event = { #Form union with Other Bishoprics
 			is_elector = yes
 		}
 		is_part_of_hre = yes
+		is_subject = no
 	}
 	
 	immediate = {	
@@ -239,6 +266,8 @@ country_event = { #Form union with Other Bishoprics
 							value = 50
 						}
 					}
+					is_subject = no
+					religion = ROOT
 				}
 				save_event_target_as = suitable_successor
 			}
@@ -259,6 +288,8 @@ country_event = { #Form union with Other Bishoprics
 								value = 50
 							}
 						}
+						is_subject = no
+						religion = ROOT
 					}
 					save_event_target_as = suitable_successor
 				}
@@ -337,6 +368,9 @@ country_event = { #Reform Union
 	immediate = {
 		set_country_flag = CHO_decide_on_bishop
 		set_country_flag = CHO_avoid_spam
+		OVERLORD = {
+			save_event_target_as = CHO_current_overlord
+		}
 	}
 	
 	option = { #Select our current Heir as successor
@@ -521,10 +555,10 @@ country_event = { #Set schools for Reformed
 	immediate = {
 		hidden_effect = {
 			if = {
-				limit = { OR = { tag = NED primary_culture = dutch primary_culture = flemish primary_culture = frisian }}
+				limit = { OR = { tag = NED primary_culture = dutch primary_culture = flemish primary_culture = frisian } }
 				set_religious_school = {
 					group = christian
-					school = calvinist_school
+					school = dutch_reformed_school
 				}
 			}
 			else_if = {
@@ -539,6 +573,20 @@ country_event = { #Set schools for Reformed
 				set_religious_school = {
 					group = christian
 					school = presbytarian_school
+				}
+			}
+			else_if = {
+				limit = { culture_group = french }
+				set_religious_school = {
+					group = christian
+					school = huguenots_school
+				}
+			}
+			else_if = {
+				limit = { primary_culture = swiss }
+				set_religious_school = {
+					group = christian
+					school = zwinglian_school
 				}
 			}
 			else = {
@@ -578,7 +626,7 @@ country_event = { #Set schools for Reformed
 				}
 			}
 			else_if = {
-				limit = { OR = { culture_group = french culture_group = occitan } }
+				limit = { culture_group = french }
 				set_religious_school = {
 					group = christian
 					school = huguenots_school
@@ -600,6 +648,75 @@ country_event = { #Set schools for Reformed
 		}
 	}
 }
+
+
+country_event = { #Reset Schools
+	id = Chocolate_generic.13
+	title = Chocolate_generic.13.t
+	desc = Chocolate_generic.13.desc
+	picture = PROTESTANT_GREAT_REFORMER_eventPicture
+	
+	hidden = yes
+	
+	trigger = {
+		OR = {
+			religious_school = {
+				group = christian
+				school = dutch_reformed_school
+			}
+			religious_school = {
+				group = christian
+				school = puritan_school
+			}
+			religious_school = {
+				group = christian
+				school = presbytarian_school
+			}
+			religious_school = {
+				group = christian
+				school = huguenots_school
+			}
+			religious_school = {
+				group = christian
+				school = zwinglian_school
+			}
+			religious_school = {
+				group = christian
+				school = calvinist_school
+			}
+		}
+		NOT = {
+			religion = reformed
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		hidden_effect = {
+			set_religious_school = {
+				group = christian
+				school = dummy_christian_school
+			}
+		}
+	}
+	
+	option = { #Clear Religious School
+		name = Chocolate_generic.13.a
+		ai_chance = { 
+			factor = 1
+		}
+		tooltip = {
+			set_religious_school = {
+				group = christian
+				school = dummy_christian_school
+			}
+		}
+	}
+}
+
 
 country_event = { #Startup Rename Styria
 	id = Chocolate_generic.90
@@ -653,6 +770,35 @@ country_event = { #
 	
 }
 
+
+#Restore Default Names
+country_event = {
+	id = Chocolate_generic.92
+	title = "Chocolate_generic.92.t"
+	desc = "Chocolate_generic.92.d"
+	picture = COURT_eventPicture
+
+	trigger = {
+		OR = {
+			tag = STY
+			tag = TIR
+		}
+		NOT = {
+			dynasty = "von Habsburg"
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { #Restore Country Name
+		name = "Chocolate_generic.92.a"
+		restore_country_name = yes
+	}
+}
+
+
 country_event = { #Force Religion
 	id = Chocolate_generic.500
 	title = Chocolate_generic.500.t
@@ -662,13 +808,17 @@ country_event = { #Force Religion
 	is_triggered_only = yes
 	
 	trigger = {
-		tag = TEU
 		always = no
 	}
 	option = {
 		ai_chance = { factor = 1 }
 		name = Chocolate_generic.500.a
 		change_religion = protestant
+	}
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.500.a
+		change_religion = reformed
 	}
 	option = {
 		ai_chance = { factor = 1 }

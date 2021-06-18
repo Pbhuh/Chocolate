@@ -101,6 +101,8 @@
  presbytarian_school_desc:1 "The Presbyterian School of Thought is a theology that typically emphasizes the sovereignty of God, the authority of the Scriptures, and the necessity of grace through faith in Christ. Presbyterian church government was ensured in Scotland by the Acts of Union in 1707."
  baptists_school:1 "Baptists"
  baptists_school_desc:1 "The Baptist School of Thought can trace their history through the early modern Particular Baptists of England. The first Reformed Baptist church was formed in the 1630s."
+ dummy_christian_school: ""
+ dummy_christian_school_desc: ""
  
  calvinist_scholar_modifier: "Calvinist Scholars"
  puritan_scholar_modifier: "Puritan Scholars"

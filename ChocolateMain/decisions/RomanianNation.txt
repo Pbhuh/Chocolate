@@ -22,6 +22,7 @@ country_decisions = {
 					ai = no
 				}
 			}
+			adm_tech = 20
 		}
 		
 		provinces_to_highlight = {
@@ -82,6 +83,28 @@ country_decisions = {
 				country_event = { id = ideagroups.1 } #Swap Ideas
 			}
 			set_country_flag = formed_romania_flag
+			hidden_effect = {
+				every_province = { #replace all moldovan, wallachian and transvylvanian cores with Romanian Cores.
+					limit = {
+						OR = {
+							area = transylvania_area
+							area = southern_transylvania_area
+							area = partium_area
+							area = wallachia_area
+							area = moldavia_area
+							area = oltenia_area
+							area = bessarabia_area
+						}
+					}
+					if = {
+						limit = { OR = { is_core = WAL is_core = MOL is_core = TRA } }
+						remove_core = WAL
+						remove_core = MOL
+						remove_core = TRA
+						add_core = RMN
+					}
+				}
+			}
 		}
 		ai_will_do = {
 			factor = 1

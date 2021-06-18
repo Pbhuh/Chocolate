@@ -1,0 +1,6 @@
+Add in interesting stuff with Navarre and Foix
+Fix Crash < Potentially to do with Religion, On Action or Hungary Events.
+Also maybe with Missions
+Fix Dutch Revolt Disaster
+Add a disaster for Partition of Hungary
+Look into HRE imperial authority gain
