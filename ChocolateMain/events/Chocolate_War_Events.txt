@@ -23,7 +23,7 @@ country_event = { #Old Zürich War
 		ZCH = { 
 			declare_war_with_cb = {
 				who = SWI
-				casus_belli = cb_annex
+				casus_belli = cb_independence_war
 			}
 		}
 		GAU = { 

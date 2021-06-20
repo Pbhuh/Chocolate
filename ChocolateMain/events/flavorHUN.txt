@@ -10,7 +10,7 @@
 namespace = flavor_hun
 normal_or_historical_nations = yes
 
-# Diet of 1445
+# Diet of 1446
 country_event = {
 	id = flavor_hun.1
 	title = flavor_hun.1.t
@@ -25,17 +25,17 @@ country_event = {
 		has_consort_regency = no
 		is_lesser_in_union = no
 		has_leader = "János Hunyadi"
-		is_year = 1445
+		is_year = 1446
 		NOT = { is_year = 1470 }
 		has_government_attribute = heir
 	}
 	
 	mean_time_to_happen = {
-		months = 6
+		months = 3
 	}
 	
 	option = {
-		ai_chance = { factor = 50 }
+		ai_chance = { factor = 65 }
 		trigger = {
 			HAB = { has_heir = "Ladislaus Postumus" }
 		}
@@ -47,7 +47,7 @@ country_event = {
 			ADM = 4
 			MIL = 5
 			fixed = yes
-			age = 39
+			age = 40
 			attach_leader = "János Hunyadi"
 		}
 		if = {
@@ -79,27 +79,13 @@ country_event = {
 		}
 		custom_tooltip = hun_ladislaus_postumus_warning_tooltip
 		hidden_effect = { set_country_flag = hun_ladislaus_postumus_heir }
-		every_country = {
-			limit = {
-				NOT = { tag = ROOT }
-				dynasty = "von Habsburg"
-			}
-			add_opinion = {
-				who = root
-				modifier = hun_habsburgs_spurned
-			}				
-		}
-		add_estate_loyalty = {
-			estate = estate_nobles
-			loyalty = 10
-		}
 	}
 	option = {
 		name = flavor_hun.1.b
 		trigger = {
 			HAB = { has_heir = "Ladislaus Postumus" }
 		}
-		ai_chance = { factor = 50 }
+		ai_chance = { factor = 35 }
 		add_stability_or_adm_power = yes
 		define_heir = {
 			name = "Ladislaus Postumus"
@@ -132,7 +118,7 @@ country_event = {
 
 	}
 	option = {
-		ai_chance = { factor = 50 }
+		ai_chance = { factor = 65 }
 		trigger = {
 			HAB = { NOT = { has_heir = "Ladislaus Postumus" } }
 		}
@@ -180,13 +166,27 @@ country_event = {
 	}
 	option = { #Choose local noble
 		ai_chance = { factor = 10 }
-		name = flavor_hun.1.d
+		name = flavor_hun.1.e
 		define_ruler = {
 			culture = hungarian
 		}
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 5
+		}
+		every_country = {
+			limit = {
+				NOT = { tag = ROOT }
+				dynasty = "von Habsburg"
+			}
+			add_opinion = {
+				who = root
+				modifier = hun_habsburgs_spurned
+			}				
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
 		}
 	}
 }
@@ -217,6 +217,7 @@ country_event = {
 		has_regency = no
 		is_lesser_in_union = no
 		HAB = {
+			is_lesser_in_union = no
 			is_subject = no
 			government = monarchy
 			has_regency = no
@@ -299,6 +300,10 @@ country_event = {
 					country_event = { id = flavor_hun.10 days = 1 }
 				}
 			}
+		}
+		if = {
+			limit = { senior_union_with = HAB }
+			STY = { country_event = { id = Chocolate_railroad.7 } }
 		}
 	}
 	option = {
@@ -467,10 +472,14 @@ country_event = {
 				}
 			}
 		}
+		if = {
+			limit = { senior_union_with = HAB }
+			STY = { country_event = { id = Chocolate_railroad.7 } }
+		}
 	}
 	option = { #Ruler dies, keep his heir
 		name = flavor_hun.201.b	
-		ai_chance = { factor = 1 }
+		ai_chance = { factor = 3 }
 		trigger = {
 			has_ruler = "Ladislaus Postumus I"
 			has_heir = yes
@@ -570,6 +579,10 @@ country_event = {
 					country_event = { id = flavor_hun.10 days = 1 }
 				}
 			}
+		}
+		if = {
+			limit = { senior_union_with = HAB }
+			STY = { country_event = { id = Chocolate_railroad.7 } }
 		}
 	}
 }

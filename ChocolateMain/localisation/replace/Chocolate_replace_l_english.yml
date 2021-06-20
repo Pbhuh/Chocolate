@@ -43,3 +43,11 @@
  
  emp_ned_leiden_university_title: "[Root.GetUniNameNetherlands] University"
  emp_ned_leiden_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
+ 
+ #OTHERS
+ obj_30_development_city_desc:0 "Own and control a core province with at least §Y40§! development."
+ obj_30_development_city_tooltip:0 "Cored Province with §Y40§! development\n"
+ obj_100_development_desc:0 "Reach a total of at least §Y200§! development in your nation."
+ obj_large_forcelimit_desc:0 "Have a land force limit of at least §Y300§! regiments."
+ obj_large_subject_desc:0 "Have a subject with over §Y300§! development."
+ obj_huge_capital_desc:0 "At least §Y70§! development in the capital."

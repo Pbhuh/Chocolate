@@ -136,3 +136,11 @@
  fix_polish_cavalry: "Polish Hussars"
  desc_fix_polish_cavalry: "Our nation is famed for their cavalry. It's time we show the world our power!"
  every_neighbour_province_claimed: "Gain a claim on all neighbouring provinces in the Low Countries."
+ 
+ #
+ siege_ability_tt: "Siege Ability: [Root.age_siege_ability]"
+ age_siege_tur: "§G25%§!"
+ age_siege_others: "§G10%§!"
+ venetian_trade_tt: "Ship Trade Power: [Root.age_venetian_trade]"
+ age_trade_ven: "§G50%§!"
+ age_trade_others: "§G25%§!"

@@ -66,7 +66,7 @@ age_of_discovery = {
 				any_owned_province = {
 					is_core = ROOT
 					controlled_by = owner
-					development_discounting_tribal = 50
+					development_discounting_tribal = 40
 				}
 			}
 		}
@@ -149,9 +149,10 @@ age_of_discovery = {
 		}
 		
 
-		ab_cavalry_armies = {
+		ab_cavalry_armies = { #buffed
 			modifier = {
 				cav_to_inf_ratio = 0.2
+				cavalry_power = 0.05
 			}
 			ai_will_do = {
 				factor = 10
@@ -181,10 +182,25 @@ age_of_discovery = {
 		
 		ab_ottoman_siege_ability = {
 			allow = {
+				OR = {
 				tag = TUR
+				primary_culture = turkish
+				}
 			}
-			modifier = {
-				siege_ability = 0.33
+			#modifier = {
+			#	siege_ability = 0.33
+			#}
+			effect = {
+				custom_tooltip = siege_ability_tt
+				hidden_effect = {
+					if = {
+						limit = { tag = TUR }
+						add_country_modifier = { name = guns_of_urban_modifier duration = -1 hidden = yes }
+					}
+					else = {
+						add_country_modifier = { name = guns_of_urban_light_modifier duration = -1 hidden = yes }
+					}
+				}
 			}
 			ai_will_do = {
 				factor = 100
@@ -226,10 +242,28 @@ age_of_discovery = {
 		ab_venice_ship_trade = {
 		
 			allow = {
-				tag = VEN
+				OR = {
+					tag = VEN
+					AND = {
+						culture_group = latin
+						has_reform = merchants_reform
+					}
+				}
 			}
 			modifier = {
-				global_ship_trade_power = 0.5
+				
+			}
+			effect = {
+				custom_tooltip = venetian_trade_tt
+				hidden_effect = {
+					if = {
+						limit = { tag = VEN }
+						add_country_modifier = { name = venetian_trade_modifier duration = -1 hidden = yes }
+					}
+					else = {
+						add_country_modifier = { name = venetian_trade_light_modifier duration = -1 hidden = yes }
+					}
+				}
 			}
 			ai_will_do = {
 				factor = 100
@@ -266,7 +300,7 @@ age_of_reformation = {
 			}
 		}
 		
-		obj_convert_10_provinces = {
+		obj_convert_10_provinces = { #maybe update later
 			custom_trigger_tooltip = {
 				tooltip = obj_convert_10_provinces_tooltip
 				check_variable = { which = num_converted_religion value = 10 }
@@ -308,7 +342,7 @@ age_of_reformation = {
 		
 		}
 		
-		obj_unify_culture = {	
+		obj_unify_culture = {	#fix later
 			is_subject = no
 			has_unified_culture_group = yes
 		}
@@ -481,12 +515,12 @@ age_of_absolutism = {
 			num_of_trade_companies = 3
 		}
 		
-		obj_universities = {
+		obj_universities = { #maybe fix
 			university = 5
 		}
 	
 		obj_large_forcelimit = {
-			land_forcelimit = 200
+			land_forcelimit = 300
 		}
 		
 		obj_90_absolutism = {
@@ -498,7 +532,7 @@ age_of_absolutism = {
 			imperial_mandate = 50
 		}
 		
-		obj_cultures_accepted = {
+		obj_cultures_accepted = { #maybe fix
 			num_accepted_cultures = 5
 		}
 		
@@ -672,9 +706,9 @@ age_of_revolutions = {
 				is_emperor_of_china = yes
 			}
 		}
-		obj_large_subject = {
+		obj_large_subject = { #maybe higher
 			any_subject_country = {
-				total_development = 250
+				total_development = 300
 			}
 		}
 		obj_disc_army = {
@@ -686,7 +720,7 @@ age_of_revolutions = {
 		}
 		obj_huge_capital = {
 			capital_scope = {
-				development_discounting_tribal = 75
+				development_discounting_tribal = 70
 			}
 		}
 		obj_great_general = {

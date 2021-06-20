@@ -69,3 +69,23 @@ dummy_christian_scholar_modifier = {
 	religion = yes
 	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
 }
+
+
+##################
+
+
+guns_of_urban_modifier = { #normally 33% but bit much
+	siege_ability = 0.25
+}
+
+guns_of_urban_light_modifier = {
+	siege_ability = 0.10
+}
+
+venetian_trade_modifier = {
+	global_ship_trade_power = 0.5
+}
+
+venetian_trade_light_modifier = {
+	global_ship_trade_power = 0.25
+}

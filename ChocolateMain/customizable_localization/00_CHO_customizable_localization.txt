@@ -68,3 +68,38 @@ defined_text = {
         }
     }
 }
+
+defined_text = {
+	name = age_siege_ability
+	
+	text = {
+		localisation_key = age_siege_tur
+		trigger = {
+			tag = TUR
+		}
+	}
+	text = {
+		localisation_key = age_siege_others
+		trigger = {
+			NOT = { tag = TUR }
+		}
+	}
+}
+
+
+defined_text = {
+	name = age_venetian_trade
+	
+	text = {
+		localisation_key = age_trade_ven
+		trigger = {
+			tag = VEN
+		}
+	}
+	text = {
+		localisation_key = age_trade_others
+		trigger = {
+			NOT = { tag = VEN }
+		}
+	}
+}

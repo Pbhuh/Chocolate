@@ -43,3 +43,39 @@ country_event = { #Teuton Mission Check
 		}
 	}
 }
+
+
+country_event = { #Clean Age Modifiers
+	id = Chocolate_script.2
+	title = Chocolate_script.2.t
+	desc = Chocolate_script.2.desc
+	picture = REVOLUTION_eventPicture
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		current_age = age_of_reformation
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		every_country = {
+			remove_country_modifier = guns_of_urban_modifier
+			remove_country_modifier = guns_of_urban_light_modifier
+			remove_country_modifier = venetian_trade_modifier
+			remove_country_modifier = venetian_trade_light_modifier
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+		}
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_script.2.a
+	}
+}
