@@ -159,3 +159,46 @@ abbey_fulda = {
 		tag = FLD
 	}
 }
+
+irish_high_kingdom_monarchy = {
+	rank = {
+		2 = ARD_RIOCHT
+		3 = ARD_RIOCHT
+	}
+	
+	ruler_male = {
+		2 = ARD_RI
+		3 = ARD_RI
+	}
+	
+	ruler_female = {
+		2 = ARD_BHANRION
+		3 = ARD_BHANRION
+	}
+	
+	consort_male = {
+		2 = FEARNABANRION
+		3 = FEARNABANRION
+	}
+
+	consort_female = {
+		2 = BANANRI
+		3 = BANANRI
+	}
+
+	heir_male = {
+		2 = TANAISTE
+		3 = TANAISTE
+	}
+
+	heir_female = {
+		2 = BANTANAISTE
+		3 = BANTANAISTE
+	}
+	
+	trigger = {
+		government = monarchy
+		tag = IRE
+		culture_group = gaelic
+	}
+}

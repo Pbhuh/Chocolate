@@ -20,3 +20,13 @@ technology_group = western
 #add_army_professionalism
 
 #History
+
+1444.1.1 = {
+	monarch = {
+		name = "Thomas Óg"
+		dynasty = "Mag Uidhir"
+		adm = 2
+		dip = 1
+		mil = 3
+	}
+}

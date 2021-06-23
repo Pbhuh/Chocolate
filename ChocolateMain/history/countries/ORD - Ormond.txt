@@ -2,7 +2,8 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 technology_group = western
-primary_culture = irish
+primary_culture = hiberno_norman
+add_accepted_culture = irish
 religion = catholic
 capital = 5629	# Ormond
 

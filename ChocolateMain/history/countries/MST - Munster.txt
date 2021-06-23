@@ -1,0 +1,20 @@
+#MST - Munster
+
+#Political Situation
+capital = 4118
+#fixed_capital = #Cannot move capital away from this province & no power cost to move to it
+#historical_friend = 
+
+#Government
+government_rank = 2
+government = monarchy
+add_government_reform = feudalism_reform
+
+#Demographics
+primary_culture = irish
+religion = catholic
+#add_accepted_culture
+
+#Tech and Military
+technology_group = western
+#add_army_professionalism

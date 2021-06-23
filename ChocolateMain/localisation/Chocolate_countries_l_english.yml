@@ -112,7 +112,15 @@
  WTR:0 "Waterford"
  WTR_adj:0 "Waterfordian"
  WXF:0 "Wexford"
- WXF_adj:0 "Wexfordian"   
+ WXF_adj:0 "Wexfordian" 
+ MST:0 "Munster"
+ MST_adj:0 "Munstrian"
+ ULT:0 "Ulster"
+ ULT_adj:0 "Ulstrian"
+ CON:0 "Connacht"
+ CON_adj:0 "Connachtach"
+ LNS:0 "Leinster"
+ LNS_adj:0 "Leinstrian" 
  
  #OTHER
  NEW: "New England"

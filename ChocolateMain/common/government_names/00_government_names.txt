@@ -3057,47 +3057,70 @@ irish_peerage_monarchy = {
 
 	ruler_male = {
 		1 = EARL
-		2 = HIGH_KING
+		2 = KING
 		3 = EMPEROR
 	}
 
 	ruler_female = {
 		1 = COUNTESS
-		2 = HIGH_QUEEN
+		2 = QUEEN
 		3 = EMPRESS
 	}
 
 	trigger = {
 		government = monarchy
-		primary_culture = irish
 		OR = {
+			culture_group = british
 			tag = DMS
 			tag = ORD
 			tag = KID
-			tag = ULS
 		}
 	}
 }
 
 irish_clan_monarchy = {
 	rank = {
-		1 = KINGDOM
-		2 = KINGDOM
-		3 = EMPIRE
+		1 = RIOCHT #Kingdom, lowest level represented in Ireland
+		2 = RUIRECH_RIOCHT #Provincial Kings, Ulster, Leinster, Connacht, Munster etc
+		3 = ARD_RIOCHT #High King, King of all Ireland
 	}
 
 	ruler_male = {
-		1 = KING
-		2 = HIGH_KING
-		3 = EMPEROR
+		1 = RI
+		2 = RI_RUIRECH
+		3 = ARD_RI
 	}
 
 	ruler_female = {
-		1 = QUEEN
-		2 = HIGH_QUEEN
-		3 = EMPRESS
+		1 = BANRION
+		2 = BANRION_RUIRECH
+		3 = ARD_BANRION
+	}
+	
+	consort_male = {
+		1 = FEARNABANRION
+		2 = FEARNABANRION
+		3 = FEARNABANRION
 	}
 
+	consort_female = {
+		1 = BANANRI
+		2 = BANANRI
+		3 = BANANRI
+	}
+
+	heir_male = {
+		1 = TANAISTE
+		2 = TANAISTE
+		3 = TANAISTE
+	}
+
+	heir_female = {
+		1 = BANTANAISTE
+		2 = BANTANAISTE
+		3 = BANTANAISTE
+	}
+	
 	trigger = {
 		government = monarchy
 		primary_culture = irish

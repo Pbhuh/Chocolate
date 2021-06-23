@@ -84,6 +84,10 @@ CLR = "countries/Coleraine.txt"
 CLN = "countries/Clandeboye.txt"
 WTR = "countries/Waterford.txt"
 WXF = "countries/Wexford.txt"
+MST = "countries/KingdomMunster.txt"
+ULT = "countries/KingdomUlster.txt"
+CON = "countries/KingdomConnacht.txt"
+LNS = "countries/KingdomLeinster.txt"
 
 #Other
 HAL = "countries/Halych.txt"

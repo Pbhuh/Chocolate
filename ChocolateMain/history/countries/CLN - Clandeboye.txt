@@ -19,4 +19,14 @@ religion = catholic
 technology_group = western
 #add_army_professionalism
 
-#History
+#History 
+
+1444.1.1 = {
+	monarch = {
+		name = "Muircheartach Ruadh"
+		dynasty = "Ó Néill"
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}

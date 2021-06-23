@@ -25,6 +25,19 @@
  HOLY_ROMAN_EMPIRE: "Holy Roman Empire"
  HOLY_ROMAN_EMPEROR: "Emperor"
  HOLY_ROMAN_EMPRESS: "Empress"
+ RIOCHT:0 "Ríocht"
+ RI:0 "Rí"
+ BANRION:0 "Banríon"
+ RUIRECH_RIOCHT:0 "Ruirech Ríocht"
+ RI_RUIRECH:0 "Rí Ruirech"
+ BANRION_RUIRECH:0 "Banríon Ríocht"
+ ARD_RIOCHT:0 "Ard Ríocht"
+ ARD_RI:0 "Ard Rí"
+ ARD_BANRION:0 "Ard Banríon"
+ FEARNABANRION:0 "Fearnabanríon"
+ BANANRI:0 "Bananrí"
+ TANAISTE:0 "Tanaiste"
+ BANTANAISTE:0 "Bantanaiste"
 
  ######################
  #      ESTATES       #
