@@ -1,8 +1,26 @@
+#Poland
 fix_polish_cavalry = {
 	cavalry_power = 0.15
 }
 
-#missions
+#Teutons
+teuton_cavalry = {
+	cavalry_power = 0.10
+}
+
+teu_convert_russia = {
+	missionaries = 1
+}
+
+teu_dealt_poland = {
+	land_morale = 0.10
+}
+
+teu_naval = {
+	naval_forcelimit_modifier = 0.1
+}
+
+#Netherlands
 
 ned_leuven_faculty = {
 	advisor_pool = 1

@@ -76,6 +76,24 @@
  Chocolate_railroad.6.desc: "Ever since the Second Peace of Thorn, the Polish kings demand we swear an Oath of Allegiance to the Polish King."
  Chocolate_railroad.6.a: "Repledge our Allegiance" 
  Chocolate_railroad.6.b: "It's time we no longer bow down to them." 
+ 
+ Chocolate_railroad.7.t: "Death of Ladislaus"
+ Chocolate_railroad.7.desc: "The young Ladislaus has passed away and Friedrich's Brother Albrecht has taken over Upper Austria. He lays claim on Lower Austria as well. This could lead to a very dicey situation."
+ Chocolate_railroad.7.a: "We shall take some time to weigh our options."
+ 
+ Chocolate_railroad.700.t: "Albrecht's claims on Austria"
+ Chocolate_railroad.700.desc: "After Ladislaus death and with Albrecht claiming most of Austria. We must now decide whether or not to take action and retake this land and reunite the Austrian lands once more."
+ Chocolate_railroad.700.a: "We need to force Albrecht to surrender Austria."
+ Chocolate_railroad.700.b: "We cannot afford a war right now."
+ 
+ Chocolate_railroad.701.t: "Siege of Vienna"
+ Chocolate_railroad.701.desc: "With our forces finally winning the Siege of Vienna, we can force Friedrich to give up this war."
+ Chocolate_railroad.701.a: "This is a reasonable peace."
+ Chocolate_railroad.701.b: "We must continue the war for a more favorable peace."
+ 
+ Chocolate_railroad.702.t: "Death of Albrecht"
+ Chocolate_railroad.702.desc: "Word has reached us that Albrecht has passed away. We are the primary benefactor of his death and will inherit most of his domains."
+ Chocolate_railroad.702.a: "We shall no longer have to deal with him."
 
  Chocolate_railroad.8.t: "The silting of the Zwin Estuary"
  Chocolate_railroad.8.desc: "The Zwin estuary has been the gateway for Brugge to the sea, however, recent natural events have made it silt up more and more. If we do not do something then Brugge will fall as the primary center of trade of the lowlands."

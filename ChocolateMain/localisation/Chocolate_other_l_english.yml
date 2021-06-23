@@ -1,18 +1,5 @@
 ﻿l_english:
- 
- #DECISIONS
-
- EFX_unite_austria_title: "Unite the Austrian Duchies"
- EFX_unite_austria_desc: "Changes your countries tag to Austria and is granted claims to all of Austria."
- CHO_form_belgium_title: "@BEL Form the Belgian Nation"
- CHO_form_belgium_desc: "Without a unifying title, our realm is vulnerable to the depredations of our powerful neighbours. We have achieved a position of dominance in the former Roman province of Belgica and are now in a position to proclaim its restoration under our rule."
- CHO_proclaim_UK_title: "@GBR Proclaim the United Kingdom"
- CHO_proclaim_UK_desc: "With the three British Kingdoms under our control, it is time to Proclaim the United Kingdom of Great Britain and Ireland."
- CHO_proclaim_saintsava_title: "@DSS Proclaim the Duchy of Saint Sava"
- CHO_proclaim_saintsava_desc: "If we improve our relation with Aragon and get them to support our claims. We can then proclaim the Duchy of Saint Sava!"
- 
  #CULTURE
- 
  arpitan: "Arpitan"
  northumbrian: "Northumbrian"
  rusyn: "Rusyn"
@@ -37,41 +24,6 @@
  
  #OTHER
  NOT_PEASANT_REPUBLIC: "Peasant Republics cannot become a Free City"
- 
- ### MONUMENTS
- dannevirke: "Dannevirke"
- hollandse_polders: "Hollandse Polders"
- kaaba: "Kaaba"
- fortress_of_luxemburg: "Fortress Luxembourg"
- mosque_cordoba: "Mosque-Cathedral of Cordoba"
- kronborg: "Kronborg"
- malbork_castle: "Malbork Castle"
- cathedral_kiev: "Saint Sophia Cathedral"
- brandenburg_tor: "Brandenburger Tor"
- santiago_compostella: "Santiago de Compostela"
- mosque_djenne: "Great Mosque of Djenné"
- holy_city_jerusalem: "Holy City of Jerusalem"
- moldovan_churches: "Churches of Moldavia"
- florence_cathedral: "Santa Maria del Fiore"
- holy_trinity_olomouc: "Holy Trinity Column"
- gyeongbokgung_palace: "Gyeongbokgung"
- white_house: "The White House"
- #STOLEN
- belem_tower:0 "Belem Tower"
- el_escorial:0 "El Escorial"
- potosi:0 "Cerro Rico del Potosí"
- kaaba:0 "Kaaba"
- holy_city_jerusalem:0 "Holy City of Jerusalem"
- great_mosque_djenne:0 "Great Mosque of Djenné"
- imperial_city_hue:0 "Imperial City of Hue"
- 
- #Modifiers
- CHO_belgian_chocolate: "Belgian Chocolate"
- desc_CHO_belgian_chocolate: "Belgian Chocolate"
- CHO_swiss_chocolate: "Swiss Chocolate"
- desc_CHO_swiss_chocolate: "Swiss Chocolate"
- CHO_estate_privilege_vassal: "Strong Ducal Vassal"
- desc_CHO_estate_privilege_vassal: "This vassal has been emboldened by the fact that it's given far more privileges."
  
  #Estates
  CHO_estates_weakened: "Every Vassal Subject will be given the Strong Ducal Vassal modifier, giving them reduced forcelimit."
@@ -127,20 +79,3 @@
  zwinglian_scholar_modifier: "Zwinglian Scholars"
  huguenots_scholar_modifier: "Huguenot Scholars"
  baptists_scholar_modifier: "Baptist Scholars"
- 
- #
- ned_leuven_faculty:0 "Leuven Faculty"
- desc_ned_leuven_faculty:0 "The glory of Leuven University attracts some of the sharpest minds to our realm"
- ned_franeker_faculty:0 "Franeker Faculty"
- desc_ned_franeker_faculty:0 "The glory of Franeker University attracts some of the sharpest minds to our realm"
- fix_polish_cavalry: "Polish Hussars"
- desc_fix_polish_cavalry: "Our nation is famed for their cavalry. It's time we show the world our power!"
- every_neighbour_province_claimed: "Gain a claim on all neighbouring provinces in the Low Countries."
- 
- #
- siege_ability_tt: "Siege Ability: [Root.age_siege_ability]"
- age_siege_tur: "§G25%§!"
- age_siege_others: "§G10%§!"
- venetian_trade_tt: "Ship Trade Power: [Root.age_venetian_trade]"
- age_trade_ven: "§G50%§!"
- age_trade_others: "§G25%§!"

@@ -61,9 +61,9 @@
  dzukija_area_name: "Dainava"
  dzukija_area_adj: "Dainavan"
  
- latgallia_area: "Latgallia"
- latgallia_area_name: "Latgallia"
- latgallia_area_adj: "Latgallian"
+ latgallia_area: "Latgalia"
+ latgallia_area_name: "Latgalia"
+ latgallia_area_adj: "Latgalian"
  
  #RENAMES
  west_burgundy_area: "France-Comté"

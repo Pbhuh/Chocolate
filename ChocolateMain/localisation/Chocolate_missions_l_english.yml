@@ -65,6 +65,8 @@
  string_leiden: "Leiden"
  string_franeker: "Franeker"
  
+ #Iberia
+ 
  gc_ara_spanish_armada_title:0 "Spanish Armada"
  gc_ara_spanish_armada_desc:0 "We must be ready to combat the rise of heresy in Europe, and to do so we will need a fleet to rival even that of England. Our Great and Most Fortunate Navy must be able to withstand any foe and any storm."
  gc_ara_invade_england_title:0 "Invade England"
@@ -76,7 +78,7 @@
  gc_ara_hre_title:0 "Universal Monarchy"
  gc_ara_hre_desc:0 "It is time for Spain to create a universal Catholic monarchy in Europe. To do so we must lay claim to the Imperial Throne of the Holy Roman Empire in perpetuity, abolishing the electors and making the succession hereditary."
  
- #
+ #Teutonic Order
  cho_prussian_confederation_mission_teu_title: "Prussian Confederation"
  cho_prussian_confederation_mission_teu_desc: "Prussian Confederation"
  cho_weaken_the_hansa_title: "Weaken the Hansa"
@@ -109,3 +111,13 @@
  cho_teu_crusade_heresy_desc: "Crusade Against Heresy"
  cho_teu_secularization_title: "Secularizatize the Order"
  cho_teu_secularization_desc: "Secularizatize the Order"
+ 
+ #France
+ cho_french_knights_title: "French Chivalry"
+ cho_french_knights_desc: "French Chivalry"
+ cho_fra_cisrhenia_title: "Cisrhenia"
+ cho_fra_cisrhenia_desc: "Cisrhenia"
+ cho_fra_spread_revolution_title: "Spread the Revolution"
+ cho_fra_spread_revolution_desc: "Spread the Revolution"
+ cho_fra_peninsular_wars_title: "Peninsular Wars"
+ cho_fra_peninsular_wars_desc: "Peninsular Wars"

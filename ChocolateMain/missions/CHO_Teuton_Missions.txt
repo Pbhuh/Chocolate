@@ -13,12 +13,17 @@ cho_teuton_1 = {
 		position = 1
 		completed_by = 1466.10.19
 
-		trigger = { 
-			has_country_flag = pru_confederation_happened
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = PRU_CONFED_TT
+				has_country_flag = pru_confederation_happened
+			}
 		}
 
 		effect = { 
-			
+			add_mil_power = 50
+			add_dip_power = 50
+			add_adm_power = 50
 		}
 	}
 
@@ -35,7 +40,7 @@ cho_teuton_1 = {
 		}
 
 		effect = { 
-			
+			add_treasury = 200			
 		}
 	}
 
@@ -50,6 +55,7 @@ cho_teuton_1 = {
 				area = estonia_ingria_area
 				area = livonia_area
 				area = curonia_area
+				area = latgallia_area
 			}
 		}
 
@@ -93,17 +99,22 @@ cho_teuton_1 = {
 
 		trigger = { 
 			num_of_owned_provinces_with = {
-				value = 4
+				value = 6
 				religion = ROOT
 				OR = {
 					area = karelia_area
 					area = pskov_area
+					area = novgorod_area
 				}
 			}
 		}
 
 		effect = { 
-			
+			add_country_modifier = {
+				name = "teu_convert_russia"
+				duration = 7300
+			}
+			add_prestige = 25
 		}
 	}
 }
@@ -128,9 +139,8 @@ cho_teuton_2 = {
 		}
 
 		effect = { 
-			#replace later
 			add_country_modifier = {
-				name = "fix_polish_cavalry"
+				name = "teuton_cavalry"
 				duration = 7300
 			}
 		}
@@ -151,7 +161,10 @@ cho_teuton_2 = {
 				limit = { NOT = { owned_by = ROOT } }
 				add_permanent_claim = ROOT
 			}
-			#military modifier?
+			add_country_modifier = {
+				name = "teu_dealt_poland"
+				duration = 7300
+			}
 		}
 	}
 
@@ -173,7 +186,7 @@ cho_teuton_2 = {
 		}
 
 		effect = {
-		
+			add_mil_power = 100
 		}
 	}
 
@@ -188,7 +201,11 @@ cho_teuton_2 = {
 		}
 
 		effect = {
-			#navy modifier
+			add_country_modifier = {
+				name = "teu_naval"
+				duration = 7300
+			}
+			add_navy_tradition = 15
 		}
 	}
 	
@@ -211,6 +228,7 @@ cho_teuton_2 = {
 		}
 
 		effect = {
+			#add something
 		}
 	}
 
@@ -244,6 +262,10 @@ cho_teuton_5 = {
 		}
 
 		effect = { 
+			add_country_modifier = {
+				name = "diplo_rep_pos_1"
+				duration = 7300
+			}
 		}
 	}
 
@@ -298,6 +320,7 @@ cho_teuton_5_b = {
 		}
 
 		effect = { 
+			add_prestige = 25
 		}
 	}
 }
