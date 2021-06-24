@@ -196,7 +196,15 @@
 # # #
 #Choco
 4752 = "Pflaum"
-157 = { "Bihar" "Nagyvárad" }
+#157 = { "Bihar" "Nagyvárad" }
+
+35 = "Ösel"
+36 = "Reval"
+38 = "Riga"
+39 = "Goldingen"
+273 = "Dünaburg"
+1935 = "Mitau"
+4241 = "Wenden"
 
 #new provinces
 5555 = { "Troppau" "Troppau" }
@@ -217,3 +225,19 @@
 5575 = { "Karasch" "Reschitz" } #Resicabánya
 5577 = { "Klausenburg" "Klausenburg" }
 5578 = { "Bistritz" "Bistritz" } #Nösen - Siebenburger: Bästerts
+
+#Baltics
+5583 = "Fellin"
+5584 = "Pilten"
+5585 = "Kokenhusen"
+5586 = "Selonia"
+5587 = "Wiek"
+5588 = "Doblen"
+5589 = "Wesenberg"
+5590 = "Rositten"
+5591 = "Telsche"
+5592 = "Wilkowischken"
+5593 = "Suwalken"
+5594 = "Swenziany"
+#5595 = "Aschmjany"
+5596 = "Pernau"

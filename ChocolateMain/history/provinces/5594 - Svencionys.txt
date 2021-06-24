@@ -2,7 +2,7 @@
 
 owner = LIT
 controller = LIT
-capital = "Wilkimierz"
+capital = "Švenčionys"
 is_city = yes
 culture = lithuanian
 religion = catholic

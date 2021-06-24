@@ -199,6 +199,15 @@
 
 # # #
 #Choco
+5542 = "Czluchów"
+5549 = "Ryn"
+5550 = "Bytów"
+
 5555 = { "Opawa" "Opawa" }
 5556 = { "Cieszyn" "Cieszyn" }
 5557 = { "Swidnica" "Swidnica" }
+5591 = "Telsze"
+5592 = "Wylkowyszki"
+5593 = "Suwalki"
+5594 = "Swieciany"
+5595 = "Oszmiana"
