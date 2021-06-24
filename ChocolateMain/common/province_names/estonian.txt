@@ -5,6 +5,6 @@
 1842 = "Narva"
 5583 = "Viljandi"
 #5584 = ""
-5587 = "L√§√§nemaa"
+5587 = "L‰‰nemaa"
 5589 = "Rakvere"
-5596 = "P√§rnu"
+5596 = "P‰rnu"

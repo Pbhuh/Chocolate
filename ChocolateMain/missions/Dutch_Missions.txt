@@ -50,7 +50,12 @@ ned_reconquest_group = {
 		required_missions = { emp_ned_assert_dutch_sovereignty }
 		position = 2
 		completed_by = 1560.1.1
-		
+		ai_weight = {
+			factor = 10
+		}
+		ai_priority = {
+			factor = 10
+		}
 		provinces_to_highlight = {
 			OR = {
 				region = low_countries_region
@@ -101,7 +106,12 @@ ned_reconquest_group = {
 		required_missions = { ned_lowlands_one }
 		position = 3
 		completed_by = 1560.1.1
-		
+		ai_weight = {
+			factor = 10
+		}
+		ai_priority = {
+			factor = 10
+		}
 		provinces_to_highlight = {
 			OR = {
 				area = holland_area

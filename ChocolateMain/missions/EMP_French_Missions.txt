@@ -18,12 +18,25 @@ emp_france_missions_1 = {
 		required_missions = {  }
 		completed_by = 1445.1.1
 		
+		ai_weight = {
+			factor = 10
+		}
+		ai_priority = {
+			factor = 10
+		}
 		trigger = {
-			army_size_percentage = 0.9
+			army_size = 30
 			num_of_cavalry = 10 #maybe more
 		}
 		effect = {
-			#add_dip_power = 100
+			add_casus_belli = {
+				target = BRI
+				type = cb_vassalize_mission
+			}
+			add_country_modifier = {
+				name = "french_chivalry"
+				duration = 3650
+			}
 		}
 	}
 
@@ -1604,38 +1617,14 @@ emp_france_missions_4 = {
 			}
 		}
 		trigger = {
-			78 = {
-				type = all
-				owned_by = ROOT
-			}
-			80 = {
-				type = all
-				owned_by = ROOT
-			}
-			85 = {
-				type = all
-				owned_by = ROOT
-			}
-			1760 = {
-				type = all
-				owned_by = ROOT
-			}
-			1761 = {
-				type = all
-				owned_by = ROOT
-			}
-			1878 = {
-				type = all
-				owned_by = ROOT
-			}
-			4767 = {
-				type = all
-				owned_by = ROOT
-			}
-			4768 = {
-				type = all
-				owned_by = ROOT
-			}
+			owns_core_province = 78
+			owns_core_province = 80
+			owns_core_province = 85
+			owns_core_province = 1760
+			owns_core_province = 1761
+			owns_core_province = 1878
+			owns_core_province = 4767
+			owns_core_province = 4768
 		}
 		effect = {
 		}

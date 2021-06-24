@@ -286,11 +286,13 @@ poland_fix__slot_2 = {
 		required_missions = {  }
 		position = 1
 		completed_by = 1800.1.1
-
-		provinces_to_highlight = {
-			
+		
+		ai_weight = {
+			factor = 10
 		}
-
+		ai_priority = {
+			factor = 10
+		}
 		trigger = { 
 			num_of_cavalry = 12
 		}

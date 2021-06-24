@@ -9,7 +9,7 @@ capital = 262 # Krakow
 add_accepted_culture = ruthenian
 
 national_focus = ADM
-
+add_country_modifier = { name = luck duration = -1 hidden = yes }
 1440.1.1 = { add_historical_friend = HUN }
 
 1444.10.1 = {
