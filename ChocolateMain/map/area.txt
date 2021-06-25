@@ -953,10 +953,10 @@ upper_swabia_area = { #4 (East Swabia)
 #	63 2965 4743
 #}
 
-neumark_area = { #3
-	color = { 234 232 44 }
-	49 2969 4747
-}
+#neumark_area = { #3
+#	color = { 234 232 44 }
+#	49 2969 4747
+#}
 
 #mittelmark_area = { #5
 #	50 51 1759 4748 2993
@@ -974,19 +974,19 @@ tirol_area = { #5
 	73 110 1768 4710 4758
 }
 
-austria_proper_area = { #5
-	color = { 213 40 40 }
-	133 134 1770 4761 4762
-}
+#austria_proper_area = { #5
+#	color = { 213 40 40 }
+#	133 134 1770 4761 4762
+#}
 
 #inner_austria_area = { #4
 #	128 132 1863 4759
 #}
 
-carinthia_area = { #4 # Carniola in-game
-	color = { 46 217 110 }
-	129 130 1769 4738 4751
-}
+#carinthia_area = { #4 # Carniola in-game
+#	color = { 46 217 110 }
+#	129 130 1769 4738 4751
+#}
 
 #switzerland_area = { #4
 #	166 1869 1870 1873 4722
@@ -3853,6 +3853,11 @@ mittelmark_area = { #5
 	50 51 1759 4748 4786
 }
 
+neumark_area = { #3
+	color = { 234 232 44 }
+	49 2969 4747 5698
+}
+
 vorpommern_area = { #4
 	47 2994 4745 1858 2993 
 }
@@ -3913,6 +3918,16 @@ south_saxony_area = { #5
 northern_saxony_area = { #4 (Saxe-Altmark)
 	color = { 229 20 20 }
 	52 58 2964 4741 5693
+}
+
+carinthia_area = { #4 # Carniola in-game
+	color = { 46 217 110 }
+	129 4751 5696
+}
+
+austria_proper_area = { #5 #split between upper and lower austria potentially.
+	color = { 213 40 40 }
+	133 134 1770 4761 4762 5697 
 }
 
 ############
@@ -4151,6 +4166,10 @@ sudovia_area = {
 
 luxemburg_liege_area = {
 	93 94 5505 5690
+}
+
+kustenland_area = {
+	1769 4738 130
 }
 
 #############################

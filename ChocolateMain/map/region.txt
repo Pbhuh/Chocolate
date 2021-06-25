@@ -1545,5 +1545,6 @@ south_german_region = {
 		palatinate_area
 		alsace_area
 		three_leagues_area
+		kustenland_area
 	}
 }
