@@ -35,12 +35,14 @@
  KTZ: "Katzenelnbogen"
  WLF: "Wolfenbüttel"
  FUB: "Fürstenberg"
+ SAA: "Saarbrücken"
  GTN_ADJ: "Göttingener"
  HOH_ADJ: "Hohenzollerner"
  KTZ_ADJ: "Katzenelnbogener"
  HLD_ADJ: "Hildesheimer"
  WLF_ADJ: "Wolfenbütteler"
  FUB_ADJ: "Fürstenberger"
+ SAA_ADJ: "Saarbrückener"
  
  #LOW COUNTRIES
  CMB: "Cambray"

@@ -7,10 +7,10 @@ is_city = yes
 culture = lorrain
 religion = catholic
 hre = yes
-base_tax = 10 
-base_production = 10
+base_tax = 8 
+base_production = 8
 trade_goods = iron
-base_manpower = 10
+base_manpower = 6
 add_core = LOR
 
 

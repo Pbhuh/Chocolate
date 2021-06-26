@@ -8,19 +8,24 @@ Chocolate is a lite overhaul mod touching many different aspects of the game. It
 [b]What has been changed?:[/b]
 [list]
 [*] The map has been overhauled with new countries, provinces, cultures and more
+[*] Current Areas overhauled are The Low Countries, France, Iberia, British Isles, Germany, Bohemia, Scandinavia, The Baltics, Hungary and Bosnia
 [*] A new bookmark in 1648, after the peace of westphalia, a massive turning point in european history
 [*] New events have been added, some historical refinements, some for balance
+[*] Mission Updates
 [*] Development has been doubled, borrowing from Beyond Typus's code.
 [*] Center of Trades have been reworked with 2 additional levels
-[*] There are around 50 new provinces, 7 new monuments, around 20 new countries, a few new cultures
+[*] There are around 100 new provinces, 12 new monuments, around 35 new countries, a few new cultures
+[*] New Estates have been added, Peasant Republics will gain access to the Peasant Estate and all Merchant Republics have gained Dummy Estates to give them access to the Diet Mechanic.
+[*] Reformed Faith has been diversified and now has Schools of Thought similar to Islam
+[*] First tests with allowing more nations to gain age-specific abilities.
 [*] Minor Balance Changes
 [/list]
 
 [b]What will be done in the future:[/b]
 As mentioned before, the mod is still in BETA and will slowly be updated to add in additional content.
 [list]
-[*] Western European Map Setup will be refined
-[*] The Balkans and Carpathians will be updated with new provinces, cultures and more
+[*] Current Map Setup will be refined
+[*] More of Europe will be updated after that other areas will be reworked, such as Northern Africa
 [*] More events, sometimes targeting historical accuracy, sometimes balance
 [*] Lots of other enhancements
 [/list]
@@ -28,6 +33,9 @@ As mentioned before, the mod is still in BETA and will slowly be updated to add 
 
 [b]Update History:[/b]
 [list]
+[*] 2021.6.21 Romania, Baltics and Ireland map update. Crashes are resolved, new events to help properly guide history. Experimental Age Ability expansion.
+[*] 2021.6.13 Reformed Religion now has Schools, Peasant Estate Added, Merchant Republic Dummy Estates Added, Hungary and Bosnia redrawn, more map refinements, Climates and Terrain added, Balance changes, Religions in 1648 updated, Missions of Low Countries and Iberia updated.
+[*] 2021.6.6 Events have finally received pictures, some weirdness with Monuments has been resolved, Bohemia has been updated and has received a similar Estate Privilege as France with regards to Vassals, more Silesian vassals have been added. Germany has seen a province added in Brunswick and a few in Swabia. Germany has new nations to play, such as Hohenzollern. English Protestant in History Files changed to Anglican.
 [*] 2021.6.3 Mod has been updated to 1.31.4, France has been rebalanced, Estate Privilege Vassals have been made less powerful, More flavor such as a decision to rename Britain to the UK, More events, new wonder for Kiev, two new wasteland provinces near Egypt for cooler Wasteland borders.
 [*] 2021.6.1 Mod has been updated, development doubling has been rebalanced, new events have been added. Teutonic Order has gotten some love. Iberian provinces have gotten their first overhaul. And lots of other stuff.
 [/list]
@@ -41,13 +49,18 @@ With this I have added in the bookmark of 1648, the Peace of Westphalia, a turni
 [b]An Updated Map with Compromises[/b]
 [img]https://i.imgur.com/vwUhgKM.png[/img]
 While there are great map mods out there, this mod attempts to decrease some of the accuracy in favor of reasonable compromises, while still adding in new provinces that may either be of strategic importance, help with forming proper borders or were sadly just missing in vanilla.
-This is an on-going project, and for now Germany, The Low Countries, France, British Isles and Scandinavia have been polished up a bit, with updates planned for Iberia and The Balkans.
-Furthermore, besides new provinces, terrain and coastline has been reworked to be more historical, for example the Province of Zeeland, is now an island to better represent it's historical defensiveness.
+This is an on-going project, and for now Western Europe, Carpathia and Yugoslavia and Norhtern Europe have been polished up a bit, with updates planned for Southern Balkans and the rest of Europe.
+Furthermore, besides new provinces, terrain and coastline has been reworked to be more historical. This can be seen with certain islands, be it the Channel Islands being a province, or Zeeland now being an archipelago province.
+
+[b]More Wonders[/b]
+[img]https://i.imgur.com/x58WLWL.png[/img]
+More Wonders have been added to attempt to add in more historical important ones and to add wonders to areas which currently lack them.
 
 [b]Additional Flavor [/b]
 The mod contains lots of additional flavor, such as splitting up the Austrian Realms into their respective historical divisions like was done for Bavaria in 1.30. Furthermore, France has been granted a new idea set which it unlocks when going revolutionary, while its Royal Idea Set has been made more Royal.
 Other changes you may encounter are the Divisions in Switzerland and the Old Zürich War that is now available.
 You will also see that HRE bishoprics will now form unions with one another when they have positive opinions of eachother.
+There are many other changes, like missions being updated to be more fun.
 
 [b]Join us on Discord [/b]
 [url=https://discord.gg/CVTmr5cCRh][img]https://i.imgur.com/D792wha.png[/img][/url]
