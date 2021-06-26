@@ -60,6 +60,18 @@ spriteTypes = {
 		name = "GFX_great_project_gyeongbokgung_palace"
 		texturefile = "gfx//interface//great_projects//great_project_gyeongbokgung.dds"
 	}
+	spriteType = {
+		name = "GFX_great_project_rock_cashel"
+		texturefile = "gfx//interface//great_projects//great_project_rock_cashel.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_cathedral_uppsala"
+		texturefile = "gfx//interface//great_projects//great_project_uppsala_cathedral.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_venetian_arsenal"
+		texturefile = "gfx//interface//great_projects//great_project_venetian_arsenal.dds"
+	}
 	###
 	#Vanilla stolen
 	
