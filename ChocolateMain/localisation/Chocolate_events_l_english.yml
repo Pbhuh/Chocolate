@@ -28,6 +28,11 @@
  Chocolate_generic.70.a: "We will go on our own."
  Chocolate_generic.70.b: "We shall renew our Union."
  
+ Chocolate_generic.9.t: "Burning of Washington"
+ Chocolate_generic.9.desc: "The Burning of Washington was a British invasion of Washington City, the capital of the United States, during the Chesapeake Campaign of the War of 1812. Following the defeat of American forces at the Battle of Bladensburg on August 24, 1814, a British force led by Major General Robert Ross marched to Washington. That night, British forces set fire to multiple government and military buildings, including the White House, the Capitol building, as well as other facilities of the U.S. government. The attack was in part a retaliation for the recent American destruction of Port Dover in Upper Canada, as well as American forces burning and looting the capital of Upper Canada the previous year."
+ Chocolate_generic.9.a: "Light it on Fire"
+ Chocolate_generic.9.b: "Leave it alone"
+ 
  Chocolate_generic.10.t: "Belgian Chocolate"
  Chocolate_generic.10.desc: "Our merchants have recently come across a new fruit they named Cocoa, while it looks very unpleasant to eat. The merchants tell us that with the right ingredients, you can make a delicious sweet."
  Chocolate_generic.10.a: "We must allow our citizens to produce this new delicacy."

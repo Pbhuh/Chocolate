@@ -404,6 +404,112 @@ country_event = { #Reform Union
 	}
 }
 
+province_event = { #Burning White House
+	id = Chocolate_generic.8
+	title = Chocolate_generic.8.t
+	desc = Chocolate_generic.8.desc
+	picture = FEAST_eventPicture
+	
+	fire_only_once = yes
+	hidden = yes
+	
+	trigger = {
+		owned_by = USA
+		OR = {
+			controlled_by = GBR
+			controlled_by = ENG
+		}
+		has_great_project = {
+			type = white_house
+			tier = 1
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		if = { 
+			limit = { controlled_by = GBR }
+			GBR = { country_event = { id = Chocolate_generic.9 } }
+		}
+		else_if = { 
+			limit = { controlled_by = ENG }
+			ENG = { country_event = { id = Chocolate_generic.9 } }
+		}
+	}
+	
+	option = {
+		name = Chocolate_generic.8.a
+		ai_chance = { 
+			factor = 1
+		}
+	}
+}
+
+country_event = { #Burning White House
+	id = Chocolate_generic.9
+	title = Chocolate_generic.9.t
+	desc = Chocolate_generic.9.desc
+	picture = FEAST_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		OR = {
+			tag = GBR
+			tag = ENG
+		}
+	}
+	
+	option = { #Burn White House
+		name = Chocolate_generic.9.a
+		ai_chance = { 
+			factor = 10
+		}
+		USA = {
+			every_owned_province = {
+				limit = {
+					has_great_project = {
+						type = white_house
+						tier = 1
+					}
+				}
+				add_great_project_tier = {
+					type = white_house
+					tier = -1
+				}
+				add_base_tax = -2
+				add_base_production = -2
+				add_base_manpower = -2
+			}
+			add_opinion = {
+				who = root
+				modifier = burned_white_house
+			}
+		}
+		add_prestige = 10
+		add_country_modifier = {
+			name = diplo_rep_neg_1
+			duration = 3650
+		}
+	}
+	option = { #Leave it alone
+		name = Chocolate_generic.9.b
+		ai_chance = { 
+			factor = 1
+		}
+		add_prestige = 5
+		USA = { 
+			add_opinion = {
+			who = root
+			modifier = left_white_house
+			}
+		}
+	}
+}
+
 country_event = { #Create Chocolate for Belgium
 	id = Chocolate_generic.10
 	title = Chocolate_generic.10.t

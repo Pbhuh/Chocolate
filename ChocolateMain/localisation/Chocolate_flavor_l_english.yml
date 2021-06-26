@@ -31,6 +31,10 @@
  diplo_rep_pos_2: "Good Reputation"
  diplo_rep_pos_3: "Great Reputation"
  
+ #Opinion Modifiers
+ burned_white_house: "Burned the White House"
+ left_white_house: "Left White House Alone"
+ 
  #DECISIONS
 
  EFX_unite_austria_title: "Unite the Austrian Duchies"
