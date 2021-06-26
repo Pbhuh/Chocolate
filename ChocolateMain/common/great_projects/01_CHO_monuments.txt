@@ -2805,7 +2805,7 @@ white_house = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes #US can move their Capital
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 10
