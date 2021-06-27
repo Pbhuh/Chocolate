@@ -11,7 +11,6 @@ base_tax = 2
 base_production = 2
 base_manpower = 1
 is_city = yes
-fort_15th = yes
 add_core = LIT
 discovered_by = KAZ
 discovered_by = CRI
@@ -30,8 +29,6 @@ discovered_by = ottoman
 	controller = PLC
 	add_core = PLC
 } # Union of Lublin
-1589.1.1 = { fort_16th = yes } #Birzai
-1662.1.1 = { fort_16th = no fort_17th = yes } #Birzai
 1701.1.1 = { controller = SWE } # Swedish occupation
 1706.9.24 = { controller = PLC } # Treaty of Altranstadt
 1794.3.24 = { unrest = 6 } # Kosciuszko uprising
