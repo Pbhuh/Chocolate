@@ -1,17 +1,17 @@
-#2856 - Highveld
+#2856 - Bloemfontein/Mangaung
 
 latent_trade_goods = {
 	coal
 }
 
-culture = nguni
+culture = sotho
 religion = shamanism #Fetishism
-capital = "Bloemfontein"
+capital = "Mangaung"
 trade_goods = unknown
 hre = no
-base_tax = 4 
-base_production = 4
-base_manpower = 2
+base_tax = 1
+base_production = 1
+base_manpower = 1
 native_size = 5
 native_ferocity = 1
 native_hostileness = 1

@@ -601,6 +601,15 @@ south_africa_region = {
 		butua_area
 		limpopo_area
 		transvaal_area
+		namaqualand_area
+		bushmanland_area
+		korana_area
+		bechuanaland_area
+		basutoland_area
+		eastern_cape_area
+		xhosaland_area
+		natalia_area
+		south_limpopo_area
 	}
 	monsoon = {
 		00.11.01

@@ -1508,10 +1508,6 @@ quelimane_area = { #3
 	1183 1186 1192
 }
 
-limpopo_area = { #4
-	789 1181 1182 1800
-}
-
 central_swahili_coast_area = { #5
 	1196 1197 1198 1199 1201
 }
@@ -1911,13 +1907,13 @@ angola_namibia_area = { #5
 	1098 1167 1171 1172 1174 
 }
 
-cape_of_good_hope_area = { #5
-	833 1175 1177 1179 1180
-}
+#cape_of_good_hope_area = { #5
+#	833 1175 1177 1179 1180
+#}
 
-south_african_plateau_area = { #5
-	1176 1178 2856 2880 2864
-}
+#south_african_plateau_area = { #5
+#	1176 1178 2856 2880 2864
+#}
 
 
 ########################################
@@ -3724,10 +3720,6 @@ windward_islands_area = { #5
     497 498 499 500 501
 }
 
-transvaal_area = { #4
-	4781 4782 4783 4784
-}
-
 #############################
 #CHOCOLATE - NEW/CHANGED AREAS
 #############################
@@ -4090,6 +4082,61 @@ beieras_area = { #4
 
 alentejo_area = { #5
 	229 230 4150
+}
+
+##############
+#Southern Africa
+
+cape_of_good_hope_area = { #Western Cape
+	1177 5638 5641 5642 5643 5644
+}
+
+south_african_plateau_area = { #Karoo
+	1178 5639 5640 5646
+}
+
+transvaal_area = { #Gauteng
+	4781 4782 4783 4784 5668 5669 5670
+}
+
+limpopo_area = { #Limpopo
+	1182 1800
+}
+
+natalia_area = { #Natal
+	789 1181 5659 5660 5661 5662
+}
+
+eastern_cape_area = { #Eastern Cape
+	833 1179 1180 5645 5649 5650
+}
+
+bushmanland_area = { #Bushmanland
+	1176 5637 5647 5654 5683 5684
+}
+
+namaqualand_area = { #Namaqualand
+	1175 2864 5635 5636 5685
+}
+
+korana_area = { #Korana
+	2880 5681 5682 5653
+}
+
+bechuanaland_area = { #Bechuanaland
+	5676 5677 5678 5679 5680
+}
+
+basutoland_area = { #Basutoland
+	2856 5663 5664 5665 5666 5667
+}
+
+xhosaland_area = { #Xhosaland
+	5648 5651 5652 5655 5656 5657 5658
+}
+
+south_limpopo_area = { #South Limpopo
+	5671 5672 5673 5674 5675
 }
 
 ##############

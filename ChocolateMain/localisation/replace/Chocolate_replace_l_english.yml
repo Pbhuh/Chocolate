@@ -23,7 +23,9 @@
  ruthenian: "Kievan"
  carpathian: "Romanian"
  romanian: "Wallachian"
- gaelic:0 "Gaelic"
+ gaelic:1 "Gaelic"
+ khoisan:1 "Cape Khoi"
+ southern_african:1 "Southern Bantu"
  
  #MISSIONS
  #dutch 

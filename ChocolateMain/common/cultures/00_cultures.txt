@@ -8424,13 +8424,21 @@ southern_african = {
 			Achieng Nuru
 		}
 	}
-	bemba = {
-		
+	venda = {
 	}
-	khoisan = { #Unlike other members of this group these do not speak a Bantu Language. No tag, only exists in uncolonized provinces
-		dynasty_names = { Herero Namaqua }
-		male_names = { Sekgoma Munjuku Tjamuaha Maharero  }
-		female_names = { Behati }
+	xhosa = {
+	}
+	swati = {
+	}
+	pedi = {
+	}
+	sotho = {
+	}
+	tswana = {
+	}
+	bemba = {
+	}
+	tsonga = {
 	}
 	shona = {
 		primary = ZIM
@@ -8478,6 +8486,20 @@ southern_african = {
 		female_names = {
 			Achieng Nuru
 		}
+}
+
+khoisan_group = {
+	khoisan = { #Representing the Cape Khoi, no tags
+		dynasty_names = { Herero Namaqua }
+		male_names = { Sekgoma Munjuku Tjamuaha Maharero  }
+		female_names = { Behati }
+	}
+	san = { #Representing the bushmen San of the Kalahari, no tags
+	}
+	damaqua = {
+	}
+	namaqua = { 
+	}
 }
 
 kongo_group = {
