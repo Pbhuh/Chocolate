@@ -5,16 +5,16 @@
   --NDiplomacy changes   note subsection for treaties
 NDefines.NDiplomacy.FAVORS_LAND_DIVIDER = 4			-- from 2      note inversed value
 NDefines.NDiplomacy.VASSALIZE_BASE_DEVELOPMENT_CAP = 400			-- from 100, doubled after dev doubling, because this is annoying.
-NDefines.NDiplomacy.MARCH_BASE_DEVELOPMENT_CAP = 400			-- from 200
-NDefines.NDiplomacy.AE_ATTACKER_DEVELOPMENT = 0.005			-- from 0p01
-NDefines.NDiplomacy.AE_DEFENDER_DEVELOPMENT = 0.005			-- from 0p01
+NDefines.NDiplomacy.MARCH_BASE_DEVELOPMENT_CAP = 500			-- from 200
+NDefines.NDiplomacy.AE_ATTACKER_DEVELOPMENT = 0.004			-- from 0p01
+NDefines.NDiplomacy.AE_DEFENDER_DEVELOPMENT = 0.004			-- from 0p01
 NDefines.NDiplomacy.AE_PROVINCE_CAP = 50			-- from 30
  -- Peace AE
-NDefines.NDiplomacy.PO_DEMAND_PROVINCES_AE = 0.4			-- from 0p75
-NDefines.NDiplomacy.PO_RETURN_CORES_AE = 0.3			-- from 0p5
-NDefines.NDiplomacy.PO_FORM_PU_AE = 0.06			-- from 0p1
+NDefines.NDiplomacy.PO_DEMAND_PROVINCES_AE = 0.35			-- from 0p75
+NDefines.NDiplomacy.PO_RETURN_CORES_AE = 0.2			-- from 0p5
+NDefines.NDiplomacy.PO_FORM_PU_AE = 0.05			-- from 0p1
 NDefines.NDiplomacy.PO_CONCEDE_COLONIAL_AE = 0.1			-- from 0p25
-NDefines.NDiplomacy.PO_BECOME_VASSAL_AE = 0.3			-- from 0p5
+NDefines.NDiplomacy.PO_BECOME_VASSAL_AE = 0.25			-- from 0p5
 NDefines.NDiplomacy.PO_TRANSFER_VASSAL_AE = 0.15		-- from 0p33
  -- Peace Prestige
 NDefines.NDiplomacy.PO_ANNEX_PRESTIGE = 0.15			-- from 0p25
@@ -43,7 +43,7 @@ NDefines.NDiplomacy.PEACE_COST_RELEASE = 1			-- from 2
 
 
 NDefines.NDiplomacy.PEACE_COST_GOLD_STEP = 10 						-- from 5 	Loans hardcoded to being double size in BT.
-NDefines.NDiplomacy.PEACE_COST_GOLD_MAX = 3						-- from 5	Loans hardcoded to being double size in BT. Sadly, this value does not accept decimal values, so it's either 2 or 3. I go with 3 since it makes a nice 50% with war reps costs.
+NDefines.NDiplomacy.PEACE_COST_GOLD_MAX = 5						-- from 5	Loans hardcoded to being double size in BT. Sadly, this value does not accept decimal values, so it's either 2 or 3. I go with 3 since it makes a nice 50% with war reps costs.
 NDefines.NDiplomacy.PO_SPREAD_REVOLUTION_POWER_GAIN = 0.5			-- from 0p5
 
  --End of Peace Costs
