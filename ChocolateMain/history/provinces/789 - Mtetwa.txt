@@ -3,14 +3,19 @@
 culture = nguni
 religion = shamanism #Fetishism
 capital = "Ndwandwe"
-native_size = 50
-trade_goods = unknown
+trade_goods = livestock
 hre = no
 base_tax = 1 
 base_production = 1
 base_manpower = 1
-native_ferocity = 4
-native_hostileness = 9 
+
+latent_trade_goods = {
+	coal
+}
+is_city = yes
+owner = NGU
+controller = NGU
+add_core = NGU
 
 1497.12.25 = { discovered_by = POR } #Vasco Da Gama
 1816.1.1 = { capital = "Bulawayo" } # Zulu Kingdom

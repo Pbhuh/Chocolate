@@ -12,7 +12,6 @@ Tags?
 Afrikaners
 Boer events?
 Griquas?
-Localised Naming
 Colonial Region
 terrain
 development
@@ -20,6 +19,13 @@ climate
 weather
 subcontinent
 culture names (ugh)
+SA flags
+nudge
+visibility
+
+Mfecane disaster?
+event for Lesotho and Swazi to pop out a tag
+Event to rename Nguni to Zulu and change dynasty.
 
 #Others
 Seperate Basque Group

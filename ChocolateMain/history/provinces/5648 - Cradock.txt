@@ -1,0 +1,34 @@
+#5648 - Cradock/Inxuba
+#Area - 
+#Region - 
+
+#Core Details
+capital = "Inxuba"
+is_city = no
+
+#Demographics
+culture = san
+religion = shamanism
+
+#Development and Trade
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = unknown
+
+#Other Political
+hre = no
+native_size = 5
+native_ferocity = 1
+native_hostileness = 0
+
+#Fort/Other Buildings
+
+#Special Modifiers
+
+#Discoveries
+
+#Histories
+1648.1.1 = { #native San and new Xhosa were in conflict around the time of colonisation
+	culture = xhosa
+}

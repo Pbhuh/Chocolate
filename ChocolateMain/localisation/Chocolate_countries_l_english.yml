@@ -124,6 +124,16 @@
  LNS:0 "Leinster"
  LNS_adj:0 "Leinstrian" 
  
+ #SOUTH AFRICA
+ THO:0 "Thovhele"
+ THO_adj:0 "Thovhelian"
+ TSW:0 "Botswana"
+ TSW_adj:0 "Botswanan"
+ NGU:0 "Nguni"
+ NGU_adj:0 "Nguni"
+ BOK:0 "Bokoni"
+ BOK_adj:0 "Bokonian"
+ 
  #OTHER
  NEW: "New England"
  VIR: "Virginia"
