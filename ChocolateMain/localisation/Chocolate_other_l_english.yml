@@ -91,3 +91,12 @@
  zwinglian_scholar_modifier: "Zwinglian Scholars"
  huguenots_scholar_modifier: "Huguenot Scholars"
  baptists_scholar_modifier: "Baptist Scholars"
+ 
+ #Trade Nodes
+ transorangia:0 "Transorangia"
+ 
+ #Colonial Regions
+ colonial_south_africa:0 "South Africa"
+ 
+ #Trade companies
+ trade_company_transorangia:0 "Transorangia" 

@@ -21,23 +21,6 @@ trade_company_west_africa = {
 	}
 }
 
-trade_company_south_africa = {
-	color = { 0 175 0 }
-	
-	provinces = {
-		2856 2880 4781 4782 4783 4784
-	}
-	
-	# Specific
-	# Generic
-	names = {
-		name = "TRADE_COMPANY_SOUTH_AFRICA_Root_Culture_GetName"
-	}
-	names = {
-		name = "TRADE_COMPANY_SOUTH_AFRICA_Africa_Trade_Company"
-	}
-}
-
 trade_company_east_africa = {
 	color = { 200 0 0 }
 	
@@ -1400,7 +1383,7 @@ trade_company_transorangia = {
 	
 	provinces = {
 		2856 2880 4781 4782 4783 4784
-		5663 5664 5665 5666 5667 5668 5669 5670 5671 5672 5673 5674 5675 5676 5677 5678 5679
+		5663 5664 5665 5666 5667 5668 5669 5670 5671 5672 5673 5674 5675 5676 5677 5678 5679 5680
 	}
 	
 	# Specific
