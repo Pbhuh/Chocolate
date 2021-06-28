@@ -156,3 +156,20 @@ clear_chocolate_flags = {
 	GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 	}
 }
+
+merc_no_prof_loss = {
+	if = {
+		limit = {
+			#OR = {
+			#	has_country_modifier = hun_black_army
+			#	has_reform = black_army_reform
+			#}
+			any_hired_mercenary_company = {
+				home_province = {
+				province_id = 153
+				}
+			}
+		}
+		add_army_professionalism = 0.05
+	}
+}

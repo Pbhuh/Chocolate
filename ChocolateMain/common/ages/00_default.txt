@@ -43,9 +43,6 @@ age_of_discovery = {
 
 		}
 		
-		
-		
-	
 		obj_5_centers_of_trade = {
 			calc_true_if = {
 				all_owned_province = {
@@ -102,10 +99,6 @@ age_of_discovery = {
 			}
 		}
 	}		
-	
-
-	
-	
 	
 	abilities = {
 		ab_allow_feudal_de_jure_law = {
@@ -285,6 +278,9 @@ age_of_reformation = {
 	
 	objectives = {
 		obj_christian_convert = {
+			allow = {
+				religion_group = catholic
+			}
 			OR = {
 				religion = protestant
 				religion = reformed
@@ -292,7 +288,31 @@ age_of_reformation = {
 				religion = hussite
 			}
 		}
-		
+		obj_dhimmi_objective = {
+			allow = {
+				religion_group = muslim
+			}
+			has_estate_privilege = estate_dhimmi_guaranteed_autonomy
+			num_of_owned_provinces_with = {
+				value = 12
+				is_core = ROOT
+				NOT = {
+					religion_group = ROOT
+				}
+			}
+		}
+		obj_generic_religion = { #Placeholder
+			allow = {
+				NOT = {
+					religion_group = muslim
+					religion_group = christian
+				}
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
+			}
+		}
 		obj_humanism_religious = {
 			OR = {
 				full_idea_group = humanist_ideas
@@ -342,9 +362,12 @@ age_of_reformation = {
 		
 		}
 		
-		obj_unify_culture = {	#fix later
+		obj_unify_culture = {
 			is_subject = no
-			has_unified_culture_group = yes
+			owns_all_provinces = {
+				culture = ROOT
+			}
+			#has_unified_culture_group = yes
 		}
 	}	
 	
@@ -427,10 +450,25 @@ age_of_reformation = {
 	
 		ab_spain_tercio = {
 			allow = {
-				tag = SPA
+				OR = {
+					tag = SPA
+					AND = {
+						culture_group = iberian
+						NOT = { tag = POR }
+					}
+				}
 			}
-			modifier = {
-				shock_damage_received = -0.3
+			effect = {
+				custom_tooltip = spain_tercio_tt
+				hidden_effect = {
+					if = {
+						limit = { tag = SPA }
+						add_country_modifier = { name = ab_spain_tercio_modifier duration = -1 hidden = yes }
+					}
+					else = {
+						add_country_modifier = { name = ab_spain_tercio_light_modifier duration = -1 hidden = yes }
+					}
+				}
 			}
 			ai_will_do = {
 				factor = 100
@@ -438,10 +476,27 @@ age_of_reformation = {
 		}
 		ab_mughal_artillery = {
 			allow = {
-				tag = MUG
+				OR = {
+					tag = MUG
+					AND = {
+						capital_scope = {
+							superregion = india_superregion
+						}
+						religion_group = muslim
+					}
+				}
 			}
-			modifier = {
-				artillery_cost = -0.5
+			effect = {
+				custom_tooltip = ab_mughal_artillery_tt
+				hidden_effect = {
+					if = {
+						limit = { tag = MUG }
+						add_country_modifier = { name = ab_mughal_artillery_modifier duration = -1 hidden = yes }
+					}
+					else = {
+						add_country_modifier = { name = ab_mughal_artillery_light_modifier duration = -1 hidden = yes }
+					}
+				}
 			}
 			ai_will_do = {
 				factor = 100
