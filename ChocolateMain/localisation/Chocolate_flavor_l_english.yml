@@ -47,10 +47,20 @@
  CHO_proclaim_saintsava_desc: "If we improve our relation with Aragon and get them to support our claims. We can then proclaim the Duchy of Saint Sava!"
  
  #AGES
+ obj_dhimmi_objective: "Promote the Dhimmi"
+ obj_dhimmi_objective_desc: "Own §G12§! provinces not of your religion with the Estate privilege §YGuaranteed Dhimmi Autonomy§!."
+ obj_generic_religion: "Please the Religious Authorities"
+ obj_generic_religion_desc: "Have atleast §G60§! Loyalty with the Clergy Estate"
  siege_ability_tt: "Siege Ability: [Root.age_siege_ability]"
  age_siege_tur: "§G25%§!"
  age_siege_others: "§G10%§!"
  venetian_trade_tt: "Ship Trade Power: [Root.age_venetian_trade]"
  age_trade_ven: "§G50%§!"
  age_trade_others: "§G25%§!"
+ spain_tercio_tt: "Shock Damage Received: [Root.age_spanish_tercio]"
+ age_spanish_tercio_spa: "§G-30%§!"
+ age_spanish_tercio_others: "§G-15%§!"
+ ab_mughal_artillery_tt: "Artillery Cost: [Root.age_mughal_artillery]"
+ age_indian_artillery_mug: "§G-50%§!"
+ age_indian_artillery_others: "§G-25%§!"
  

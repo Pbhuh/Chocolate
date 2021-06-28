@@ -1,0 +1,10 @@
+spriteTypes = {	
+	spriteType = {
+		name = "GFX_obj_dhimmi_objective"
+		texturefile = "gfx/interface/ages/obj_large_subject.dds"
+	}
+	spriteType = {
+		name = "GFX_obj_generic_religion"
+		texturefile = "gfx/interface/ages/obj_large_subject.dds"
+	}
+}

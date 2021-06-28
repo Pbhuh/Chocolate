@@ -55,7 +55,6 @@ country_event = { #Sack of Copenhagen
 		trigger = {
 			ruler_has_personality = cruel_personality
 		}
-		required_personality = cruel_personality
 		ai_chance = {
 			factor = 0
 		}
