@@ -1,0 +1,98 @@
+#written by Pieter
+namespace = Chocolate_test
+
+country_event = {
+	id = Chocolate_test.1
+	title = Chocolate_test.1.t
+	desc = Chocolate_test.1.desc
+	picture = REVOLUTION_eventPicture
+		
+	trigger = {
+		always = no
+		any_hired_mercenary_company = {
+			home_province = {
+				OR = {
+					province_id = 153
+				}
+			}
+		}
+	}
+
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_test.1.a
+		add_army_professionalism = 0.05
+	}
+}
+
+
+country_event = { #Clean Age 0 Modifiers
+	id = Chocolate_test.2
+	title = Chocolate_test.2.t
+	desc = Chocolate_test.2.desc
+	picture = REVOLUTION_eventPicture
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		current_age = age_of_reformation
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		every_country = {
+			remove_country_modifier = guns_of_urban_modifier
+			remove_country_modifier = guns_of_urban_light_modifier
+			remove_country_modifier = venetian_trade_modifier
+			remove_country_modifier = venetian_trade_light_modifier
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+		}
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_test.2.a
+	}
+}
+
+
+country_event = { #Clean Age 1 Modifiers
+	id = Chocolate_test.3
+	title = Chocolate_test.3.t
+	desc = Chocolate_test.3.desc
+	picture = REVOLUTION_eventPicture
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		current_age = age_of_absolutism
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		every_country = {
+			remove_country_modifier = ab_spain_tercio_modifier
+			remove_country_modifier = ab_spain_tercio_light_modifier
+			remove_country_modifier = ab_mughal_artillery_modifier
+			remove_country_modifier = ab_mughal_artillery_light_modifier
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+		}
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_test.3.a
+	}
+}

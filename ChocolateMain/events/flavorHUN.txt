@@ -305,7 +305,7 @@ country_event = {
 		}
 		if = {
 			limit = { senior_union_with = HAB }
-			STY = { country_event = { id = Chocolate_railroad.7 } }
+			STY = { country_event = { id = Chocolate_hab_hun.7 } }
 		}
 	}
 	option = {
@@ -476,7 +476,7 @@ country_event = {
 		}
 		if = {
 			limit = { senior_union_with = HAB }
-			STY = { country_event = { id = Chocolate_railroad.7 } }
+			STY = { country_event = { id = Chocolate_hab_hun.7 } }
 		}
 		country_event = { id = Chocolate_hab_hun.6 } #Deal with Bohemia
 	}
@@ -585,7 +585,7 @@ country_event = {
 		}
 		if = {
 			limit = { senior_union_with = HAB }
-			STY = { country_event = { id = Chocolate_railroad.7 } }
+			STY = { country_event = { id = Chocolate_hab_hun.7 } }
 		}
 	}
 }

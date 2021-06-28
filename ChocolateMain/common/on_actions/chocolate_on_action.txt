@@ -432,3 +432,12 @@ on_siege_won_country = {
 		100 = 0
 	}
 }
+
+
+# THIS = Province, FROM = Country
+on_mercenary_recruited = { #MODIFY BASED ON WHAT MERC COMPANY OR WHAT REFORM/EVENTS HAVE HAPPENED
+	FROM = {
+		merc_no_prof_loss = yes
+		add_army_professionalism = -0.05
+	}
+}
