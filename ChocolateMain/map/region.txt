@@ -1555,5 +1555,6 @@ south_german_region = {
 		alsace_area
 		three_leagues_area
 		kustenland_area
+		mainz_area
 	}
 }

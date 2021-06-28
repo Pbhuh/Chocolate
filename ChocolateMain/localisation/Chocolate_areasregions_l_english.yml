@@ -145,3 +145,20 @@
  south_limpopo_area:0 "Southern Limpopo"
  south_limpopo_area_name:0 "Southern Limpopo"
  south_limpopo_area_adj:0 "Southern Limpopoan"
+ 
+ mainz_area:0 "Mainz"
+ mainz_area_name:0 "Mainz"
+ mainz_area_adj:0 "Mainzer"
+ 
+ #######
+ #Trade Nodes, Colonial Regions and things
+ 
+ 
+ #Trade Nodes
+ transorangia:0 "Transorangia"
+ 
+ #Colonial Regions
+ colonial_south_africa:0 "South Africa"
+ 
+ #Trade companies
+ trade_company_transorangia:0 "Transorangia" 

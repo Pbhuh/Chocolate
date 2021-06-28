@@ -330,9 +330,9 @@ massif_central_area = { #3
 #	203 204 205 4719
 #}
 
-lorraine_area = { #4
-	187 188 189 4766
-}
+#lorraine_area = { #4
+#	187 188 189 4766
+#}
 
 #picardy_area = { #4
 #	87 88 89 1743
@@ -1004,7 +1004,7 @@ alsace_area = { #3
 	75 1880 4765
 }
 
-#	palatinate_area = { #3
+#palatinate_area = { #3
 #	77 1761 4767
 #}
 
@@ -3809,6 +3809,10 @@ picardy_area = { #4
 	87 88 89 1743 5504
 }
 
+lorraine_area = { #4
+	187 188 189 4766 5699 5700
+}
+
 #Bohemia Silesia
 silesia_area = { #4
 	264 2966 4238 5557
@@ -3888,7 +3892,7 @@ north_rhine_area = { #4
 }
 
 palatinate_area = { #6
-	77 1761 4767 78 4718 5515
+	77 1761 4767 5701
 }
 
 lower_swabia_area = { #5 (West Swabia)
@@ -4150,7 +4154,6 @@ gelre_area = {
 	99 4381 5500 5519
 }
 
-
 baltic_islands_area = {
 	1981 5537 25 1930
 }
@@ -4217,6 +4220,10 @@ luxemburg_liege_area = {
 
 kustenland_area = {
 	1769 4738 130
+}
+
+mainz_area = {
+	78 4718 5515
 }
 
 #############################
