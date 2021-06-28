@@ -13,7 +13,6 @@ trade_goods = grain
 base_manpower = 2
 capital = "Hapsal"
 is_city = yes
-fort_15th = yes #Fortifications of Reval, Wesenberg, Toompea Castle
 
 
 

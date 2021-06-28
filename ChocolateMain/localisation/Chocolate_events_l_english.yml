@@ -105,11 +105,19 @@
  Chocolate_railroad.8.a: "We cannot afford to spend money to keep the Zwin estuary from silting up."
  Chocolate_railroad.8.b: "We must dig a new canal to never have to deal with the issue again."
  
+ Chocolate_railroad.80.t: "The silting of the Zwin Estuary"
+ Chocolate_railroad.80.desc: "The Zwin estuary has been the gateway for Brugge to the sea, however, recent natural events have made it silt up more and more. With Brugge out of the picture, our city of Antwerp has now grown massively."
+ Chocolate_railroad.80.a: "Great!"
+ 
  Chocolate_railroad.9.t: "The Sacking of Antwerp"
  Chocolate_railroad.9.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. Our city has been devastated and merchants are fleeing."
  Chocolate_railroad.9.a: "There is nothing we can do."
  Chocolate_railroad.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
  
+ Chocolate_railroad.90.t: "The Sacking of Antwerp"
+ Chocolate_railroad.90.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. With the city devastated and merchants fleeing, the center of trade has moved North to Amsterdam."
+ Chocolate_railroad.90.a: "Great!"
+
  #
  
  Chocolate_war.1.t: "Old Zürich War"
