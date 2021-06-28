@@ -100,7 +100,6 @@ BOK = "countries/Bokoni.txt"
 HAL = "countries/Halych.txt"
 OPV = "countries/Opava.txt"
 TCN = "countries/Teschen.txt"
-AJJ = "countries/Ajjer.txt"
 
 #Unique Colonies
 NEW = "countries/NewEngland.txt"
