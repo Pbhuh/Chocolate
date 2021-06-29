@@ -35,12 +35,14 @@
  KTZ: "Katzenelnbogen"
  WLF: "Wolfenbüttel"
  FUB: "Fürstenberg"
+ MND: "Minden"
  GTN_ADJ: "Göttingener"
  HOH_ADJ: "Hohenzollerner"
  KTZ_ADJ: "Katzenelnbogener"
  HLD_ADJ: "Hildesheimer"
  WLF_ADJ: "Wolfenbütteler"
  FUB_ADJ: "Fürstenberger"
+ MND_AJD: "Mindener"
  
  #LOW COUNTRIES
  CMB: "Cambray"

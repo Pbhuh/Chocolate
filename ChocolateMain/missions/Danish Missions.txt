@@ -737,30 +737,36 @@ bt_danish_resist_prussia = {
 		trigger = {
 			13 = { #Slesvig
 				fort_level = 2
+				has_building = ramparts
 			}
-			#FIX LATER with Danevirke wonder
 		}
 		effect = {
-			add_mil_power = 50
-			#give_permaclaims_for_mission = { mission=danish_pommerania }
+			add_great_project_tier = {
+				type = dannevirke
+				tier = 1
+			}
+			vorpommern_area = {
+				limit = { NOT = { owned_by = ROOT }	}
+				add_permanent_claim = ROOT
+			}
 		}
 	}
 	danish_pommerania = { #Basically Danish version of Swedish Pomerania.
 		icon = mission_build_up_to_force_limit
 		required_missions = { dan_restore_danevirke }
 		provinces_to_highlight = {
-			province_id = 1 #TEMPORARY
-			#danish_pommerania_provinces = yes
+			area = vorpommern_area
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
+				province_id = 2993
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=danish_pommerania_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			vorpommern_area = {
+				type = all
+				NOT = { province_id = 2993 }
+				owned_by = ROOT
+			}
 		}
 		
 		effect = {
@@ -884,6 +890,7 @@ danish_missions_baltic = {
 		trigger = {
 			25 = {
 				country_or_non_sovereign_subject_holds = ROOT
+				controlled_by = ROOT
 			}
 		}
 		effect = {
