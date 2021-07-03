@@ -34,7 +34,7 @@ country_event = { #Demand end regency of Ladislaus
 		months = 12
 	}
 
-	option = { #Make Austria a Union
+	option = { #Make Austria a Union #Historical
 		name = Chocolate_hab_hun.1.a
 		ai_chance = { factor = 1 }
 		create_union = HAB
@@ -90,7 +90,7 @@ country_event = { #Ladislaus becomes of age
 		heir_age = 15
 	}
 	
-	option = { #Ladislaus becomes King
+	option = { #Ladislaus becomes King #Historical
 		name = Chocolate_hab_hun.3.a
 		trigger = { has_ruler_flag = JohnHunyadiKingRegent }
 		ai_chance = { factor = 8 }
@@ -142,7 +142,7 @@ country_event = { #Nobles in Tirol force Maximilian to get on the throne
 		}
 	}
 	
-	option = {
+	option = { #Historical
 		name = Chocolate_hab_hun.4.a
 		ai_chance = { factor = 2 }
 		if = { limit = { STY = { exists = yes } }
@@ -173,7 +173,7 @@ country_event = { #Get rid of Hunyadi Brothers
 	id = Chocolate_hab_hun.5
 	title = Chocolate_hab_hun.5.t
 	desc = Chocolate_hab_hun.5.desc
-	picture = CONQUEST_eventPicture
+	picture = FORT_eventPicture
 	
 	trigger = {
 		has_country_flag = LadislausCrownedHunyadiExiled
@@ -184,14 +184,23 @@ country_event = { #Get rid of Hunyadi Brothers
 		months = 2
 	}
 	
-	option = {
+	option = { #Historical
 		name = Chocolate_hab_hun.5.a
 		ai_chance = { 
 			factor = 9 
 		}
 		add_legitimacy = 10
-		add_stability = -1
 		set_country_flag = LaszloKilled
+		#custom_tooltip = contendersrisingup_tt
+		random_owned_province = {
+			limit = { OR = { area = transylvania_area area = partium_area area = southern_transylvania_area } }
+			spawn_rebels = { #hunyadi's brother in law
+				type = pretender_rebels
+				size = 5
+				leader = "Michael"
+				leader_dynasty = "Szilágyi"
+			}
+		}
 	}
 	
 	option = {
@@ -200,6 +209,56 @@ country_event = { #Get rid of Hunyadi Brothers
 			factor = 1 
 		}
 		add_legitimacy = -10
+	}
+}
+
+#According to a treaty between John Hunyadi and Đorđe Branković, Despot of Serbia, Matthias and the Despot's granddaughter Elizabeth of Celje were engaged on 7 August 1451.[11][12] Elizabeth was the daughter of Ulrich II, Count of Celje, who was related to King Ladislaus the Posthumous and an opponent of Matthias's father.[13][14] Because of new conflicts between Hunyadi and Ulrich of Celje, the marriage of their children only took place in 1455.[15] Elizabeth settled in the Hunyadis' estates but Matthias was soon sent to the royal court, implying that their marriage was a hidden exchange of hostages between their families.[13] Elizabeth died before the end of 1455.[13]
+#John Hunyadi died on 11 August 1456, less than three weeks after his greatest victory over the Ottomans in Belgrade.[16] John's elder son—Matthias's brother—Ladislaus became the head of the family.[13][17] Ladislaus's conflict with Ulrich of Celje ended with Ulrich's capture and assassination on 9 November.[18][19][20] Under duress, the King promised he would never take his revenge against the Hunyadis for Ulrich's killing.[21] However, the murder turned most barons—including Palatine Ladislaus Garai, Judge royal Ladislaus Pálóci, and Nicholas Újlaki, Voivode of Transylvania—against Ladislaus Hunyadi.[21] Taking advantage of their resentment, the King had the Hunyadi brothers imprisoned in Buda on 14 March 1457.[19][22] The royal council condemned them to death for high treason and Ladislaus Hunyadi was beheaded on 16 March.[23]
+#Matthias was held in captivity in a small house in Buda.[21][24] His mother and her brother Michael Szilágyi staged a rebellion against the King and occupied large territories in the regions to the east of the river Tisza.[21][22] King Ladislaus fled to Vienna in mid-1457, and from Vienna to Prague in September, taking Matthias with him.[19][25][26] The civil war between the rebels and the barons loyal to the monarch continued until the sudden death of the young King on 23 November 1457.[21] Thereafter the Hussite Regent of Bohemia—George of Poděbrady—held Matthias captive.[27]
+#King Ladislaus died childless in 1457.[28][29] His elder sister, Anna, and her husband, William III, Landgrave of Thuringia, laid claim to his inheritance but received no support from the Estates.[28] The Diet of Hungary was convoked to Pest to elect a new king in January 1458.[30] Pope Calixtus III's legate Cardinal Juan Carvajal, who had been John Hunyadi's admirer, began openly campaigning for Matthias.[30][31]
+#The election of Matthias as king was the only way of avoiding a protracted civil war.[30] Ladislaus Garai was the first baron to yield.[31] At a meeting with Matthias's mother and uncle, he promised that he and his allies would promote Matthias's election, and Michael Szilágyi promised that his nephew would never seek vengeance for Ladislaus Hunyadi's execution.[30][31] They also agreed that Matthias would marry the Palatine's daughter Anna—his executed brother's bride.[30][31]
+#Michael Szilágyi arrived at the Diet with 15,000 troops, intimidating the barons who assembled in Buda.[19][30] Stirred up by Szilágyi, the noblemen gathered on the frozen River Danube and unanimously proclaimed the 14-year-old Matthias king on 24 January.[30][32][33] At the same time, the Diet elected his uncle as regent.[31][33] 
+
+country_event = { #Matyas Uncle Occupies lots of territory
+	id = Chocolate_hab_hun.500
+	title = Chocolate_hab_hun.500.t
+	desc = Chocolate_hab_hun.500.desc
+	picture = CONQUEST_eventPicture
+	
+	trigger = {
+		has_country_flag = LaszloKilled
+		has_ruler = "Ladislaus Postumus"
+		tag = HUN
+		has_spawned_rebels = pretender_rebels
+		num_of_rebel_controlled_provinces = 6 #more or less?
+	}
+	
+	mean_time_to_happen = {
+		months = 1
+	}
+	
+	option = { #Historical
+		name = Chocolate_hab_hun.500.a
+		trigger = {
+		 	senior_union_with = BOH	
+		}
+		ai_chance = { 
+			factor = 6 
+		}
+		#Flee to Prague
+		HUN = { exile_ruler_as = ladislaus_flees_prague }
+		BOH = { grant_independence = yes create_union = HUN set_ruler = ladislaus_flees_prague }
+		#more rebels?
+	}
+	#option = { #abdicate?
+		
+	#}
+	option = {
+		name = Chocolate_hab_hun.500.b
+		ai_chance = { 
+			factor = 1 
+		}
+		#stay
 	}
 }
 

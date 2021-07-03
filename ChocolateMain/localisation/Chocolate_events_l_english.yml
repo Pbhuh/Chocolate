@@ -112,6 +112,26 @@
  Chocolate_hab_hun.4.a: "We must accept their wishes." 
  Chocolate_hab_hun.4.b: "We have no concern about some random Nobles." 
 
+ Chocolate_hab_hun.5.t: "Hunyadi's Children" 
+ Chocolate_hab_hun.5.desc: "With Ladislaus crowned king, the troubles aren't over yet. With Hunyadi's popularity still being great, it's best if we were to get rid of his children."
+ Chocolate_hab_hun.5.a: "Imprison the children"
+ Chocolate_hab_hun.5.b: "We have no to imprison them." 
+
+ Chocolate_hab_hun.500.t: "Michael Szilágyi is Gaining Ground"
+ Chocolate_hab_hun.500.desc: "With Michael Szilágyi gaining ground, there is not that much time to make a decision, either Ladislaus flees or he has a chance to be captured and executed."
+ Chocolate_hab_hun.500.a: "Flee to Prague!"
+ Chocolate_hab_hun.500.b: "Stay and fight!"
+
+ Chocolate_hab_hun.6.t: "Death of Ladislaus"
+ Chocolate_hab_hun.6.desc: "The young Ladislaus has passed away and his advisor George of Poděbrady has been elected by the estates as the new King."
+ Chocolate_hab_hun.6.a: "Glorious!"
+
+ Chocolate_hab_hun.8.t: "The Young Ladislaus"
+ Chocolate_hab_hun.8.desc: "Ladislaus Posthumus, the son of King Albrecht the Second, has recently been crowned the ruler in Austria and Hungary. He still holds a strong claim and since our nation has not yet elected a new ruler, we must now make a decision."
+ Chocolate_hab_hun.8.a: "Elect Ladislaus King of Bohemia."
+ Chocolate_hab_hun.8.b: "George Poděbrady makes a more suitable ruler"
+ Chocolate_hab_hun.8.c: "Keep the current situation"
+
  Chocolate_hab_hun.7.t: "Death of Ladislaus"
  Chocolate_hab_hun.7.desc: "The young Ladislaus has passed away and Friedrich's Brother Albrecht has taken over Upper Austria. He lays claim on Lower Austria as well. This could lead to a very dicey situation."
  Chocolate_hab_hun.7.a: "We shall take some time to weigh our options."
