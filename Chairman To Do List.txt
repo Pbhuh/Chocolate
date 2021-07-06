@@ -12,7 +12,6 @@ Tags?
 Afrikaners
 Boer events?
 Griquas?
-Colonial Region
 terrain
 development
 climate
@@ -20,7 +19,6 @@ weather
 subcontinent
 culture names (ugh)
 SA flags
-nudge
 visibility
 
 Mfecane disaster?
@@ -29,7 +27,6 @@ Event to rename Nguni to Zulu and change dynasty.
 
 #Others
 Seperate Basque Group
-Seperate Hungarian group pls
 Split out Albanian?
 New Turkish group
 Split Maghrebi group
