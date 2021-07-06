@@ -103,3 +103,37 @@ defined_text = {
 		}
 	}
 }
+
+defined_text = {
+	name = age_spanish_tercio
+	
+	text = {
+		localisation_key = age_spanish_tercio_spa
+		trigger = {
+			tag = SPA
+		}
+	}
+	text = {
+		localisation_key = age_spanish_tercio_others
+		trigger = {
+			NOT = { tag = SPA }
+		}
+	}
+}
+
+defined_text = {
+	name = age_mughal_artillery
+	
+	text = {
+		localisation_key = age_indian_artillery_mug
+		trigger = {
+			tag = MUG
+		}
+	}
+	text = {
+		localisation_key = age_indian_artillery_others
+		trigger = {
+			NOT = { tag = MUG }
+		}
+	}
+}

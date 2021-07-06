@@ -53,6 +53,7 @@
  obj_large_forcelimit_desc:0 "Have a land force limit of at least §Y300§! regiments."
  obj_large_subject_desc:0 "Have a subject with over §Y300§! development."
  obj_huge_capital_desc:0 "At least §Y70§! development in the capital."
+ obj_unify_culture_desc:0 "Own all provinces of your culture."
  
  #
  hun_ladislaus_postumus_warning_tooltip:0 "§RAs the heir to both Austria and Hungary, should Ladislaus Postumus come of age and inherit both thrones, Hungary will be able to get Austria in a Personal Union. However Inner Austria might protest§!"

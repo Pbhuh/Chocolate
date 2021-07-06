@@ -89,3 +89,19 @@ venetian_trade_modifier = {
 venetian_trade_light_modifier = {
 	global_ship_trade_power = 0.25
 }
+
+ab_spain_tercio_modifier = {
+	shock_damage_received = -0.3
+}
+
+ab_spain_tercio_light_modifier = {
+	shock_damage_received = -0.15
+}
+
+ab_mughal_artillery_modifier = {
+	artillery_cost = -0.5
+}
+
+ab_mughal_artillery_light_modifier = {
+	artillery_cost = -0.25
+}
