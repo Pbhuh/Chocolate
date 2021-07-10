@@ -2,7 +2,7 @@
 
 culture = tswana
 religion = shamanism #Fetishism
-capital = "Kwenengâ€™"
+capital = "Kweneng’"
 trade_goods = livestock
 hre = no
 base_tax = 1

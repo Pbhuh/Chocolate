@@ -46,6 +46,15 @@
  CHO_proclaim_saintsava_title: "@DSS Proclaim the Duchy of Saint Sava"
  CHO_proclaim_saintsava_desc: "If we improve our relation with Aragon and get them to support our claims. We can then proclaim the Duchy of Saint Sava!"
  
+ munster_formation_decision_title:0 "Unite Munster"
+ munster_formation_decision_desc:0 ""
+ ulster_formation_decision_title:0 "Unite Ulster"
+ ulster_formation_decision_desc:0 ""
+ connacht_formation_decision_title:0 "Unite Connacht"
+ connacht_formation_decision_desc:0 ""
+ leinster_formation_decision_title:0 "Unite Leinster"
+ leinster_formation_decision_desc:0 ""
+ 
  #AGES
  obj_dhimmi_objective: "Promote the Dhimmi"
  obj_dhimmi_objective_desc: "Own §G12§! provinces not of your religion with the Estate privilege §YGuaranteed Dhimmi Autonomy§!."

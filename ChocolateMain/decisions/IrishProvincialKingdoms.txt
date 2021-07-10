@@ -10,9 +10,14 @@ country_decisions = { #Formable nations for Ireland
 				ai = no
 				is_playing_custom_nation = no
 			}
+			capital_scope = { area = munster_area }
 			NOT = { tag = HLR }
 			NOT = { tag = PAP }
 			NOT = { exists = MST }
+			NOT = { tag = IRE }
+			NOT = { tag = ENG }
+			NOT = { tag = GBR }
+			NOT = { tag = SCO }
 			culture_group = gaelic
 			is_colonial_nation = no
 			OR = {
@@ -81,9 +86,14 @@ country_decisions = { #Formable nations for Ireland
 				ai = no
 				is_playing_custom_nation = no
 			}
+			capital_scope = { area = ulster_area }
 			NOT = { tag = HLR }
 			NOT = { tag = PAP }
 			NOT = { exists = ULT }
+			NOT = { tag = IRE }
+			NOT = { tag = ENG }
+			NOT = { tag = GBR }
+			NOT = { tag = SCO }
 			culture_group = gaelic
 			is_colonial_nation = no
 			OR = {
@@ -150,9 +160,14 @@ country_decisions = { #Formable nations for Ireland
 				ai = no
 				is_playing_custom_nation = no
 			}
+			capital_scope = { area = connacht_area }
 			NOT = { tag = HLR }
 			NOT = { tag = PAP }
 			NOT = { exists = CON }
+			NOT = { tag = IRE }
+			NOT = { tag = ENG }
+			NOT = { tag = GBR }
+			NOT = { tag = SCO }
 			culture_group = gaelic
 			is_colonial_nation = no
 			OR = {
@@ -219,9 +234,14 @@ country_decisions = { #Formable nations for Ireland
 				ai = no
 				is_playing_custom_nation = no
 			}
+			capital_scope = { area = leinster_area }
 			NOT = { tag = HLR }
 			NOT = { tag = PAP }
 			NOT = { exists = LNS }
+			NOT = { tag = IRE }
+			NOT = { tag = ENG }
+			NOT = { tag = GBR }
+			NOT = { tag = SCO }
 			culture_group = gaelic
 			is_colonial_nation = no
 			OR = {

@@ -1,28 +1,26 @@
 JP To Do List
 
 #Ireland
-Rename old Leinster
 Reflag most of Ireland
-Connacht Flag
-Extras common/countries
 
 #South Africa
-1648 history?
-Tags?
-Afrikaners
-Boer events?
-Griquas?
+Extras common/countries
 terrain
 development
 climate
 weather
 subcontinent
-culture names (ugh)
-SA flags
 visibility
+natives
+COTs
 
+1648 history?
+Afrikaners
+Boer events?
+Griquas?
+culture names (ugh)
 Mfecane disaster?
-event for Lesotho and Swazi to pop out a tag
+event for Lesotho and Swazi to pop out a tag and Bapedi to exist
 Event to rename Nguni to Zulu and change dynasty.
 
 #Others

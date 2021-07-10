@@ -1,9 +1,9 @@
-#5654 - Victoria West/?
+#5654 - Victoria West/Kwaggas
 #Area - 
 #Region - 
 
 #Core Details
-capital = "?"
+capital = "Kwaggas"
 is_city = no
 
 #Demographics

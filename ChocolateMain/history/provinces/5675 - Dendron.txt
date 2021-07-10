@@ -7,7 +7,7 @@ capital = "Mogwadi"
 is_city = no
 
 #Demographics
-culture = pedi
+culture = venda
 religion = shamanism
 
 #Development and Trade

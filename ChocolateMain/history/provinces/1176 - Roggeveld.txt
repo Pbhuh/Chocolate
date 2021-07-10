@@ -1,8 +1,8 @@
-#1176 - Roggeveld(Fraserburg)/?
+#1176 - Roggeveld(Fraserburg)/Hantam
 
 culture = san
 religion = shamanism #Fetishism
-capital = "?"
+capital = "Hantam"
 trade_goods = unknown
 hre = no
 base_tax = 1 

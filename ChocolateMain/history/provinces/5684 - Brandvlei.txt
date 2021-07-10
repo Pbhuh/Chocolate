@@ -1,9 +1,9 @@
-#5684 - Brandvlei/?
+#5684 - Brandvlei/Kaimoe (just a name I found)
 #Area - 
 #Region - 
 
 #Core Details
-capital = "?"
+capital = "Kaimoe"
 is_city = no
 
 #Demographics

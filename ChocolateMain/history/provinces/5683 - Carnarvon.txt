@@ -1,9 +1,9 @@
-#5683 - Carnarvon/?
+#5683 - Carnarvon/Caree
 #Area - 
 #Region - 
 
 #Core Details
-capital = "?"
+capital = "Caree"
 is_city = no
 
 #Demographics

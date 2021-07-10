@@ -1,9 +1,9 @@
-#5653 - De Aar/?
+#5653 - De Aar/Thembelihle
 #Area - 
 #Region - 
 
 #Core Details
-capital = "?"
+capital = "Thembelihle"
 is_city = no
 
 #Demographics

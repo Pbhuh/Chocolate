@@ -7,7 +7,7 @@ capital = "Mashishing"
 is_city = no
 
 #Demographics
-culture = pedi
+culture = tswana
 religion = shamanism
 
 #Development and Trade
