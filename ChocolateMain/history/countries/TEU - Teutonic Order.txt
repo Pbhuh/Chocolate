@@ -176,7 +176,7 @@ change_estate_land_share = {
 
 1618.1.1 = {
 	religion = protestant
-	capital = 41
+	set_capital = 41
 	override_country_name = REFORMED_PRUSSIA
 	government = monarchy
 	add_government_reform = feudalism_reform
