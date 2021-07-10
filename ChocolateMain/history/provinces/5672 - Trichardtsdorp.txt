@@ -1,0 +1,34 @@
+#5672 - Trichardtsdorp/Thulamela
+#Area - 
+#Region - 
+
+#Core Details
+capital = "Thulamela"
+is_city = yes
+owner = THO
+controller = THO
+
+#Demographics
+culture = venda
+religion = shamanism
+
+#Development and Trade
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = iron
+
+#Other Political
+hre = no
+
+#Cores and Occupation (Alphabetical after current)
+add_core = THO
+
+#Fort/Other Buildings
+
+#Special Modifiers
+center_of_trade = 1
+
+#Discoveries
+
+#Histories

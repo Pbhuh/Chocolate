@@ -23,6 +23,7 @@ HOH = "countries/Hohenzollern.txt"
 MND = "countries/Minden.txt"
 DRM = "countries/Darmstadt.txt"
 CMR = "countries/Colmar.txt"
+SAA = "countries/Saarbrucken.txt"
 
 #Low Countries
 ARS = "countries/Artois.txt"
@@ -88,6 +89,12 @@ MST = "countries/KingdomMunster.txt"
 ULT = "countries/KingdomUlster.txt"
 CON = "countries/KingdomConnacht.txt"
 LNS = "countries/KingdomLeinster.txt"
+
+#South Africa
+THO = "countries/Thovhele.txt"
+TSW = "countries/Botswana.txt"
+NGU = "countries/Nguni.txt"
+BOK = "countries/Bokoni.txt"
 
 #Other
 HAL = "countries/Halych.txt"

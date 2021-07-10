@@ -65,6 +65,10 @@
  latgallia_area_name: "Latgalia"
  latgallia_area_adj: "Latgalian"
  
+ kustenland_area: "Kustenland"
+ kustenland_area_name: "Kustenland"
+ kustenland_area_adj: "Kustenlander"
+ 
  #RENAMES
  west_burgundy_area: "France-Comté"
  west_burgundy_area_name: "France-Comté"
@@ -105,3 +109,56 @@
  dauphine_area: "Dauphine"
  dauphine_area_name: "Dauphine"
  dauphine_area_adj: "Dauphinais"
+ 
+ namaqualand_area:0 "Namaqualand"
+ namaqualand_area_name:0 "Namaqualand"
+ namaqualand_area_adj:0 "Namaqualander"
+ 
+ bushmanland_area:0 "Bushmanland"
+ bushmanland_area_name:0 "Bushmanland"
+ bushmanland_area_adj:0 "Bushmanlander"
+ 
+ korana_area:0 "Korana"
+ korana_area_name:0 "Korana"
+ korana_area_adj:0 "Koranan"
+ 
+ bechuanaland_area:0 "Bechuanaland"
+ bechuanaland_area_name:0 "Bechuanaland"
+ bechuanaland_area_adj:0 "Bechuanalander"
+ 
+ basutoland_area:0 "Basutoland"
+ basutoland_area_name:0 "Basutoland"
+ basutoland_area_adj:0 "Basutolander"
+ 
+ eastern_cape_area:0 "Eastern Cape"
+ eastern_cape_area_name:0 "Eastern Cape"
+ eastern_cape_area_adj:0 "Eastern Caper"
+ 
+ xhosaland_area:0 "Xhosaland"
+ xhosaland_area_name:0 "Xhosaland"
+ xhosaland_area_adj:0 "Xhosalander"
+ 
+ natalia_area:0 "Natalia"
+ natalia_area_name:0 "Natalia"
+ natalia_area_adj:0 "Natalian"
+ 
+ south_limpopo_area:0 "Southern Limpopo"
+ south_limpopo_area_name:0 "Southern Limpopo"
+ south_limpopo_area_adj:0 "Southern Limpopoan"
+ 
+ mainz_area:0 "Mainz"
+ mainz_area_name:0 "Mainz"
+ mainz_area_adj:0 "Mainzer"
+ 
+ #######
+ #Trade Nodes, Colonial Regions and things
+ 
+ 
+ #Trade Nodes
+ transorangia:0 "Transorangia"
+ 
+ #Colonial Regions
+ colonial_south_africa:0 "South Africa"
+ 
+ #Trade companies
+ trade_company_transorangia:0 "Transorangia" 

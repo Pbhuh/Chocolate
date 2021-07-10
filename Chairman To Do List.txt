@@ -1,14 +1,32 @@
 JP To Do List
 
-Ireland
+#Ireland
 Rename old Leinster
 Reflag most of Ireland
 Connacht Flag
 Extras common/countries
 
+#South Africa
+1648 history?
+Tags?
+Afrikaners
+Boer events?
+Griquas?
+terrain
+development
+climate
+weather
+subcontinent
+culture names (ugh)
+SA flags
+visibility
+
+Mfecane disaster?
+event for Lesotho and Swazi to pop out a tag
+Event to rename Nguni to Zulu and change dynasty.
+
+#Others
 Seperate Basque Group
-Seperate Hungarian group pls
 Split out Albanian?
 New Turkish group
 Split Maghrebi group
-New Finno-Ugric group

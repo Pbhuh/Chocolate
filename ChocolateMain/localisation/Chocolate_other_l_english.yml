@@ -18,6 +18,17 @@
  poitevin:0 "Poitevin"
  angevin:0 "Angevin" #Or Armorican
  finno_baltic:0 "Finno-Baltic"
+ khoisan_group:0 "Khoisan"
+ damaqua:0 "Damaqua"
+ namaqua:0 "Namaqua"
+ san:0 "San"
+ venda:0 "Venda"
+ xhosa:0 "Xhosa"
+ swati:0 "Swati"
+ pedi:0 "Pedi"
+ sotho:0 "Sotho"
+ tswana:0 "Tswana"
+ tsonga:0 "Tsonga"
  
  #BOOKMARKS
  PeaceWestphalia_BOOKMARK:0 "Peace of Westphalia"
@@ -80,3 +91,4 @@
  zwinglian_scholar_modifier: "Zwinglian Scholars"
  huguenots_scholar_modifier: "Huguenot Scholars"
  baptists_scholar_modifier: "Baptist Scholars"
+ 

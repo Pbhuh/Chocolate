@@ -1,13 +1,13 @@
-#1177 - Cape
+#1177 - Cape Town/Conchoqua(//Hui !Gaeb)
 
 culture = khoisan
 religion = shamanism #Fetishism
-capital = "Cape"
+capital = "//Hui !Gaeb"
 trade_goods = unknown
 hre = no
-base_tax = 14 
-base_production = 14
-base_manpower = 2
+base_tax = 1 
+base_production = 1
+base_manpower = 1
 native_size = 5
 native_ferocity = 1
 native_hostileness = 0

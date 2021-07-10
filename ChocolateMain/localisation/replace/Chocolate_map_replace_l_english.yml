@@ -4,6 +4,7 @@
  
  PROV12:1 "Copenhagen"
  PROV91:1 "Mons"
+ PROV129:1 "Ljubljana"
  PROV140:1 "Usora"
  PROV160:1 "Craiova"
  PROV170:1 "Brest" #Leon
@@ -38,6 +39,23 @@
  PROV_ADJ4765:1 "Colmarian"
  PROV_ADJ4770:1 "Den Boschs 
  
+ PROV789:1 "Ndwandwe"
+ PROV833:1 "Damasqua"
+ PROV1175:1 "Aukwatowa"
+ PROV1176:1 "?"
+ PROV1177:1 "Conchoqua"
+ PROV1178:1 "Attaqua"
+ PROV1179:1 "Gouriqua"
+ PROV1180:1 "amaNdlambe"
+ PROV1181:1 "amaMbo"
+ PROV2856:1 "Mangaung"
+ PROV2864:1 "O'okiep"
+ PROV2880:1 "Chaguriqua"
+ PROV4781:1 "Kweneng’"
+ PROV4782:1 "Kaditshwene"
+ PROV4783:1 "emaSwati"
+ PROV4784:1 "Polokwane"
+ 
  #Areas and Regions
  
  transylvania_area: "Transylvania"
@@ -47,3 +65,8 @@
  savoy_dauphine_area: "Savoy"
  savoy_dauphine_area_name: "Savoy"
  savoy_dauphine_area_adj: "Savoyard"
+ 
+ cape_of_good_hope_area:1 "Western Cape"
+ south_african_plateau_area:1 "Karoo"
+ transvaal_area:1 "Gauteng"
+ limpopo_area:1 "Limpopo"

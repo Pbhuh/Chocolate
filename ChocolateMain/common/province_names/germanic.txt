@@ -202,6 +202,7 @@
 36 = "Reval"
 38 = "Riga"
 39 = "Goldingen"
+129 = "Laibach"
 273 = "Dünaburg"
 1935 = "Mitau"
 4241 = "Wenden"
