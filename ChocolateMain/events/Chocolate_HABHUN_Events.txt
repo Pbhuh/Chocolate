@@ -285,7 +285,7 @@ country_event = { #Kill Ladislaus in Bohemia
 				kill_ruler = yes
 				set_ruler = GeorgePodybradyExiled
 			}
-			else = {
+			else_if = {
 				limit = { has_heir = "Ladislaus Postumus" }
 				kill_heir = yes
 			}
@@ -530,6 +530,7 @@ country_event = { #Ladislaus becomes of age
 	}
 
 	trigger = {
+		always = no
 		tag = BOH
 		has_heir = "Ladislaus Postumus"
 	}

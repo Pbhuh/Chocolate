@@ -621,6 +621,7 @@ bt_danish_internal_missions = {
 			20 = {
 				change_trade_goods = copper
 			}
+			add_treasury = 100
 		}
 	}
 	dan_invest_in_norway = {
@@ -815,18 +816,24 @@ bt_danish_resist_prussia = {
 		icon = mission_pru_shield
 		required_missions = { danish_pommerania }
 		provinces_to_highlight = {
-			#dan_prussian_subjugation_provinces = yes
-			province_id = 1 #TEMPORARY
+			OR = {
+				area = east_prussia_area
+				area = west_prussia_area
+				area = pomerelia_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=dan_prussian_subjugation_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 8
+				OR = {
+					area = east_prussia_area
+					area = west_prussia_area
+					area = pomerelia_area
+				}
+			}
 		}
 		
 		effect = {
@@ -954,25 +961,29 @@ danish_missions_baltic = {
 				}
 				add_claim = ROOT
 			}
-			#give_permaclaims_for_mission = { mission=danish_curonia }
+			curonia_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
 		}
 	}
 	danish_curonia = {
 		icon = mission_kur_shield
 		required_missions = { control_osel }
 		provinces_to_highlight = {
-			#danish_curonia_provinces = yes
-			province_id = 1 #TEMPORARY
+			area = curonia_area
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=danish_curonia_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 3
+				area = curonia_area
+			}
 		}
 		
 		effect = {
@@ -1028,8 +1039,12 @@ bt_north_sea_empire = {
 		icon = mission_enforce_danelaw
 		required_missions = { dan_north_sea_navy }
 		provinces_to_highlight = {
-			#dan_enforce_danelaw_provinces = yes
-			province_id = 1 #TEMPORARY
+			OR = {
+				area = east_anglia_area
+				area = east_midlands_area
+				area = yorkshire_area
+				area = scottish_marches_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
@@ -1040,6 +1055,15 @@ bt_north_sea_empire = {
 			#	provinces=dan_enforce_danelaw_provinces
 			#	owner_type=country_or_non_sovereign_subject_holds
 			#}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 13
+				OR = {
+				area = east_anglia_area
+				area = east_midlands_area
+				area = yorkshire_area
+				area = scottish_marches_area
+				}
+			}
 		}
 		effect = {
 			if = {

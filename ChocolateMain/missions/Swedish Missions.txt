@@ -919,18 +919,24 @@ bt_swedish_hre_intervention_3 = {
 		required_missions = { swe_participate_league_war }
 		position = 6
 		provinces_to_highlight = {
-			province_id = 1 #TEMPORARY
-			#swedish_prussia_provinces = yes
+			OR = {
+				area = east_prussia_area
+				area = west_prussia_area
+				area = pomerelia_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=swedish_prussia_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 8
+				OR = {
+					area = east_prussia_area
+					area = west_prussia_area
+					area = pomerelia_area
+				}
+			}
 		}
 		effect = {
 			add_country_modifier = {
@@ -1006,8 +1012,13 @@ swedish_missions_baltic = {
 			is_at_war = no
 		}
 		effect = {
-			#Claims
-			#give_permaclaims_for_mission = { mission=control_estonia }
+			estonia_ingria_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
 		}
 	}
 	#Restored from vanilla.
@@ -1015,18 +1026,16 @@ swedish_missions_baltic = {
 		icon = mission_invade_island
 		required_missions = { swe_baltic_fleet }
 		provinces_to_highlight = {
-			province_id = 1 #TEMPORARY
-			#control_estonia_provinces = yes
+			area = estonia_ingria_area
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=control_estonia_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			estonia_ingria_area = {
+				type = all
+				owned_by = root
+			}
 		}
 		
 		effect = {
@@ -1042,18 +1051,26 @@ swedish_missions_baltic = {
 		icon = mission_unite_home_region
 		required_missions = { control_estonia }
 		provinces_to_highlight = {
-			province_id = 1 #TEMPORARY
-			#swe_expand_finland_provinces = yes
+			OR = {
+				area = karelia_area
+				area = north_karelia
+				province_id = 1776
+				province_id = 1777				
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=swe_expand_finland_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 6
+				OR = {
+					area = karelia_area
+					area = north_karelia
+					province_id = 1776
+					province_id = 1777				
+				}
+			}
 		}
 		effect = {
 			#give_permaclaims_for_mission = { mission=control_latvia }
@@ -1079,18 +1096,23 @@ swedish_missions_baltic = {
 		required_missions = { swe_expand_finland }
 		provinces_to_highlight = {
 			#control_latvia_provinces = yes
+			OR = {
 			area = livonia_area
 			area = curonia_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=control_latvia_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			livonia_area = {
+				type = all
+				owned_by = root
+			}
+			curonia_area = {
+				type = all
+				owned_by = root
+			}
 		}
 		effect = {
 			add_country_modifier = {
@@ -1122,18 +1144,28 @@ swedish_missions_baltic = {
 		icon = mission_monarch_in_throne_room
 		required_missions = { control_latvia }
 		provinces_to_highlight = {
-			province_id = 1 #TEMPORARY
-			#swe_subjugate_lithuania_provinces = yes
+			OR = {
+				region = ruthenia_region
+				area = samogitia_area
+				area = lithuania_area
+				area = dzukija_area
+				area = sudovia_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=swe_subjugate_lithuania_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 25
+				OR = {
+					region = ruthenia_region
+					area = samogitia_area
+					area = lithuania_area
+					area = dzukija_area
+					area = sudovia_area
+				}
+			}
 		}
 		effect = {
 			#The Treaty of Kiejdany was superceded by a direct union between Sweden & Lithuania. Supposedly there was also a separate principality that would swear fealty to Sweden ruled by Janusz Radziwill who also signed the treaty, however I cannot find any information about its suggested borders, hence I'll leave it with a single union here.

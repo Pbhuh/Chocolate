@@ -33,8 +33,41 @@ bt_norwegian_scandinavia = {
 				}
 			}
 			else = {
-				#Claims
-				#give_permaclaims_for_mission = { mission=nor_king_of_sweden }
+				gotaland_area = {
+					limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+					}
+					add_claim = ROOT
+				}
+				ostra_svealand_area = {
+					limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+					}
+					add_claim = ROOT
+				}
+				vastra_gotaland_area = {
+					limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+					}
+					add_claim = ROOT
+				}
+				svealand_area = {
+					limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+					}
+					add_claim = ROOT
+				}
+				norrland_area = {
+					limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+					}
+					add_claim = ROOT
+				}
 			}
 			#give_permaclaims_for_mission = { mission=nor_retake_iceland }
 		}
@@ -43,17 +76,38 @@ bt_norwegian_scandinavia = {
 		icon = mission_have_two_subjects
 		required_missions = { nor_win_independence }
 		provinces_to_highlight = {
-			#nor_king_of_sweden_provinces = yes
+			OR = {
+				area = gotaland_area
+				area = ostra_svealand_area
+				area = vastra_gotaland_area
+				area = svealand_area
+				area = norrland_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=nor_king_of_sweden_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			gotaland_area = {
+				type = all
+				owned_by = ROOT
+			}
+			ostra_svealand_area = {
+				type = all
+				owned_by = ROOT
+			}
+			vastra_gotaland_area = {
+				type = all
+				owned_by = ROOT
+			}
+			svealand_area = {
+				type = all
+				owned_by = ROOT
+			}
+			norrland_area = {
+				type = all
+				owned_by = ROOT
+			}
 		}
 		effect = {
 			#Copied from Austria's missions, adjusted to become a vassalization.
@@ -72,8 +126,20 @@ bt_norwegian_scandinavia = {
 				}
 			}
 			else = {
-				#Claims
-				#give_permaclaims_for_mission = { mission=nor_reverse_kalmar_union }
+				denmark_area = {
+					limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+					}
+					add_claim = ROOT
+				}
+				jutland_area = { 
+					limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+					}
+					add_claim = ROOT
+				}
 			}
 		}
 	}
@@ -81,18 +147,23 @@ bt_norwegian_scandinavia = {
 		icon = mission_sca_shield
 		required_missions = { nor_king_of_sweden }
 		provinces_to_highlight = {
-			province_id = 1 #TEMPORARY
-			#nor_reverse_kalmar_union_provinces = yes
+			OR = {
+				area = denmark_area
+				area = jutland_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			#has_fulfiled_province_requirement_for_mission_trigger = {
-			#	tooltip=country_holds_or_non_sovereign_subject_holds_highlighted 
-			#	provinces=nor_reverse_kalmar_union_provinces
-			#	owner_type=country_or_non_sovereign_subject_holds
-			#}
+			denmark_area = {
+				type = all
+				owned_by = ROOT
+			}
+			jutland_area = { 
+				type = all
+				owned_by = ROOT
+			}
 		}
 		effect = {
 			add_country_modifier = {
@@ -111,11 +182,14 @@ bt_norwegian_scandinavia = {
 }
 
 bt_norwegian_internal_missions = {
-	slot = 1
+	slot = 5
 	generic = no
 	ai = yes
 	potential = {
-		tag = NOR
+		OR = {
+			tag = NOR
+			#was_tag = NOR
+		}
 	}
 	has_country_shield = yes
 	#First two copied over from Danish Missions.txt
@@ -161,7 +235,7 @@ bt_norwegian_internal_missions = {
 	nor_kaupstadar_of_norway = {
 		icon = mission_early_game_buildings
 		required_missions = { nor_found_roros_copper_mine }
-		position = 3
+		position = 2
 		provinces_to_highlight = {
 			OR = {
 				area = northern_norway
@@ -222,7 +296,7 @@ bt_norwegian_internal_missions = {
 }
 
 bt_norwegian_colonialism = {
-	slot = 2
+	slot = 1
 	generic = no
 	ai = yes
 	potential = {
@@ -230,45 +304,9 @@ bt_norwegian_colonialism = {
 	}
 	has_country_shield = yes
 	
-	nor_retake_iceland = {
-		icon = mission_invade_island
-		required_missions = { nor_win_independence }
-		position = 2
-		provinces_to_highlight = {
-			OR = {
-				province_id = 371
-				province_id = 370
-			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-		}
-		trigger = {
-			owns_core_province = 370
-			owns_core_province = 371
-			#FIX LATER
-		}
-		effect = {
-			#Alt-hist names, two sons of a certain Erik.
-			define_explorer = {
-				name = "Þorsteinn Eiríksson"
-				fire = 3
-				shock = 3
-				manuever = 4
-				siege = 0
-			}
-			define_conquistador = {
-				name = "Þorvaldr Eiríksson"
-				fire = 3
-				shock = 3
-				manuever = 3
-				siege = 0
-			}
-		}
-	}
 	nor_colonize_greenland = {
 		icon = mission_colonial
-		required_missions = { nor_retake_iceland }
+		required_missions = { }
 		position = 4
 		provinces_to_highlight = {
 			OR = {
@@ -403,16 +441,16 @@ bt_norwegian_colonialism = {
 	}
 }
 
-bt_norwegian_colonialism_2 = {
-	slot = 3
-	generic = no
-	ai = yes
-	potential = {
-		tag = NOR
-	}
-	has_country_shield = yes
-		
-	#nor_colonize_helluland = {
+#bt_norwegian_colonialism_2 = {
+#	slot = 3
+#	generic = no
+#	ai = yes
+#	potential = {
+#		tag = NOR
+#	}
+#	has_country_shield = yes
+#		
+#	#nor_colonize_helluland = {
 	#	icon = mission_establish_high_seas_navy
 	#	position = 6 #Past Generic missions
 	#	required_missions = { nor_colonize_markland }
@@ -438,7 +476,7 @@ bt_norwegian_colonialism_2 = {
 	#		}
 	#	}
 	#}
-}
+#}
 
 bt_norwegian_colonialism_3 = {
 	slot = 4
@@ -451,7 +489,7 @@ bt_norwegian_colonialism_3 = {
 	
 	nor_colonize_greater_ireland = {
 		icon = mission_acadian_beach
-		position = 6 #Past generic missions
+		position = 7 #Past generic missions
 		required_missions = { nor_conquer_ireland }
 		provinces_to_highlight = {
 			colonial_region = colonial_canada
@@ -488,6 +526,7 @@ bt_norwegian_british_isles = {
 	has_country_shield = yes
 	
 	nor_control_orkney = {
+		position = 3
 		icon = mission_assemble_an_army
 		required_missions = { }
 		provinces_to_highlight = {
@@ -506,8 +545,13 @@ bt_norwegian_british_isles = {
 			owns_core_province = 1978
 		}
 		effect = {
-			#Claims
-			#give_permaclaims_for_mission = { mission=nor_conquer_the_isles }
+			kingdom_of_the_isles_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
 		}
 	}
 	nor_conquer_the_isles = {
@@ -530,8 +574,20 @@ bt_norwegian_british_isles = {
 				name = "nor_haakons_legacy"
 				duration = 5475
 			}
-			#Claims
-			#give_permaclaims_for_mission = { mission=nor_conquer_scotland }
+			highlands_area = { 
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+			lowlands_area = { 
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
 		}
 		
 	}
@@ -558,14 +614,40 @@ bt_norwegian_british_isles = {
 			}
 		}
 		effect = {
-			#Claims
-			#give_permaclaims_for_mission = { mission=nor_conquer_ireland }
+			munster_area = { 
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+			connacht_area = { 
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+			leinster_area = { 
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+			ulster_area = { 
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}	
 		}
 		
 	}
 	nor_conquer_ireland = {
 		icon = mission_unite_home_region
-		position = 5
+		position = 6
 		required_missions = { nor_conquer_scotland }
 		provinces_to_highlight = {
 			#nor_conquer_ireland_provinces = yes
@@ -624,15 +706,32 @@ bt_norwegian_british_isles = {
 		icon = mission_harald_hardrade
 		required_missions = { nor_conquer_ireland }
 		provinces_to_highlight = {
-			province_id = 1 #TEMPORARY
-			#OR = {
-			#	area = 
-			#}
+			OR = {
+				area = east_anglia_area
+				area = east_midlands_area
+				area = yorkshire_area
+				area = scottish_marches_area
+				area = west_midlands_area
+				area = home_counties_area
+				area = wessex_area
+			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				OR = {
+					area = east_anglia_area
+					area = east_midlands_area
+					area = yorkshire_area
+					area = scottish_marches_area
+					area = west_midlands_area
+					area = home_counties_area
+					area = wessex_area
+				}
+			}
 		}		
 		effect = {
 			add_country_modifier = {
@@ -648,6 +747,5 @@ bt_norwegian_british_isles = {
 				set_government_rank = 3
 			}
 		}
-		
 	}
 }

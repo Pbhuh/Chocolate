@@ -27,9 +27,9 @@ discovered_by = ottoman
 	religion = protestant
 } # Albert of Prussia became a protestant
 1618.8.28 = {
-	owner = BRA
-	controller = BRA
-	add_core = BRA
+	owner = TEU
+	controller = TEU
+	add_core = TEU
 } # Prussia in a personal union with Brandenburg
  # plague
 1701.1.18 = {

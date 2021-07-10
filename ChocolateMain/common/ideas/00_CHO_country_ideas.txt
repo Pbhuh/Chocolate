@@ -269,35 +269,36 @@ SCA_DAN_ideas = {
 	}
 	
 	trigger = {
+		always = no
 		tag = SCA
 		was_tag = DAN
 	}
 	free = yes		#will be added at load.
 
-	kalmar_union = {
+	sca_dan1 = {
 		diplomatic_reputation = 1
 		diplomatic_upkeep = 1
 	}
-	elective_monarchy_scandinavia = {
+	sca_dan2 = {
 		heir_chance = 0.5
 		land_morale = 0.05
 	}
-	nordic_rulers_legacy = {
+	sca_dan3 = {
 		shock_damage = 0.1
 		global_manpower_modifier = 0.1
 	}
-	old_naval_traditions = {
+	sca_dan4 = {
 		naval_morale = 0.1
 		disengagement_chance = 0.05
 	}
-	klaedekammer = {
+	sca_dan5 = {
 		naval_maintenance_modifier = -0.1
 		global_sailors_modifier = 0.1
 	}
-	swedish_steel = {
+	sca_dan6 = {
 		discipline = 0.10
 	}
-	den_danske_lov = {
+	sca_dan7 = {
 		build_cost = -0.1
 		global_unrest = -1
 	}
@@ -314,34 +315,35 @@ SCA_SWE_ideas = {
 	}
 	
 	trigger = {
+		always = no
 		tag = SCA
-		was_tag = DAN
+		was_tag = SWE
 	}
 	free = yes		#will be added at load.
 
-	kung_och_riksdag = {
+	sca_swe1 = {
 		legitimacy = 1
 		possible_policy = 1
 	}
-	hakkapelitta = {
+	sca_swe2 = {
 		cavalry_cost = -0.1
 	}
-	elective_monarchy_scandinavia = {
+	sca_swe3 = {
 		heir_chance = 0.5
 		land_morale = 0.05
 	}
-	old_naval_traditions = {
+	sca_swe4 = {
 		naval_morale = 0.1
 		disengagement_chance = 0.05
 	}
-	swedish_absolutism = {
+	sca_swe5 = {
 		stability_cost_modifier = -0.1
 		yearly_absolutism = 1
 	}
-	produktplakatet = {
+	sca_swe6 = {
 		global_trade_goods_size_modifier = 0.1
 	}
-	swedish_steel = {
+	sca_swe7 = {
 		discipline = 0.10
 	}
 }
@@ -356,36 +358,37 @@ SCA_NOR_ideas = {
 		trade_steering = 0.20
 	}
 	
-	trigger = {		
+	trigger = {
+		always = no
 		tag = SCA
-		was_tag = DAN
+		was_tag = NOR
 	}
 	free = yes
 	
-	natural_seamanship = {
+	sca_nor1 = {
 		naval_morale = 0.20
 	}
-	call_of_our_forefathers = {
+	sca_nor2 = {
 		range = 0.33
 		may_explore = yes
 		colonists = 1
 	}
-	elective_monarchy_scandinavia = {
+	sca_nor3 = {
 		heir_chance = 0.5
 		land_morale = 0.05
 	}
-	nordic_rulers_legacy = {
+	sca_nor4 = {
 		shock_damage = 0.1
 		global_manpower_modifier = 0.1
 	}
-	seize_the_opportunity = {
+	sca_nor5 = {
  		global_trade_power = 0.1
 		global_ship_cost = -0.1
 	}
-	nor_fishing = {
+	sca_nor6 = {
 		production_efficiency = 0.1
 	}
-	write_new_sagas = {
+	sca_nor7 = {
 		prestige = 1
 		discipline = 0.025
 	}

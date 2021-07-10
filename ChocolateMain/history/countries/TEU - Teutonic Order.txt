@@ -173,3 +173,12 @@ change_estate_land_share = {
 1525.2.10 = {
 	government_rank = 2
 }
+
+1618.1.1 = {
+	religion = protestant
+	capital = 41
+	override_country_name = REFORMED_PRUSSIA
+	government = monarchy
+	add_government_reform = feudalism_reform
+	set_country_flag = reformed_teutonic_prussia_flag
+}
