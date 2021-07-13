@@ -711,7 +711,7 @@ emp_ned_slot2_ned_branch = { #Leiden
 			trade_company_west_africa = { 
 				has_discovered = ROOT
 			}
-			trade_company_south_africa = { 
+			colonial_south_africa = {
 				has_discovered = ROOT
 			}
 		}

@@ -1378,7 +1378,7 @@ trade_company_polynesia = {
 	}
 }
 
-trade_company_transorangia = {
+trade_company_south_africa = { #Reusing vanilla code
 	color = { 67 44 17 }
 	
 	provinces = {
