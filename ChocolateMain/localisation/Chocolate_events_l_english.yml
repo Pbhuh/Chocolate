@@ -106,6 +106,7 @@
  Chocolate_hab_hun.3.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well, but he was born after the death of his father. Through a string of lucky circumstances, we have once more been able to unify Hungary and Austria under a Habsburg Ruler. With him coming of legal age, he can be crowned King."
  Chocolate_hab_hun.3.a: "Crown Ladislaus King" 
  Chocolate_hab_hun.3.b: "Keep Janos Hunyadi." 
+ Chocolate_hab_hun.3.c: ""
  
  Chocolate_hab_hun.4.t: "Unrest amongst the Nobility" 
  Chocolate_hab_hun.4.desc: "The Nobles have become uneasy with our situation. They prefer a more capable ruler to take control. A nearby Habsburg Ruler could perhaps make a better ruler. He should take the Throne and defend the lands."
@@ -123,13 +124,13 @@
  Chocolate_hab_hun.500.b: "Stay and fight!"
 
  Chocolate_hab_hun.6.t: "Death of Ladislaus"
- Chocolate_hab_hun.6.desc: "The young Ladislaus has passed away and his advisor George of Poděbrady has been elected by the estates as the new King."
+ Chocolate_hab_hun.6.desc: "The young Ladislaus has passed away and his advisor George of Podebrady has been elected by the estates as the new King."
  Chocolate_hab_hun.6.a: "Glorious!"
 
  Chocolate_hab_hun.8.t: "The Young Ladislaus"
  Chocolate_hab_hun.8.desc: "Ladislaus Posthumus, the son of King Albrecht the Second, has recently been crowned the ruler in Austria and Hungary. He still holds a strong claim and since our nation has not yet elected a new ruler, we must now make a decision."
  Chocolate_hab_hun.8.a: "Elect Ladislaus King of Bohemia."
- Chocolate_hab_hun.8.b: "George Poděbrady makes a more suitable ruler"
+ Chocolate_hab_hun.8.b: "George Podebrady makes a more suitable ruler"
  Chocolate_hab_hun.8.c: "Keep the current situation"
 
  Chocolate_hab_hun.7.t: "Death of Ladislaus"
