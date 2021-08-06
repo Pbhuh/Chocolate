@@ -617,7 +617,7 @@ tributary_state = {
 			has_reform = celestial_empire
 			is_nomad = yes
 			religion_group = eastern
-			religion_group = muslim
+			#religion_group = muslim
 			technology_group = chinese
 			technology_group = polynesian_tech
 		}
