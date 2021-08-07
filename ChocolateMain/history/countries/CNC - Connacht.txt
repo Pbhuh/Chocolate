@@ -1,4 +1,4 @@
-#CON - Connacht
+#CNC - Connacht
 
 #Political Situation
 capital = 376

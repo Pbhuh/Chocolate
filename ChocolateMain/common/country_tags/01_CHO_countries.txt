@@ -87,7 +87,7 @@ WTR = "countries/Waterford.txt"
 WXF = "countries/Wexford.txt"
 MST = "countries/KingdomMunster.txt"
 ULT = "countries/KingdomUlster.txt"
-CON = "countries/KingdomConnacht.txt"
+CNC = "countries/KingdomConnacht.txt"
 LNS = "countries/KingdomLeinster.txt"
 
 #South Africa
