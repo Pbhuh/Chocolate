@@ -121,7 +121,7 @@
  MST_ADJ:0 "Munstrian"
  ULT:0 "Ulster"
  ULT_ADJ:0 "Ulstrian"
- CON:0 "Connacht"
+ CNC:0 "Connacht"
  CON_ADJ:0 "Connachtach"
  LNS:0 "Leinster"
  LNS_ADJ:0 "Leinstrian" 

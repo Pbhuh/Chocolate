@@ -163,7 +163,7 @@ country_decisions = { #Formable nations for Ireland
 			capital_scope = { area = connacht_area }
 			NOT = { tag = HLR }
 			NOT = { tag = PAP }
-			NOT = { exists = CON }
+			NOT = { exists = CNC }
 			NOT = { tag = IRE }
 			NOT = { tag = ENG }
 			NOT = { tag = GBR }
@@ -198,7 +198,7 @@ country_decisions = { #Formable nations for Ireland
 		}
 		
 		effect = {
-			change_tag = CON
+			change_tag = CNC
 			remove_non_electors_emperors_from_empire_effect = yes
 			swap_non_generic_missions = yes
 			if = {
