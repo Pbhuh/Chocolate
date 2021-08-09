@@ -1,7 +1,6 @@
 #Primarily Serbian
 118 = "Rim"
 137 = "Dubrovnik"
-140 = "Bosna"
 142 = "Krf"
 143 = "Valona"
 144 = "Epir"
