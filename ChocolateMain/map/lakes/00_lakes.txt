@@ -33,8 +33,8 @@ lake = {
 	#height = 3
 }
 
-#Test
+#Greek Lakes
 lake = {
-	triangle_strip = { 3126 1344 3128 1344 3127 1340 }
+	triangle_strip = { 3126 1344 3130 1344 3127 1340 3129 1340 3132 1342 3135 1340 3132 1337}
 	height = 24 
 }
