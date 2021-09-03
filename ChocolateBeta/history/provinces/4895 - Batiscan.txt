@@ -1,0 +1,16 @@
+# No previous file for Batiscan
+
+culture = algonquin
+religion = totemism
+capital = "Batiscan"
+trade_goods = unknown
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 2
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+tribal_owner = AGQ
+discovered_by = north_american
+

@@ -1,0 +1,957 @@
+#written by Pieter
+namespace = Chocolate_generic
+
+country_event = { #French Revolutionary Ideas
+	id = Chocolate_generic.1
+	title = Chocolate_generic.1.t
+	desc = Chocolate_generic.1.desc
+	picture = REVOLUTION_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		is_revolution_target = yes
+		#has_disaster = french_revolution
+		tag = FRA
+	}
+	
+	mean_time_to_happen = {
+		months = 1
+		#modifier = {
+		#	factor = 0.8
+		#	NOT = {
+		#		legitimacy = 80
+		#	}
+		#}
+	}
+	
+	immediate = { 
+		hidden_effect = {
+			swap_free_idea_group = yes
+		}
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.1.a
+	}
+}
+
+country_event = { #Form Virginia Colony
+	id = Chocolate_generic.2
+	title = Chocolate_generic.2.t
+	desc = Chocolate_generic.2.desc
+	picture = REVOLUTION_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			is_colonial_nation_of = ENG
+			is_colonial_nation_of = GBR
+		}
+		any_owned_province = {
+			OR = { 
+				area = chesapeake_area
+				area = carolinas_area
+				area = maryland_area
+			}
+		}
+		capital_scope = {
+			colonial_region = colonial_eastern_america
+		}
+		is_at_war = no
+	}
+	
+	mean_time_to_happen = {
+		months = 24
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.2.a
+		every_owned_province = {
+			limit = {
+				OR = {
+					area = chesapeake_area
+					area = carolinas_area
+					area = maryland_area
+					area = great_valley_area
+					area = south_carolina_area
+					area = south_carolina_piedmont_area
+					area = piedmont_north_america_area
+				}
+			}
+			cede_province = VIR
+			add_core = VIR
+			remove_core = ROOT
+		}
+		if = {
+			limit = { 
+				is_colonial_nation_of = ENG
+			}				
+			ENG = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = VIR
+				}
+			}
+		}
+		else = {
+			GBR = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = VIR
+				}
+			}
+		}
+	}
+}
+
+country_event = { #Form New England Colony
+	id = Chocolate_generic.3
+	title = Chocolate_generic.3.t
+	desc = Chocolate_generic.3.desc
+	picture = REVOLUTION_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			is_colonial_nation_of = ENG
+			is_colonial_nation_of = GBR
+		}
+		any_owned_province = {
+			OR = { 
+				area = maine_area
+				area = great_woods_area
+				area = massachusetts_bay_area
+				area = connecticut_valley_area
+			}
+		}
+		capital_scope = {
+			colonial_region = colonial_eastern_america
+		}
+		is_at_war = no
+	}
+	
+	mean_time_to_happen = {
+		months = 24
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.3.a
+		every_owned_province = {
+			limit = {
+				OR = {
+					area = maine_area
+					area = great_woods_area
+					area = massachusetts_bay_area
+					area = connecticut_valley_area
+				}
+			}
+			cede_province = NEW
+			add_core = NEW
+			remove_core = ROOT
+		}
+		if = {
+			limit = { 
+				is_colonial_nation_of = ENG
+			}				
+			ENG = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = NEW
+				}
+			}
+		}
+		else = {
+			GBR = {
+				create_subject = {
+					subject_type = crown_colony
+					subject = NEW
+				}
+			}
+		}
+	}
+}
+
+country_event = { #Update Teutonic Missions
+	id = Chocolate_generic.4
+	title = Chocolate_generic.4.t
+	desc = Chocolate_generic.4.desc
+	picture = REVOLUTION_eventPicture
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = TEU
+	}
+	
+	immediate = {
+		swap_non_generic_missions = yes
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.4.a
+	}
+}
+
+country_event = { #Rename South Munster > Desmond
+	id = Chocolate_generic.5
+	title = Chocolate_generic.5.t
+	desc = Chocolate_generic.5.desc
+	picture = REVOLUTION_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = MCM
+		DMS = {
+			exists = no
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 6
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.5.a
+		override_country_name = DESMOND
+	}
+}
+
+country_event = { #Form union with Other Bishoprics
+	id = Chocolate_generic.7
+	title = Chocolate_generic.7.t
+	desc = Chocolate_generic.7.desc
+	picture = RELIGION_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		government = theocracy
+		NOT = {
+			has_reform = monastic_order_reform
+			#skipping archbishoprics
+			tag = BRM
+			tag = SLZ
+			tag = MAG
+			is_elector = yes
+		}
+		is_part_of_hre = yes
+		is_subject = no
+	}
+	
+	immediate = {	
+		#hidden_effect = {
+			random_known_country = { 
+				limit = {
+					NOT = { tag = ROOT }
+					government = theocracy
+					NOT = {
+						has_reform = monastic_order_reform
+					}
+					primary_culture = ROOT
+					is_part_of_hre = yes
+					total_development = ROOT
+					ROOT = {
+						has_opinion = {
+							who = PREV
+							value = 50
+						}
+					}
+					is_subject = no
+					religion = ROOT
+				}
+				save_event_target_as = suitable_successor
+			}
+			if = {
+				limit = { NOT = { has_saved_event_target = suitable_successor } }
+				random_known_country = { 
+					limit = {
+						NOT = { tag = ROOT }
+						government = theocracy
+						NOT = {
+							has_reform = monastic_order_reform
+						}
+						is_part_of_hre = yes
+						total_development = ROOT
+						ROOT = {
+							has_opinion = {
+								who = PREV
+								value = 50
+							}
+						}
+						is_subject = no
+						religion = ROOT
+					}
+					save_event_target_as = suitable_successor
+				}
+			}
+		set_country_flag = CHO_decide_on_bishop
+		clr_country_flag = CHO_avoid_spam
+		#}
+	}
+	
+	
+		#if = {
+		#limit = { is_lesser_in_union = yes }
+		#	set_country_flag = CHO_was_in_previous_union
+		#	OVERLORD = {
+		#		save_event_target_as = CHO_current_overlord
+		#	}
+		#	if = {
+		#		limit = {
+		#			has_opinion = {
+		#				who = event_target:CHO_current_overlord
+		#				value = 50
+		#			}
+		#		}
+		#		event_target:CHO_current_overlord = {
+		#			save_event_target_as = suitable_successor
+		#		}
+		#	}
+		#	grant_independence = yes
+		#}
+	
+	option = { #Select our current Heir as successor
+		name = Chocolate_generic.7.a
+		ai_chance = { 
+			factor = 4 
+			modifier = { 
+				factor = 0.1
+				NOT = {
+					heir_adm = 2 
+					heir_dip = 2
+					heir_mil = 2
+				}
+			}
+		}
+		clr_country_flag = CHO_decide_on_bishop
+	}
+	
+	option = { #Join union with suitable nation
+		name = Chocolate_generic.7.b
+		trigger = {
+			has_saved_event_target = suitable_successor
+			NOT = {
+				government_rank = 2
+			}
+		}
+		ai_chance = { factor = 1 }
+		event_target:suitable_successor = { 
+			create_union = ROOT
+		}
+		clr_country_flag = CHO_decide_on_bishop
+	}
+}
+
+country_event = { #Reform Union
+	id = Chocolate_generic.70
+	title = Chocolate_generic.70.t
+	desc = Chocolate_generic.70.desc
+	picture = PRINCE_BISHOP_RESIGN_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		government = theocracy
+		is_part_of_hre = yes
+	}
+	
+	immediate = {
+		set_country_flag = CHO_decide_on_bishop
+		set_country_flag = CHO_avoid_spam
+		OVERLORD = {
+			save_event_target_as = CHO_current_overlord
+		}
+	}
+	
+	option = { #Select our current Heir as successor
+		name = Chocolate_generic.70.a
+		ai_chance = { 
+			factor = 4
+		}
+		clr_country_flag = CHO_decide_on_bishop
+		grant_independence = yes
+		country_event = {
+			id = Chocolate_generic.7
+		}
+	}
+	
+	option = { #Join union with previous union
+		name = Chocolate_generic.70.b
+		ai_chance = { 
+			factor = 1 
+			modifier = {
+				factor = 8
+				has_opinion = {
+					who = event_target:CHO_current_overlord
+					value = 50
+				}
+			}
+		}
+		#event_target:CHO_current_overlord = { 
+		#	create_union = ROOT
+		#}
+		clr_country_flag = CHO_decide_on_bishop
+	}
+}
+
+province_event = { #Burning White House
+	id = Chocolate_generic.8
+	title = Chocolate_generic.8.t
+	desc = Chocolate_generic.8.desc
+	picture = FEAST_eventPicture
+	
+	fire_only_once = yes
+	hidden = yes
+	
+	trigger = {
+		owned_by = USA
+		OR = {
+			controlled_by = GBR
+			controlled_by = ENG
+		}
+		has_great_project = {
+			type = white_house
+			tier = 1
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		if = { 
+			limit = { controlled_by = GBR }
+			GBR = { country_event = { id = Chocolate_generic.9 } }
+		}
+		else_if = { 
+			limit = { controlled_by = ENG }
+			ENG = { country_event = { id = Chocolate_generic.9 } }
+		}
+	}
+	
+	option = {
+		name = Chocolate_generic.8.a
+		ai_chance = { 
+			factor = 1
+		}
+	}
+}
+
+country_event = { #Burning White House
+	id = Chocolate_generic.9
+	title = Chocolate_generic.9.t
+	desc = Chocolate_generic.9.desc
+	picture = FEAST_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		OR = {
+			tag = GBR
+			tag = ENG
+		}
+	}
+	
+	option = { #Burn White House
+		name = Chocolate_generic.9.a
+		ai_chance = { 
+			factor = 10
+		}
+		USA = {
+			every_owned_province = {
+				limit = {
+					has_great_project = {
+						type = white_house
+						tier = 1
+					}
+				}
+				add_great_project_tier = {
+					type = white_house
+					tier = -1
+				}
+				add_base_tax = -2
+				add_base_production = -2
+				add_base_manpower = -2
+			}
+			add_opinion = {
+				who = root
+				modifier = burned_white_house
+			}
+		}
+		add_prestige = 10
+		add_country_modifier = {
+			name = diplo_rep_neg_1
+			duration = 3650
+		}
+	}
+	option = { #Leave it alone
+		name = Chocolate_generic.9.b
+		ai_chance = { 
+			factor = 1
+		}
+		add_prestige = 5
+		USA = { 
+			add_opinion = {
+			who = root
+			modifier = left_white_house
+			}
+		}
+	}
+}
+
+country_event = { #Create Chocolate for Belgium
+	id = Chocolate_generic.10
+	title = Chocolate_generic.10.t
+	desc = Chocolate_generic.10.desc
+	picture = FEAST_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			tag = BEL
+			primary_culture = flemish
+			primary_culture = wallonian
+		}
+		any_province = { 
+			trade_goods = cocoa
+			ROOT = {
+				has_discovered = PREV
+			}
+			trade_range = ROOT
+		}
+		owns = 92
+	}
+	
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.25
+			any_owned_province = {
+				trade_goods = cocoa
+			}
+		}
+	}
+	
+	option = { #Chocolate is being made in Brussels
+		name = Chocolate_generic.10.a
+		ai_chance = { 
+			factor = 10
+		}
+		add_treasury = -100
+		92 = {
+			change_trade_goods = cocoa
+			add_province_modifier = { 
+				name = CHO_belgian_chocolate
+				duration = -1 
+			}
+		}
+		
+	}
+	
+	option = { #We will keep our current tradegood
+		name = Chocolate_generic.10.b
+		ai_chance = {
+			factor = 0
+		}
+		add_prestige = -5
+	}
+}
+
+country_event = { #Create Chocolate for Switzerland
+	id = Chocolate_generic.11
+	title = Chocolate_generic.11.t
+	desc = Chocolate_generic.11.desc
+	picture = FEAST_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			tag = SWI
+			primary_culture = swiss
+			AND = { 
+				primary_culture = arpitan
+				capital_scope = {
+					area = romandie_area
+				}
+			}
+			primary_culture = rhaeto_romance
+		}
+		any_province = { 
+			trade_goods = cocoa
+			ROOT = {
+				has_discovered = PREV
+			}
+			trade_range = ROOT
+		}
+		OR = {
+			romandie_area = {
+				owned_by = ROOT
+			}
+			switzerland_area = {
+				owned_by = ROOT
+			}
+			three_leagues_area = {
+				owned_by = ROOT
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.25
+			any_owned_province = {
+				trade_goods = cocoa
+			}
+		}
+	}
+	
+	option = { #Chocolate is being made in random owned province
+		name = Chocolate_generic.11.a
+		ai_chance = { 
+			factor = 10
+		}
+		add_treasury = -100
+		random_owned_province = {
+			limit = { OR = { area = romandie_area area = switzerland_area area = three_leagues_area } }
+			change_trade_goods = cocoa
+			add_province_modifier = { 
+				name = CHO_swiss_chocolate
+				duration = -1 
+			}
+		}
+		
+	}
+	
+	option = { #We will keep our current tradegood
+		name = Chocolate_generic.11.b
+		ai_chance = {
+			factor = 0
+		}
+		add_prestige = -5
+	}
+}
+
+
+country_event = { #Set schools for Reformed
+	id = Chocolate_generic.12
+	title = Chocolate_generic.12.t
+	desc = Chocolate_generic.12.desc
+	picture = PROTESTANT_GREAT_REFORMER_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		religion = reformed
+	}
+	
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { OR = { tag = NED primary_culture = dutch primary_culture = flemish primary_culture = frisian } }
+				set_religious_school = {
+					group = christian
+					school = dutch_reformed_school
+				}
+			}
+			else_if = {
+				limit = { tag = ENG }
+				set_religious_school = {
+					group = christian
+					school = puritan_school
+				}
+			}
+			else_if = {
+				limit = { tag = SCO }
+				set_religious_school = {
+					group = christian
+					school = presbytarian_school
+				}
+			}
+			else_if = {
+				limit = { culture_group = french }
+				set_religious_school = {
+					group = christian
+					school = huguenots_school
+				}
+			}
+			else_if = {
+				limit = { primary_culture = swiss }
+				set_religious_school = {
+					group = christian
+					school = zwinglian_school
+				}
+			}
+			else = {
+				set_religious_school = {
+					group = christian
+					school = calvinist_school
+				}
+			}
+		}
+	}
+	
+	option = { #Our country becomes Reformed (basic starter school chosen)
+		name = Chocolate_generic.12.a
+		ai_chance = { 
+			factor = 1
+		}
+		tooltip = {
+			if = {
+				limit = { OR = { tag = NED primary_culture = dutch primary_culture = flemish primary_culture = frisian }}
+				set_religious_school = {
+					group = christian
+					school = dutch_reformed_school
+				}
+			}
+			else_if = {
+				limit = { tag = ENG }
+				set_religious_school = {
+					group = christian
+					school = puritan_school
+				}
+			}
+			else_if = {
+				limit = { tag = SCO }
+				set_religious_school = {
+					group = christian
+					school = presbytarian_school
+				}
+			}
+			else_if = {
+				limit = { culture_group = french }
+				set_religious_school = {
+					group = christian
+					school = huguenots_school
+				}
+			}
+			else_if = {
+				limit = { primary_culture = swiss }
+				set_religious_school = {
+					group = christian
+					school = zwinglian_school
+				}
+			}
+			else = {
+				set_religious_school = {
+					group = christian
+					school = calvinist_school
+				}
+			}
+		}
+	}
+}
+
+
+country_event = { #Reset Schools
+	id = Chocolate_generic.13
+	title = Chocolate_generic.13.t
+	desc = Chocolate_generic.13.desc
+	picture = PROTESTANT_GREAT_REFORMER_eventPicture
+	
+	hidden = yes
+	
+	trigger = {
+		OR = {
+			religious_school = {
+				group = christian
+				school = dutch_reformed_school
+			}
+			religious_school = {
+				group = christian
+				school = puritan_school
+			}
+			religious_school = {
+				group = christian
+				school = presbytarian_school
+			}
+			religious_school = {
+				group = christian
+				school = huguenots_school
+			}
+			religious_school = {
+				group = christian
+				school = zwinglian_school
+			}
+			religious_school = {
+				group = christian
+				school = calvinist_school
+			}
+		}
+		NOT = {
+			religion = reformed
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		hidden_effect = {
+			set_religious_school = {
+				group = christian
+				school = dummy_christian_school
+			}
+		}
+	}
+	
+	option = { #Clear Religious School
+		name = Chocolate_generic.13.a
+		ai_chance = { 
+			factor = 1
+		}
+		tooltip = {
+			set_religious_school = {
+				group = christian
+				school = dummy_christian_school
+			}
+		}
+	}
+}
+
+
+country_event = { #Startup Rename Styria
+	id = Chocolate_generic.90
+	title = Chocolate_generic.90.t
+	desc = Chocolate_generic.90.desc
+	picture = BATTLE_eventPicture
+	
+	hidden = yes
+	is_triggered_only = yes
+		
+	option = {
+		name = Chocolate_generic.90.a
+		ai_chance = { factor = 1 }
+		enable_hre_leagues = yes
+	}
+	
+}
+
+
+country_event = { #
+	id = Chocolate_generic.91
+	title = Chocolate_generic.91.t
+	desc = Chocolate_generic.91.desc
+	picture = BATTLE_eventPicture
+	
+	hidden = yes
+	
+	trigger = {
+		tag = STY
+		NOT = {
+			has_country_flag = use_missions_expanded_missions_instead_of_paradox
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+		
+	option = {
+		name = Chocolate_generic.91.a
+		ai_chance = { factor = 1 }
+		HAB = { 
+			set_country_flag = use_paradox_missions
+			 	swap_non_generic_missions = yes
+		}
+		STY = { 
+			set_country_flag = use_paradox_missions
+			 	swap_non_generic_missions = yes
+		}
+	}
+	
+}
+
+
+#Restore Default Names
+country_event = {
+	id = Chocolate_generic.92
+	title = "Chocolate_generic.92.t"
+	desc = "Chocolate_generic.92.d"
+	picture = COURT_eventPicture
+
+	trigger = {
+		OR = {
+			tag = STY
+			tag = TIR
+		}
+		NOT = {
+			dynasty = "von Habsburg"
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { #Restore Country Name
+		name = "Chocolate_generic.92.a"
+		restore_country_name = yes
+	}
+}
+
+
+country_event = { #Force Religion
+	id = Chocolate_generic.500
+	title = Chocolate_generic.500.t
+	desc = Chocolate_generic.500.desc
+	picture = REVOLUTION_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		always = no
+	}
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.500.a
+		change_religion = protestant
+	}
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.500.a
+		change_religion = reformed
+	}
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.500.a
+	}
+}
+
+country_event = { #Force Religion
+	id = Chocolate_generic.501
+	title = Chocolate_generic.501.t
+	desc = Chocolate_generic.501.desc
+	picture = REVOLUTION_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		always = no
+		is_part_of_hre = yes
+	}
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.501.a
+		change_religion = reformed
+	}
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_generic.501.a
+	}
+}
+

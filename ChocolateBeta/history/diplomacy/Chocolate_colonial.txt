@@ -1,0 +1,31 @@
+vassal = {
+	subject_type = colony
+	first = ENG
+	second = NEW
+	start_date = 1620.1.1
+	end_date = 1707.5.12 
+}
+
+vassal = {
+	subject_type = colony
+	first = GBR
+	second = NEW
+	start_date = 1707.5.12 
+	end_date = 1821.1.1
+}
+
+vassal = {
+	subject_type = colony
+	first = ENG
+	second = VIR
+	start_date = 1620.1.1
+	end_date = 1707.5.12 
+}
+
+vassal = {
+	subject_type = colony
+	first = GBR
+	second = VIR
+	start_date = 1707.5.12 
+	end_date = 1821.1.1
+}

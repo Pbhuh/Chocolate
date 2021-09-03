@@ -1,0 +1,86 @@
+#Poland
+fix_polish_cavalry = {
+	cavalry_power = 0.15
+}
+
+#Teutons
+teuton_cavalry = {
+	cavalry_power = 0.10
+}
+
+teu_convert_russia = {
+	missionaries = 1
+}
+
+teu_dealt_poland = {
+	land_morale = 0.10
+}
+
+teu_naval = {
+	naval_forcelimit_modifier = 0.1
+}
+
+#Netherlands
+
+ned_leuven_faculty = {
+	advisor_pool = 1
+	advisor_cost = -0.1
+}
+ned_franeker_faculty = {
+	advisor_pool = 1
+	advisor_cost = -0.1
+}
+
+#France
+french_chivalry = {
+	cavalry_power = 0.10
+}
+
+
+##################################################################################################
+##################################################################################################
+##################################################################################################
+# Dub's work
+##################################################################################################
+##################################################################################################
+##################################################################################################
+#Scandinavia flavour stuff
+
+swe_settled_finland = {
+	local_manpower_modifier = 0.20
+}
+swe_imperial_influence = {
+	spy_offence = 0.20
+	diplomatic_reputation = 1
+}
+swe_conquered_prussia = {
+	discipline = 0.03
+}
+swe_golden_age = {
+	all_power_cost = -0.05
+}
+dan_curtailed_hansa = {
+	legitimacy = 1
+	trade_efficiency = 0.1
+}
+dan_dominance_asserted = {
+	global_trade_power = 0.2
+}
+dan_sound_toll_strengthened = {
+	trade_efficiency = 0.2
+}
+nor_markland_timber = {
+	local_development_cost = -1			 #Meant to work with glacial + arctic modifiers, hence the size.
+}
+nor_haakons_legacy = {
+	legitimacy = 1
+	ae_impact = -0.1
+}
+nor_harder_than_hardrade = {
+	global_autonomy = -0.05
+	prestige = 1
+}
+
+dtt_bread_bonus_prod = {
+	trade_goods_size_modifier = 0.25
+}

@@ -1,0 +1,107 @@
+
+#Schools
+calvinist_scholar_modifier = {
+	religion_sub_modifier = yes # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+	expire_message_type = "RELIGIOUS_SCHOLAR_EXPIRY"
+	yearly_corruption = -0.1
+	tolerance_heretic = 2
+}
+
+dutch_reformed_scholar_modifier = {
+	religion_sub_modifier = yes # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+	expire_message_type = "RELIGIOUS_SCHOLAR_EXPIRY"
+	trade_efficiency = 0.05
+	tolerance_heretic = 2
+}
+
+zwinglian_scholar_modifier = {
+	religion_sub_modifier = yes # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+	expire_message_type = "RELIGIOUS_SCHOLAR_EXPIRY"
+	administrative_efficiency = 0.05
+	tolerance_heretic = 2
+}
+
+huguenots_scholar_modifier = {
+	religion_sub_modifier = yes # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+	expire_message_type = "RELIGIOUS_SCHOLAR_EXPIRY"
+	religious_unity = 0.2
+	tolerance_heretic = 2
+}
+
+puritan_scholar_modifier = {
+	religion_sub_modifier = yes # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+	expire_message_type = "RELIGIOUS_SCHOLAR_EXPIRY"
+	global_missionary_strength = 0.01
+	tolerance_heretic = -1 	
+	tolerance_own = 1
+}
+
+presbytarian_scholar_modifier = {
+	religion_sub_modifier = yes # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+	expire_message_type = "RELIGIOUS_SCHOLAR_EXPIRY"
+	tolerance_heretic = 2
+	global_unrest = -1
+}
+
+baptists_scholar_modifier = {
+	religion_sub_modifier = yes # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+	expire_message_type = "RELIGIOUS_SCHOLAR_EXPIRY"
+	missionaries = 1
+	tolerance_heretic = 1
+}
+
+dummy_christian_scholar_modifier = {
+	religion_sub_modifier = no # Will make icon placed next to religion modifier
+	religion = yes
+	is_scholar_modifier = yes # Tells the AI and will only show the alert if country has none
+}
+
+
+##################
+
+
+guns_of_urban_modifier = { #normally 33% but bit much
+	siege_ability = 0.25
+}
+
+guns_of_urban_light_modifier = {
+	siege_ability = 0.10
+}
+
+venetian_trade_modifier = {
+	global_ship_trade_power = 0.5
+}
+
+venetian_trade_light_modifier = {
+	global_ship_trade_power = 0.25
+}
+
+ab_spain_tercio_modifier = {
+	shock_damage_received = -0.3
+}
+
+ab_spain_tercio_light_modifier = {
+	shock_damage_received = -0.15
+}
+
+ab_mughal_artillery_modifier = {
+	artillery_cost = -0.5
+}
+
+ab_mughal_artillery_light_modifier = {
+	artillery_cost = -0.25
+}

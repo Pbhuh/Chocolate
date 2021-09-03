@@ -1,0 +1,25 @@
+#Old English, overwrites british.txt
+
+#Ireland
+372 = { "Tyrone" "Omagh" }
+373 = { "Dublin" "Dublin" }
+374 = { "Wicklow" "Wicklow" }
+375 = { "Clare" "Ennis" }
+376 = { "Galway" "Galway" }
+4118 = { "Cork" "Cork" }
+4119 = { "Sligo" "Sligo" }
+4120 = { "Kildare" "Kildare" }
+4121 = { "Iveagh" "Rathfriland" }
+4377 = { "Ossory" "Kilkenny" }
+4378 = { "Desmond" "Killarney" }
+4379 = { "Offaly" "Daingean" }
+4380 = { "Tirconnell" "Donegal" }
+5626 = { "Limerick" "Limerick" }
+5627 = { "Waterford" "Waterford" }
+5628 = { "Wexford" "Wexford"}
+5629 = { "Ormond" "Nenagh" }
+5630 = { "Fermanagh" "Enniskillen" }
+5631 = { "Monaghan" "Monaghan" }
+5632 = { "Antrim" "Belfast" }
+5633 = { "Twescard" "Coleraine" } 
+5634 = { "Mayo" "Kilmaine" }

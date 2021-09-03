@@ -1,0 +1,33 @@
+#5670 - Machadodorp/Bakoni
+#Area - 
+#Region - 
+
+#Core Details
+capital = "Moxomatsi"
+is_city = yes
+owner = BOK
+controller = BOK
+
+#Demographics
+culture = swati
+religion = shamanism
+
+#Development and Trade
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+
+#Cores and Occupation (Alphabetical after current)
+add_core = BOK
+
+#Other Political
+hre = no
+
+#Fort/Other Buildings
+
+#Special Modifiers
+
+#Discoveries
+
+#Histories

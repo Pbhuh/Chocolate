@@ -1,0 +1,112 @@
+# Order here is the priority for taking them, if trigger is true.
+
+CAS = {
+	NOT = { 
+		exists = SPA 
+		is_year = 1700
+	}
+}
+
+SPA = {
+	NOT = { 
+		exists = CAS
+		is_year = 1700
+	}
+}
+
+TUR = {
+	NOT = { 
+		is_year = 1700
+	}
+}
+
+RUS = {
+	always = yes
+}
+
+MOS = {
+	NOT = { 
+		exists = RUS
+	}
+}
+
+GBR = {
+	always = yes
+}
+
+ENG = {
+	NOT = { 
+		exists = GBR
+	}
+}
+
+FRA = {
+	always = yes
+}
+
+HAB = {
+	NOT = {
+		is_subject = yes
+		is_lesser_in_union = yes
+	}
+}
+
+STY = {
+	is_emperor = yes
+}
+
+PRU = {
+	is_year = 1700
+}
+
+NED = {
+	always = yes
+}
+
+POR = {
+	NOT = { 
+		is_year = 1700
+	}
+}
+
+MJZ = {
+	NOT = {
+		exists = QNG
+	}
+	NOT = {
+		exists = MCH
+	}
+}
+
+MCH = {
+	NOT = {
+		exists = QNG
+	}
+}
+
+QNG = {
+	always = yes
+}
+
+BRA = {
+	always = yes
+}
+SWE = {
+	NOT = { 
+		is_year = 1700
+	}
+}
+
+POL = {
+	NOT = {
+		exists = PLC
+	}
+}
+
+
+
+PLC = {
+	NOT = { 
+		is_year = 1700
+	}
+}

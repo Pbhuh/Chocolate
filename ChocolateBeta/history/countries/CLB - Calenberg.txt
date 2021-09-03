@@ -1,0 +1,30 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+technology_group = western
+primary_culture = lower_saxon
+religion = catholic
+capital = 1758 # Hannover
+
+
+1432.1.1 = { #newly established
+	monarch = {
+		name = "Wilhelm the Victorious"
+		dynasty = "von Welf"
+		birth_date = 1392.1.1
+		dip = 2
+		adm = 2
+		mil = 4
+	}
+}
+1600.1.1 = { religion = protestant } #uncertain on the date, but somewhere around this period
+1641.4.12 = {
+	monarch = {
+		name = "Christian Ludwig"
+		dynasty = "von Welf"
+		birth_date = 1622.2.25
+		dip = 1
+		adm = 0
+		mil = 4
+	}
+}

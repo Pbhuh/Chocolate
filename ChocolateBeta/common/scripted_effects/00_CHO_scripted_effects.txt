@@ -1,0 +1,175 @@
+#On_Monarch_Death On action effects
+CHO_calenberg_luneburg_inherit = {
+	#Burgundian succession stuff
+	if = {
+		limit = {
+			tag = LUN
+			is_year = 1600.1.1 #making sure it doesn't fire earlier
+			ai = yes
+			has_country_flag = CHO_inherit_by_Calenberg
+		}
+		CLB = { inherit = LUN }
+	}
+	else_if = {
+		limit = {
+			tag = LUN
+			is_year = 1600.1.1 #making sure it doesn't fire earlier
+			ai = no
+			has_country_flag = CHO_inherit_by_Calenberg
+		}
+		LUN = { inherit = CLB }
+	}
+}
+CHO_FrederickIII_dies_first = {
+	#Burgundian succession stuff
+	if = {
+		limit = { 
+			ai = yes 
+			OR = { 
+				tag = STY
+				tag = HAB
+			}				
+			has_country_flag = CHO_albrecht_friedrich_brothers 
+		}
+		if = {
+			limit = { has_heir = no }
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT restore_country_name = yes change_tag = ROOT }
+		}
+		else = {
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT restore_country_name = yes change_tag = ROOT }
+		}
+	}
+	else_if = {
+		limit = { 
+			ai = no 
+			OR = { 
+				tag = STY
+				tag = HAB
+			}				
+			has_country_flag = CHO_albrecht_friedrich_brothers 
+		}
+		if = {
+			limit = {
+				has_heir = no
+			}
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = albrechtVI }
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = GAU 
+				set_ruler = albrechtVI
+			}
+		}
+		else = {
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT change_tag = ROOT }
+		}
+	}
+}
+
+CHO_AlbrechtVI_dies_first = {
+	#Burgundian succession stuff
+	if = {
+		limit = { 
+			tag = GAU
+			has_country_flag = CHO_albrecht_friedrich_brothers
+			ai = yes
+		}
+		if = {
+			limit = {
+				STY = { exists = yes }
+				has_heir = no
+			}
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT }
+		}
+		else_if = {
+			limit = {
+				HAB = { exists = yes has_country_flag = CHO_albrecht_friedrich_brothers }
+				has_heir = no
+			}
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT }
+		}
+		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	}
+	else_if = {
+		limit = { 
+				tag = GAU
+				has_country_flag = CHO_albrecht_friedrich_brothers
+				has_heir = no
+				ai = no
+		}
+		if = {
+			limit = {
+				STY = { exists = yes }
+				has_heir = no
+			}
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = FrederickIII }
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = STY change_tag = STY
+				set_ruler = FrederickIII
+			}
+		}
+		else_if = {
+			limit = {
+				HAB = { exists = yes has_country_flag = CHO_albrecht_friedrich_brothers }
+				has_heir = no
+			}
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = FrederickIII }
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = HAB change_tag = HAB
+				set_ruler = FrederickIII
+			}
+		}
+		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	}
+}
+####
+#On Create Vassal
+CHO_add_vassal_modifier = {
+	if = {
+		limit = { FROM = { OR = { has_estate_privilege = estate_nobles_strong_duchies has_estate_privilege = estate_nobles_french_strong_duchies has_estate_privilege = estate_nobles_silesian_strong_duchies } } }
+		ROOT = {
+			add_country_modifier = { 
+				name = CHO_estate_privilege_vassal
+				duration = -1 
+			}
+		}
+	}
+	else_if = {
+		limit = { ROOT = { OR = { has_estate_privilege = estate_nobles_strong_duchies has_estate_privilege = estate_nobles_french_strong_duchies has_estate_privilege = estate_nobles_silesian_strong_duchies } } FROM = { is_vassal = yes } }
+		FROM = {
+			add_country_modifier = { 
+				name = CHO_estate_privilege_vassal
+				duration = -1 
+			}
+		}
+	}
+}
+
+clear_chocolate_flags = {
+	if = { limit = { OR = { tag = STY tag = GAU AND = { tag = HAB has_country_flag = CHO_albrecht_friedrich_brothers } } }
+	STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	}
+}
+
+merc_no_prof_loss = {
+	if = {
+		limit = {
+			#OR = {
+			#	has_country_modifier = hun_black_army
+			#	has_reform = black_army_reform
+			#}
+			any_hired_mercenary_company = {
+				home_province = {
+				province_id = 153
+				}
+			}
+		}
+		add_army_professionalism = 0.05
+	}
+}

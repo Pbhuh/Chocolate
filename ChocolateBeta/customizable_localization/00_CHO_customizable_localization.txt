@@ -1,0 +1,139 @@
+defined_text = {
+    name = GetPeasantsName
+
+    text = {
+        localisation_key = string_peasants
+        trigger = {
+           has_reform = peasants_republic
+        }
+    }
+	#text = {
+    #   localisation_key = string_serfdom
+    #    trigger = {
+	#		#has_estate_privilege = estate_peasants_serfdom
+	#	}
+    #}
+}
+defined_text = {
+    name = GetGuildsName
+
+    text = {
+        localisation_key = string_guilds
+        trigger = {
+		   always = yes
+        }
+    }
+}
+defined_text = {
+    name = GetTradersName
+
+    text = {
+        localisation_key = string_traders
+        trigger = {
+		   always = yes
+        }
+    }
+}
+defined_text = {
+    name = GetAristocratsName
+
+    text = {
+        localisation_key = string_aristocrats
+        trigger = {
+		   always = yes
+        }
+    }
+}
+
+
+defined_text = {
+    name = GetUniNameNetherlands
+
+    text = {
+        localisation_key = string_leuven
+        trigger = {
+		   primary_culture = flemish
+        }
+    }
+    text = {
+        localisation_key = string_leiden
+        trigger = {
+		   primary_culture = dutch
+        }
+    }
+    text = {
+        localisation_key = string_franeker
+        trigger = {
+		   primary_culture = frisian
+        }
+    }
+}
+
+defined_text = {
+	name = age_siege_ability
+	
+	text = {
+		localisation_key = age_siege_tur
+		trigger = {
+			tag = TUR
+		}
+	}
+	text = {
+		localisation_key = age_siege_others
+		trigger = {
+			NOT = { tag = TUR }
+		}
+	}
+}
+
+
+defined_text = {
+	name = age_venetian_trade
+	
+	text = {
+		localisation_key = age_trade_ven
+		trigger = {
+			tag = VEN
+		}
+	}
+	text = {
+		localisation_key = age_trade_others
+		trigger = {
+			NOT = { tag = VEN }
+		}
+	}
+}
+
+defined_text = {
+	name = age_spanish_tercio
+	
+	text = {
+		localisation_key = age_spanish_tercio_spa
+		trigger = {
+			tag = SPA
+		}
+	}
+	text = {
+		localisation_key = age_spanish_tercio_others
+		trigger = {
+			NOT = { tag = SPA }
+		}
+	}
+}
+
+defined_text = {
+	name = age_mughal_artillery
+	
+	text = {
+		localisation_key = age_indian_artillery_mug
+		trigger = {
+			tag = MUG
+		}
+	}
+	text = {
+		localisation_key = age_indian_artillery_others
+		trigger = {
+			NOT = { tag = MUG }
+		}
+	}
+}

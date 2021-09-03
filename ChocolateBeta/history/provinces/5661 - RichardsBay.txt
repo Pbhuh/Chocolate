@@ -1,0 +1,33 @@
+#5661 - Richards Bay/Amaqwabe
+#Area - 
+#Region - 
+
+#Core Details
+capital = "Mhlathuze" #Native River name
+is_city = yes
+owner = NGU
+controller = NGU
+
+#Demographics
+culture = nguni
+religion = shamanism
+
+#Development and Trade
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = fish
+
+#Cores and Occupation (Alphabetical after current)
+add_core = NGU
+
+#Other Political
+hre = no
+
+#Fort/Other Buildings
+
+#Special Modifiers
+
+#Discoveries
+
+#Histories

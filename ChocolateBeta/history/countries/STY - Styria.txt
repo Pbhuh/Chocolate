@@ -1,0 +1,57 @@
+government = monarchy
+add_government_reform = austrian_archduchy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = austrian
+capital = 1863	# Graz
+
+add_accepted_culture = slovene
+
+1386.7.10 = {
+	monarch = {
+		name = "Wilhelm I"
+		dynasty = "von Habsburg"
+		adm = 3
+		dip = 1
+		mil = 1
+	}
+}
+
+1406.7.16 = {
+	monarch = {
+		name = "Ernst I"
+		dynasty = "von Habsburg"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1424.6.11 = {
+	monarch = {
+		name = "Friedrich III"
+		dynasty = "von Habsburg"
+		birth_date = 1415.9.21
+		adm = 2
+		dip = 5
+		mil = 1
+	}
+	clear_scripted_personalities = yes
+	add_ruler_personality = careful_personality
+	override_country_name = INNER_AUSTRIA
+	set_country_flag = CHO_albrecht_friedrich_brothers
+}
+
+1444.11.11 = {
+	add_country_modifier = { 
+		name = extra_vassal_fix
+		duration = 7300 #20 years
+		hidden = yes
+	}
+	add_country_modifier = { 
+		name = reduced_liberty
+		duration = 7300 #20 years
+		hidden = yes
+	}	
+}

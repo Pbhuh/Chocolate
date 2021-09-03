@@ -1,0 +1,42 @@
+#5003 - Mark
+
+owner = KLE
+controller = KLE
+add_core = KLE
+culture = hannoverian
+religion = catholic
+trade_goods = cloth
+capital = "Hamm"
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+
+hre = yes
+
+1610.1.1 = {
+	owner = PAL
+	controller = PAL
+	add_core = PAL
+	remove_core = KLE
+} # Berg is inherited by Pfalsz-Neuenburg
+1648.10.24 = { owner = BRA controller = BRA add_core = BRA remove_core = PAL } # Peace of Münster/Westphalia
+1795.1.1 = { controller = FRA } # Occupied by French troops
+1796.9.7 = { owner = FRA add_core = FRA remove_core = BAV }
+1806.7.12 = {
+	owner = BRG
+	controller = BRG
+	add_core = BRG
+	remove_core = FRA
+	hre = no
+} # The Holy Roman Empire is dissolved. Grand Duchy of Berg
+1813.10.19 = {
+	owner = PRU
+	controller = PRU
+	add_core = PRU
+	remove_core = BRG
+} # Battle of Leipzig

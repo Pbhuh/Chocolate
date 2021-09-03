@@ -1,0 +1,96 @@
+estate_traders =
+{
+	icon = 13
+
+	# If true, country will get estate
+	trigger = {	
+		OR = {
+			has_reform = veche_republic
+			has_government_attribute = is_merchant_republic
+			has_reform = trading_city
+		}
+	}
+
+	# These scale with loyalty & power
+	
+	country_modifier_happy = {
+	}
+	country_modifier_neutral = {
+	}	
+	country_modifier_angry = {
+	}
+	land_ownership_modifier = {
+	}
+
+	province_independence_weight = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			culture_group = owner
+			religion_group = owner
+		}
+		modifier = {
+			factor = 1.5
+			base_manpower = 5
+		}
+		modifier = {
+			factor = 0.75
+			development = 20
+		}
+		modifier = {
+			factor = 0.5
+			NOT = { is_state_core = owner }
+		}
+	}
+
+	# Influence modifiers
+	base_influence = 0
+	
+	#Alternative naming of estates
+	#custom_name = {
+	#	desc = estate_beys
+	#	trigger = {
+	#		technology_group = ottoman
+	#	}
+	#}
+	
+	color = { 200 0 50 }
+	
+	privileges = {
+	}
+
+	agendas = {	
+		estate_traders_build_trade_building_in_y
+		estate_traders_build_port_building_in_y
+		estate_traders_build_manufactory_in_y
+		estate_traders_build_university_in_y
+		estate_traders_hire_advisor
+		estate_traders_fire_advisor
+		estate_traders_pay_off_loans
+		estate_traders_restore_republican_tradition
+		estate_traders_restore_currency
+		estate_traders_recovery_from_hyperinflation
+		estate_traders_increase_trade_power_in_X
+		estate_traders_access_sea
+		estate_traders_build_a_fleet
+		estate_traders_bigger_fleet_than_rival
+		estate_traders_improve_dip_rep
+		estate_traders_get_cash
+		estate_traders_discover_X_in_america
+		estate_traders_colonise_X
+		estate_traders_colonise_more_X
+		estate_traders_colonial_nation
+		estate_traders_expand_trade_company
+		estate_traders_trade_post_in_india
+		estate_traders_trade_post_in_malacca
+		estate_traders_trade_post_in_china
+		estate_traders_silk_trade
+		estate_traders_spice_trade
+		estate_traders_tea_trade
+		estate_traders_reduce_corruption
+		estate_traders_protect_against_piracy
+		estate_traders_develop_x
+	}
+	
+	influence_from_dev_modifier = 1.0
+}

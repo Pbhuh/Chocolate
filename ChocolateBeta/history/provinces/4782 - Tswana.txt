@@ -1,0 +1,15 @@
+#4782 - Zeerust/Kaditshwene
+
+culture = tswana
+religion = shamanism #Fetishism
+capital = "Kaditshwene"
+trade_goods = copper
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+is_city = yes
+owner = TSW
+controller = TSW
+add_core = TSW

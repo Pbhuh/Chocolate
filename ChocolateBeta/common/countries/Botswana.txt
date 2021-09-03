@@ -1,0 +1,42 @@
+#Botswana
+
+graphical_culture = africangfx
+
+color = { 140 218 251 }
+
+preferred_religion = shamanism
+
+historical_idea_groups = { 
+	defensive_ideas
+	economic_ideas
+	trade_ideas
+	quality_ideas
+	religious_ideas
+	offensive_ideas
+	influence_ideas
+	expansion_ideas
+}
+
+historical_units = {
+	african_clubmen
+	bantu_tribal_warfare
+	bantu_plains_warfare
+	bantu_gunpowder_warfare
+	westernized_bantu
+	african_western_franchise_warfare
+	african_somali_cavalry
+	african_abyssinian_cavalry
+	african_abyssinian_light_cavalry
+	african_hussar
+	african_dragoon		
+}
+
+monarch_names = { }
+
+leader_names = { }
+
+ship_names = { }
+
+army_names = { }
+
+fleet_names = { }

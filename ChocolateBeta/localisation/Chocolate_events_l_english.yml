@@ -1,0 +1,191 @@
+﻿l_english:
+ 
+ #EVENTS
+ 
+ Chocolate_generic.1.t: "The Revolution" 
+ Chocolate_generic.1.desc: "With the revolution in full swing we must change our traditions and ambitions and lead our nation to glory!"
+ Chocolate_generic.1.a: "For the People!" 
+ 
+ Chocolate_generic.2.t: "Colony of Virginia" 
+ Chocolate_generic.2.desc: "With our recent colonialization of the Eastern American Coast, a new colony has formed."
+ Chocolate_generic.2.a: "Glorious!" 
+ 
+ Chocolate_generic.3.t: "Colony of New England" 
+ Chocolate_generic.3.desc: "With our recent colonialization of the Eastern American Coast, a new colony has formed."
+ Chocolate_generic.3.a: "Glorious!" 
+ 
+ Chocolate_generic.4.t: "The Earldom of Desmond is no more!" 
+ Chocolate_generic.4.desc: "With the Earldom of Desmond gone, there is nothing stopping us from reclaiming our title of Kings of Desmond."
+ Chocolate_generic.4.a: "Our name will henceforth be Desmond!" 
+ 
+ Chocolate_generic.7.t: "The Next Bishop"
+ Chocolate_generic.7.desc: "While we already have a successor to the bishopric, we can instead opt to elect a foreign bishop as our new bishop"
+ Chocolate_generic.7.a: "We shall keep our current heir as successor."
+ Chocolate_generic.7.b: "Join into a temporary union with the preferred bishop."
+ 
+ Chocolate_generic.70.t: "Renewal of the Union"
+ Chocolate_generic.70.desc: "With the death of the last bishop, our union has been broken. We must now decide whether or not we want to stay as a subject or go our own path."
+ Chocolate_generic.70.a: "We will go on our own."
+ Chocolate_generic.70.b: "We shall renew our Union."
+ 
+ Chocolate_generic.9.t: "Burning of Washington"
+ Chocolate_generic.9.desc: "The Burning of Washington was a British invasion of Washington City, the capital of the United States, during the Chesapeake Campaign of the War of 1812. Following the defeat of American forces at the Battle of Bladensburg on August 24, 1814, a British force led by Major General Robert Ross marched to Washington. That night, British forces set fire to multiple government and military buildings, including the White House, the Capitol building, as well as other facilities of the U.S. government. The attack was in part a retaliation for the recent American destruction of Port Dover in Upper Canada, as well as American forces burning and looting the capital of Upper Canada the previous year."
+ Chocolate_generic.9.a: "Light it on Fire"
+ Chocolate_generic.9.b: "Leave it alone"
+ 
+ Chocolate_generic.10.t: "Belgian Chocolate"
+ Chocolate_generic.10.desc: "Our merchants have recently come across a new fruit they named Cocoa, while it looks very unpleasant to eat. The merchants tell us that with the right ingredients, you can make a delicious sweet."
+ Chocolate_generic.10.a: "We must allow our citizens to produce this new delicacy."
+ Chocolate_generic.10.b: "We won't eat from this clearly poisonous fruit"
+ 
+ Chocolate_generic.11.t: "Swiss Chocolate"
+ Chocolate_generic.11.desc: "Our merchants have recently come across a new fruit they named Cocoa, while it looks very unpleasant to eat. The merchants tell us that with the right ingredients, you can make a delicious sweet."
+ Chocolate_generic.11.a: "We must allow our citizens to produce this new delicacy."
+ Chocolate_generic.11.b: "We won't eat from this clearly poisonous fruit"
+ 
+ Chocolate_generic.12.t: "Reformist Schools of Thought"
+ Chocolate_generic.12.desc: "With our recent conversion to the Reformed Faith we have chosen the most suitable school of thought for our nation."
+ Chocolate_generic.12.a: "We will be dedicated to this school."
+ 
+ #
+ Chocolate_railroad.1.t: "The Bishop of Liège"
+ Chocolate_railroad.1.desc: "With our friendly relations with and influence over the Pope, we can arrange that a friendly noble becomes the Bishop there, giving us influence over the Bishopric."
+ Chocolate_railroad.1.a: "Louis de Bourbon seems like an excellent choice."
+ Chocolate_railroad.1.b: "We won't interfere with the affairs of Liège."
+ 
+ Chocolate_railroad.5.t: "The Sale of Fribourg" 
+ Chocolate_railroad.5.desc: "Our influence over Fribourg is declining and the Savoyards are getting more and more influence over them. They might be willing to purchase the lands from us."
+ Chocolate_railroad.5.a: "Offer to Sell Fribourg to Savoy" 
+ Chocolate_railroad.5.b: "We don't need any more money." 
+
+ Chocolate_railroad.500.t: "The Sale of Fribourg" 
+ Chocolate_railroad.500.desc: "With the dwindling influence of Further Austria over Fribourg, they have opted to offer us to buy it instead."
+ Chocolate_railroad.500.a: "We will purchase Fribourg" 
+ Chocolate_railroad.500.b: "We see no need of this province" 
+
+ Chocolate_railroad.6.t: "Oath of Allegiance to Poland" 
+ Chocolate_railroad.6.desc: "Ever since the Second Peace of Thorn, the Polish kings demand we swear an Oath of Allegiance to the Polish King."
+ Chocolate_railroad.6.a: "Repledge our Allegiance" 
+ Chocolate_railroad.6.b: "It's time we no longer bow down to them." 
+ 
+ Chocolate_railroad.8.t: "The silting of the Zwin Estuary"
+ Chocolate_railroad.8.desc: "The Zwin estuary has been the gateway for Brugge to the sea, however, recent natural events have made it silt up more and more. If we do not do something then Brugge will fall as the primary center of trade of the lowlands."
+ Chocolate_railroad.8.a: "We cannot afford to spend money to keep the Zwin estuary from silting up."
+ Chocolate_railroad.8.b: "We must dig a new canal to never have to deal with the issue again."
+ 
+ Chocolate_railroad.80.t: "The silting of the Zwin Estuary"
+ Chocolate_railroad.80.desc: "The Zwin estuary has been the gateway for Brugge to the sea, however, recent natural events have made it silt up more and more. With Brugge out of the picture, our city of Antwerp has now grown massively."
+ Chocolate_railroad.80.a: "Great!"
+ 
+ Chocolate_railroad.9.t: "The Sacking of Antwerp"
+ Chocolate_railroad.9.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. Our city has been devastated and merchants are fleeing."
+ Chocolate_railroad.9.a: "There is nothing we can do."
+ Chocolate_railroad.9.b: "We must rebuild the city and maintain it's importance in the lowlands."
+ 
+ Chocolate_railroad.90.t: "The Sacking of Antwerp"
+ Chocolate_railroad.90.desc: "While Antwerp is a primary center of trade for the lowlands, the recent wars have taken their toll. With the city devastated and merchants fleeing, the center of trade has moved North to Amsterdam."
+ Chocolate_railroad.90.a: "Great!"
+
+ #Chocolate Hab Hun Events
+ 
+ #Chocolate_railroad.1.name: "Ladislaus Posthumus, Ruler of Hungary and Austria" 
+ #Chocolate_railroad.1.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well, but he was born after the death of his father. Through a string of lucky circumstances, we have once more been able to unify Hungary and Austria under a Habsburg Ruler. All is not well though, the Styrian Duke Frederick III has laid claim on most of the Austrian Lands."
+ #Chocolate_railroad.1.a: "We have no need of the Austrian Lands any longer." 
+ #Chocolate_railroad.1.b: "We won't surrender an Inch." 
+ 
+ Chocolate_hab_hun.1.name: "End of Styrian Control over Ladislaus" 
+ Chocolate_hab_hun.1.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well. However, he is held by his Regent, the Archduke of Styria. We must demand his return to Hungary."
+ Chocolate_hab_hun.1.a: "Liberate Ladislaus" 
+ Chocolate_hab_hun.1.b: "Give Styria all of Austria to keep them satisfied." 
+ 
+ Chocolate_hab_hun.2.t: "Treachery in Austria" 
+ Chocolate_hab_hun.2.desc: "With our nephew Ladislaus Postumus elected as king in Hungary, he has taken Austria Proper with him. There is an eminent risk of these lands to fall to Hungary."
+ Chocolate_hab_hun.2.a: "We cannot allow this." 
+ 
+ Chocolate_hab_hun.3.t: "Ladislaus Posthumus, Ruler of Hungary and Austria" 
+ Chocolate_hab_hun.3.desc: "Ladislaus Posthumus, as the son of King Albert had a great position to become King as well, but he was born after the death of his father. Through a string of lucky circumstances, we have once more been able to unify Hungary and Austria under a Habsburg Ruler. With him coming of legal age, he can be crowned King."
+ Chocolate_hab_hun.3.a: "Crown Ladislaus King" 
+ Chocolate_hab_hun.3.b: "Keep Janos Hunyadi." 
+ Chocolate_hab_hun.3.c: ""
+ 
+ Chocolate_hab_hun.4.t: "Unrest amongst the Nobility" 
+ Chocolate_hab_hun.4.desc: "The Nobles have become uneasy with our situation. They prefer a more capable ruler to take control. A nearby Habsburg Ruler could perhaps make a better ruler. He should take the Throne and defend the lands."
+ Chocolate_hab_hun.4.a: "We must accept their wishes." 
+ Chocolate_hab_hun.4.b: "We have no concern about some random Nobles." 
+
+ Chocolate_hab_hun.5.t: "Hunyadi's Children" 
+ Chocolate_hab_hun.5.desc: "With Ladislaus crowned king, the troubles aren't over yet. With Hunyadi's popularity still being great, it's best if we were to get rid of his children."
+ Chocolate_hab_hun.5.a: "Imprison the children"
+ Chocolate_hab_hun.5.b: "We have no to imprison them." 
+
+ Chocolate_hab_hun.500.t: "Michael Szilágyi is Gaining Ground"
+ Chocolate_hab_hun.500.desc: "With Michael Szilágyi gaining ground, there is not that much time to make a decision, either Ladislaus flees or he has a chance to be captured and executed."
+ Chocolate_hab_hun.500.a: "Flee to Prague!"
+ Chocolate_hab_hun.500.b: "Stay and fight!"
+
+ Chocolate_hab_hun.6.t: "Death of Ladislaus"
+ Chocolate_hab_hun.6.desc: "The young Ladislaus has passed away and his advisor George of Podebrady has been elected by the estates as the new King."
+ Chocolate_hab_hun.6.a: "Glorious!"
+
+ Chocolate_hab_hun.8.t: "The Young Ladislaus"
+ Chocolate_hab_hun.8.desc: "Ladislaus Posthumus, the son of King Albrecht the Second, has recently been crowned the ruler in Austria and Hungary. He still holds a strong claim and since our nation has not yet elected a new ruler, we must now make a decision."
+ Chocolate_hab_hun.8.a: "Elect Ladislaus King of Bohemia."
+ Chocolate_hab_hun.8.b: "George Podebrady makes a more suitable ruler"
+ Chocolate_hab_hun.8.c: "Keep the current situation"
+
+ Chocolate_hab_hun.7.t: "Death of Ladislaus"
+ Chocolate_hab_hun.7.desc: "The young Ladislaus has passed away and Friedrich's Brother Albrecht has taken over Upper Austria. He lays claim on Lower Austria as well. This could lead to a very dicey situation."
+ Chocolate_hab_hun.7.a: "We shall take some time to weigh our options."
+ 
+ Chocolate_hab_hun.700.t: "Albrecht's claims on Austria"
+ Chocolate_hab_hun.700.desc: "After Ladislaus death and with Albrecht claiming most of Austria. We must now decide whether or not to take action and retake this land and reunite the Austrian lands once more."
+ Chocolate_hab_hun.700.a: "We need to force Albrecht to surrender Austria."
+ Chocolate_hab_hun.700.b: "We cannot afford a war right now."
+ 
+ Chocolate_hab_hun.701.t: "Siege of Vienna"
+ Chocolate_hab_hun.701.desc: "With our forces finally winning the Siege of Vienna, we can force Friedrich to give up this war."
+ Chocolate_hab_hun.701.a: "This is a reasonable peace."
+ Chocolate_hab_hun.701.b: "We must continue the war for a more favorable peace."
+ 
+ Chocolate_hab_hun.702.t: "Death of Albrecht"
+ Chocolate_hab_hun.702.desc: "Word has reached us that Albrecht has passed away. We are the primary benefactor of his death and will inherit most of his domains."
+ Chocolate_hab_hun.702.a: "We shall no longer have to deal with him."
+
+ #War Events
+ 
+ Chocolate_war.1.t: "Old Zürich War"
+ Chocolate_war.1.desc: "The Old Zürich War was a war fought over the inheritance of the Counts of Toggenburg. The conflict has been raging since 1440 and it's time to finish the matter once and for all."
+ Chocolate_war.1.a: "Force Zürich to submit."
+ Chocolate_war.1.b: "We cannot afford to continue this war."
+ 
+ Chocolate_war.2.t: "The end of the Old Zürich War"
+ Chocolate_war.2.desc: "Since conflict has been raging since 1440 and both sides are exhausted, it's time to put this matter to an end."
+ Chocolate_war.2.a: "Find a suitable treaty"
+ Chocolate_war.2.b: "Continue this war."
+ 
+ Chocolate_war.3.t: "Franco-Spanish War"
+ Chocolate_war.3.desc: "Since 1635 our nation has been at war with Spain. We have to make a decision whether we wanna keep fighting them or if we should just create a favorable peace treaty"
+ Chocolate_war.3.a: "We must secure all our goals!"
+ Chocolate_war.3.b: "Our armies are too exhausted and we must simply gain a favorable treaty."
+ 
+ Chocolate_war.4.t: "Treaty of the Pyrenees"
+ Chocolate_war.4.desc: "The Treaty of the Pyrenees was signed on 7 November 1659, and ended the 1635 to 1659 Franco-Spanish war. Negotiations were conducted on Pheasant Island, situated in the middle of the Bidasoa river on the border between the two countries, which has remained a French-Spanish condominium ever since. It was signed by Louis XIV of France and Philip IV of Spain, as well as their chief ministers, Cardinal Mazarin and Don Luis Méndez de Haro."
+ Chocolate_war.4.a: "Sign the Treaty"
+ Chocolate_war.4.b: "Continue the War!"
+ 
+ Chocolate_war.5.t: "Second Peace of Thorn"
+ Chocolate_war.5.desc: "The Second Peace of Thorn was a peace treaty signed in the Hanseatic city of Thorn on 19 October 1466 between the Polish king Casimir IV Jagiellon and the Teutonic Knights, which ended the Thirteen Years' War, the longest of Polish–Teutonic wars. The treaty was signed in the Artus Court and afterward a mass was held in the Gothic Franciscan Church of the Assumption of the Blessed Virgin Mary to celebrate the peace treaty."
+ Chocolate_war.5.a: "Sign the Treaty."
+ Chocolate_war.5.b: "Continue the War!"
+ 
+ Chocolate_war.6.t: "The Matter of the Teutons"
+ Chocolate_war.6.desc: "With the Second Peace of Thorn, we must now make a decision what to do with the remaining Teutons."
+ Chocolate_war.6.a: "Force them to become a March of us."
+ Chocolate_war.6.b: "Leave them be."
+ 
+ Chocolate_war.7.t: "Wars of Liège"
+ Chocolate_war.7.desc: "The populous grows more restless by the day as the Burgundian Appointed Bishop is not supported by the people, who see it for the illegitimate act is was."
+ Chocolate_war.7.a: "We must overthrow the Burgundian Rule and declare our independance once more!"
+ Chocolate_war.7.b: "We stand behind the Bishop"
+ 
+ #Second Peace of Thorn (1466)
