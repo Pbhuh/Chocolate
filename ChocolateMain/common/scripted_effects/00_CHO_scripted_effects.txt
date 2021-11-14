@@ -41,20 +41,6 @@ CHO_FrederickIII_dies_first = {
 			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = albrechtVI }
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = GAU }
 		}
-		else_if = {
-			limit = {
-				OR = {
-					has_heir = no
-					has_heir_flag = AlbrechtBrother
-				}
-				GAU = { ai = no }
-			}
-			GAU = { 
-				clr_country_flag = CHO_albrecht_friedrich_brothers 
-				switch_tag = STY 
-				kill_ruler = yes
-			}
-		}
 		else = {
 			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }

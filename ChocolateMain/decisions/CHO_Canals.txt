@@ -40,8 +40,8 @@ country_decisions = {
 			treasury = 30000
 		}
 		effect = {
-			2100 = {	# Panama
-				add_great_project = palk_strait
+			2100 = {	# stuff
+				add_great_project = { type = palk_strait instant = yes }
 			}
 		}
 		ai_will_do = {

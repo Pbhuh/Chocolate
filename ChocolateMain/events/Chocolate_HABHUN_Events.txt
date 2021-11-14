@@ -262,48 +262,6 @@ country_event = { #Matyas Uncle Occupies lots of territory
 	}
 }
 
-country_event = { #Kill Ladislaus in Bohemia
-	id = Chocolate_hab_hun.6
-	title = Chocolate_hab_hun.6.t
-	desc = Chocolate_hab_hun.6.desc
-	picture = CONQUEST_eventPicture
-	
-	is_triggered_only = yes
-	
-	trigger = {
-		tag = BOH
-		OR = {
-			has_ruler = "Ladislaus Postumus"
-			has_heir = "Ladislaus Postumus"
-		}
-	}
-	
-	immediate = {
-		hidden_effect = {
-			if = {
-				limit = { has_ruler = "Ladislaus Postumus" }
-				kill_ruler = yes
-				set_ruler = GeorgePodybradyExiled
-			}
-			else_if = {
-				limit = { has_heir = "Ladislaus Postumus" }
-				kill_heir = yes
-			}
-			if = {
-				limit = { junior_union_with = HUN }
-				break_union = HUN
-			}
-		}
-	}
-	
-	option = {
-		name = Chocolate_hab_hun.6.a
-		ai_chance = { 
-			factor = 1
-		}
-	}
-}
-
 country_event = { #Death of Ladislaus, Austria is taken by the Habsburgs again
 	id = Chocolate_hab_hun.7
 	title = Chocolate_hab_hun.7.t
@@ -355,7 +313,6 @@ country_event = { #Death of Ladislaus, Austria is taken by the Habsburgs again
 			id = Chocolate_hab_hun.700 days = 100 #giving albrecht some grace period to help him win his war.
 		}
 	}
-	
 }
 
 country_event = { #Styria demands Austria
@@ -666,6 +623,134 @@ country_event = { #Royal Marriage with Portugal
 	option = { #Decline the opportunity
 		name = Chocolate_hab_hun.10.b	
 		ai_chance = { factor = 1 }
+	}
+}
+
+
+country_event = { #Kill Ladislaus in Bohemia
+	id = Chocolate_hab_hun.6
+	title = Chocolate_hab_hun.6.t
+	desc = Chocolate_hab_hun.6.desc
+	picture = CONQUEST_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = BOH
+		OR = {
+			has_ruler = "Ladislaus Postumus"
+			has_heir = "Ladislaus Postumus"
+		}
+	}
+	
+	option = {
+		name = Chocolate_hab_hun.6.a
+		ai_chance = { factor = 1 }
+		hidden_effect = {
+			if = {
+				limit = { has_ruler = "Ladislaus Postumus" }
+				kill_ruler = yes
+				set_ruler = GeorgePodybradyExiled
+			}
+			else_if = {
+				limit = { has_heir = "Ladislaus Postumus" }
+				kill_heir = {}
+			}
+		grant_independence = yes
+		}
+	}
+}
+
+country_event = { #ridiculous
+	id = Chocolate_hab_hun.98
+	desc = Chocolate_hab_hun.98.desc
+	title = Chocolate_hab_hun.98.t
+	picture = CONQUEST_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+		OR = { 
+			tag = STY
+			tag = HAB
+		}				
+		has_country_flag = CHO_albrecht_friedrich_brothers 
+		OR = {
+			has_heir = no
+			has_heir_flag = AlbrechtBrother
+			}
+		GAU = { ai = no }
+	}
+	
+	immediate = {
+		GAU = { 
+			clr_country_flag = CHO_albrecht_friedrich_brothers 
+			country_event {
+				id = Chocolate_hab_hun.99
+			}
+			add_treasury = 100
+		}
+	}
+	
+	option = {
+		name = Chocolate_hab_hun.98.a
+		ai_chance = { factor = 1 }
+	}
+}
+
+
+
+country_event = { #Swap GAU with STY
+	id = Chocolate_hab_hun.99
+	desc = Chocolate_hab_hun.99.desc
+	title = Chocolate_hab_hun.99.t
+	picture = CONQUEST_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+	
+	}
+	
+	option = {
+		name = Chocolate_hab_hun.99.a
+		ai_chance = { factor = 99 }
+		switch_tag = STY
+		country_event = {
+			id = Chocolate_hab_hun.999
+		}
+	}
+	
+	option = {
+		name = Chocolate_hab_hun.99.a
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = { #	
+	id = Chocolate_hab_hun.999
+	desc = Chocolate_hab_hun.999.desc
+	title = Chocolate_hab_hun.999.t
+	picture = CONQUEST_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+	
+	}
+	
+	option = {
+		name = Chocolate_hab_hun.999.a
+		ai_chance = { factor = 99 }
+		GAU = {
+			every_owned_province {
+				cede_province = STY
+			}
+		}
 	}
 }
 
