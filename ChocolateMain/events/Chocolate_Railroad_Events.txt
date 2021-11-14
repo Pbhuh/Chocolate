@@ -38,7 +38,6 @@ country_event = { #Burgundy secures a bishop on liege
 					mil = 3
 					age = 18
 					claim = 60
-					fixed = yes
 				}
 				country_event = { 
 					id = Chocolate_war.7
