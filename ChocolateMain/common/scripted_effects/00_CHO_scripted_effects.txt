@@ -21,7 +21,6 @@ CHO_calenberg_luneburg_inherit = {
 	}
 }
 CHO_FrederickIII_dies_first = {
-	#Burgundian succession stuff
 	if = {
 		limit = { 
 			OR = { 
@@ -50,7 +49,6 @@ CHO_FrederickIII_dies_first = {
 }
 
 CHO_AlbrechtVI_dies_first = {
-	#Burgundian succession stuff
 	if = {
 		limit = { 
 			tag = GAU
@@ -105,6 +103,22 @@ CHO_AlbrechtVI_dies_first = {
 		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	}
+}
+
+CHO_AlbrechtVI_heir_dies = { #Kill duplicate Albrecht if heir dies
+	if = {
+		limit = {
+			OR = { 
+				tag = STY
+				tag = HAB
+			}				
+			has_country_flag = CHO_albrecht_friedrich_brothers
+			GAU = {	ai = yes }
+		}
+		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers kill_ruler = yes }
 	}
 }
 ####
