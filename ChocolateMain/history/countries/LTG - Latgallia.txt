@@ -1,7 +1,14 @@
-government = tribal
-add_government_reform = tribal_kingdom
+#government = tribal
+#add_government_reform = tribal_kingdom
+government = monarchy
+add_government_reform = feudalism_reform
 government_rank = 1
-technology_group = eastern
+technology_group = western
 religion = catholic
 primary_culture = latvian #for now
 capital = 37
+#1834
+
+1542.1.1 = {
+	religion = protestant
+}

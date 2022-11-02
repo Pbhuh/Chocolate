@@ -1,5 +1,5 @@
 government = monarchy
-add_government_reform = feudalism_reform
+add_government_reform = polish_great_sejm
 primary_culture = polish
 religion = catholic
 technology_group = eastern
@@ -8,9 +8,15 @@ historical_rival = TEU
 capital = 262 # Krakow
 add_accepted_culture = ruthenian
 
-national_focus = ADM
-add_country_modifier = { name = luck duration = -1 hidden = yes }
-1440.1.1 = { add_historical_friend = HUN }
+1444.1.1 = {
+	if = { limit = { NOT = { has_dlc = "Lions of the North" } }
+		national_focus = ADM
+		add_historical_friend = HUN
+	}
+	else = {
+		add_truce_with = HUN
+	}
+}
 
 1444.10.1 = {
 	set_estate_privilege = estate_nobles_golden_liberty
@@ -18,7 +24,6 @@ add_country_modifier = { name = luck duration = -1 hidden = yes }
 
 1444.11.11 = {
 	monarch = {
-		name = "(Interregnum)"
 		adm = 0
 		mil = 0
 		dip = 0
