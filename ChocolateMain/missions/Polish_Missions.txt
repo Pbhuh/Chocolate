@@ -2,11 +2,19 @@ poland_fix__slot_1 = {
 	slot = 1
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
-
+	
 	prussian_confederation_mission_pol = {
 		icon = mission_alliances
 		required_missions = { }
@@ -275,8 +283,16 @@ poland_fix__slot_2 = {
 	slot = 2
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
 
@@ -439,8 +455,16 @@ poland_fix__slot_3 = {
 	slot = 3
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
 
@@ -914,8 +938,16 @@ poland_fix__slot_5 = {
 	slot = 5
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
 
