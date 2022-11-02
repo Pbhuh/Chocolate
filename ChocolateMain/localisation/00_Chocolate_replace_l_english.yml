@@ -5,9 +5,9 @@
  VOL: "Volhynia"
  VOL_ADJ: "Volhynian"
  RIG: "Riga-City"
- MCM:1 "South Munster"
- ULS:1 "Iveagh"
- ULC_adj:1 "Iveaghan"
+ MCM:0 "South Munster"
+ ULS:0 "Iveagh"
+ ULC_adj:0 "Iveaghan"
  
  #Formables, Flags
  british_nation_diplomatically_title:0 "@GBR Form British Nation Diplomatically"
@@ -23,16 +23,16 @@
  ruthenian: "Kievan"
  carpathian: "Romanian"
  romanian: "Wallachian"
- gaelic:1 "Gaelic"
- khoisan:1 "Cape Khoi"
- southern_african:1 "Southern Bantu"
+ gaelic:0 "Gaelic"
+ khoisan:0 "Cape Khoi"
+ southern_african:0 "Southern Bantu"
  
  #MISSIONS
  #dutch 
  emp_ned_baltic_bulk_trades_title: "Moedernegotie"
  #emp_ned_baltic_bulk_trades_desc: "Moedernegotie"
- emp_ned_challenge_spanish_power_title:1 "Zeemacht"
- emp_ned_challenge_spanish_power_desc:1 "Our rivals constantly eye our trade and even our lands with clearly envious eyes. We must be ready to fend them off!"
+ emp_ned_challenge_spanish_power_title:0 "Zeemacht"
+ emp_ned_challenge_spanish_power_desc:0 "Our rivals constantly eye our trade and even our lands with clearly envious eyes. We must be ready to fend them off!"
  emp_ned_discover_australia_title: "Land in New Holland"
  #emp_ned_discover_australia_desc: "Land in New Holland"
  emp_ned_settle_north_america_title: "Settle New Amsterdam"

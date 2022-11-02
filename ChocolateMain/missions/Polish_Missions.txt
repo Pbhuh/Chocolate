@@ -303,12 +303,6 @@ poland_fix__slot_2 = {
 		position = 1
 		completed_by = 1800.1.1
 		
-		ai_weight = {
-			factor = 10
-		}
-		ai_priority = {
-			factor = 10
-		}
 		trigger = { 
 			num_of_cavalry = 12
 		}
@@ -318,6 +312,9 @@ poland_fix__slot_2 = {
 				name = "fix_polish_cavalry"
 				duration = 7300
 			}
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
