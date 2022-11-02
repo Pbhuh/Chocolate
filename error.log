@@ -1,0 +1,563 @@
+[dlc.cpp:250]: Invalid supported_version in  file: mod/ugc_1385440355.mod line: 34
+[localize.cpp:671]: Localization hash collision found, check text.log
+[localize.cpp:671]: Localization hash collision found, check text.log
+[estate_privileges.cpp:406]: Estate privilege estate_nobles_french_strong_duchies is unused
+[estate_privileges.cpp:406]: Estate privilege estate_nobles_strong_duchies is unused
+[countrydatabase.cpp:269]: NGU has less than 10 random leader names 
+[countrydatabase.cpp:272]: NGU has less than 10 random ship names 
+[mission.cpp:269]: Found duplicate mission key: gc_spain_4_b
+[mission.cpp:269]: Found duplicate mission key: gc_spain_5_b
+[effect.cpp:3048]: Else/else if not following an if or else if in  : 1
+[mission.cpp:353]: Non-generic mission series emp_france_missions_2_c overlapping with emp_france_missions_2_b
+[mission.cpp:353]: Non-generic mission series gc_spain_4_d overlapping with gc_spain_4_c
+[mission.cpp:353]: Non-generic mission series gc_spain_4_d overlapping with gc_spain_4_c
+[mission.cpp:353]: Non-generic mission series gc_spain_4_d overlapping with gc_spain_4_c
+[mission.cpp:353]: Non-generic mission series gc_spain_1_b overlapping with andalusia_slot_1_missions
+[mission.cpp:353]: Non-generic mission series gc_spain_4_d overlapping with gc_spain_4_c
+[province.cpp:9231]: Failed to remove prov 506 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 523 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 524 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2059 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2061 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2063 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2077 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 4495 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 4497 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 4498 as core for SRH, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 4499 as core for SRH, it hasnt got it!
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[province.cpp:9231]: Failed to remove prov 509 as core for KSH, it hasnt got it!
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[mission.cpp:353]: Non-generic mission series hab_reform_austria overlapping with hab_holy_roman_ambitions
+[province.cpp:9231]: Failed to remove prov 5697 as core for STY, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 5527 as core for STY, it hasnt got it!
+[gamestate.cpp:7879]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7920]: Undefined event target tooltip: rajput_connection_country
+[eventtarget.cpp:445]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7879]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7920]: Undefined event target tooltip: rajput_connection_country
+[eventtarget.cpp:445]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7879]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7920]: Undefined event target tooltip: rajput_connection_country
+[eventtarget.cpp:445]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7879]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7920]: Undefined event target tooltip: rajput_connection_country
+[eventtarget.cpp:445]: Undefined event target: rajput_connection_country
+[gamestate.cpp:7879]: Undefined event target: sforza_origin_country
+[gamestate.cpp:7920]: Undefined event target tooltip: sforza_origin_country
+[eventtarget.cpp:445]: Undefined event target: sforza_origin_country
+[gamestate.cpp:7879]: Undefined event target: sforza_origin_country
+[gamestate.cpp:7920]: Undefined event target tooltip: sforza_origin_country
+[eventtarget.cpp:445]: Undefined event target: sforza_origin_country
+[gamestate.cpp:7879]: Undefined event target: sforza_origin_country
+[gamestate.cpp:8070]: Undefined monarch/heir: sforza_origin_country
+[ck2text.cpp:267]: Unknown text property 'GetName]. Sforza is popular among the Milanese people however, and even has a claim to the throne.
+
+A faction within the divided government have written to Sforza with a generous offer; if he abandons our enemies and joins our cause, Milan would offer him the province of [sforza_promised_province.GetName] as well as a position as a Captain and Defender. Sforza could be a great asset to the Republic, but many question whether his loyalty to Milan will trump his personal ambition.' for tag 'Francesco Sforza is one of the greatest military generals of our times, and a prominent condottieri leader. It is most unfortunate that we find ourselves at odds with him in our war against [sforza_origin_country.GetName]. Sforza is popular among the Milanese people however, and even has a claim to the throne.
+
+A faction within the divided government have written to Sforza with a generous offer; if he abandons our enemies and joins our cause, Milan would offer him the province of [sforza_promised_province.GetName] as well as a position as a Captain and Defender. Sforza could be a great asset to the Republic, but many question whether his loyalty to Milan will trump his personal ambition.'
+[gamestate.cpp:7879]: Undefined event target: sforza_origin_country
+[gamestate.cpp:7920]: Undefined event target tooltip: sforza_origin_country
+[eventtarget.cpp:445]: Undefined event target: sforza_origin_country
+[province.cpp:9385]: Failed to remove prov 2975 as claim for KOL, it hasnt got it!
+[country.cpp:47392]: Country::GetRelativeStrength() is zero: Hum vs Ottomans: Totalbalance (0) Milpower (0.001, 1.000, 744.150) DevelopmentPower (0, 0, 1069.583) NavalPower (0.5, 1, 1)
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[triggerimplementation.cpp:6729]: Script error! Script Object Token: "culture_group", Error: Unknown culture group "PREV". Root Country: ---. Root Province: 1096
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[province.cpp:9231]: Failed to remove prov 5584 as core for LIV, it hasnt got it!
+[messagehandler.cpp:233]: Failed to find message type: CELESTIALREFORM
+[province.cpp:9231]: Failed to remove prov 1076 as core for KAZ, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2369 as core for KAZ, it hasnt got it!
+[triggerimplementation.cpp:39305]: Script error! Script Object Token: "is_rebel_type", Error: Scope is not a valid rebel faction
+[province.cpp:9231]: Failed to remove prov 305 as core for NOG, it hasnt got it!
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[country.cpp:47392]: Country::GetRelativeStrength() is zero: Poland vs Ottomans: Totalbalance (0) Milpower (0.001, 1.000, 1360.714) DevelopmentPower (0, 0, 1415.662) NavalPower (0.5, 1, 1)
+[province.cpp:9231]: Failed to remove prov 442 as core for SHY, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 454 as core for SHY, it hasnt got it!
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[triggerimplementation.cpp:16373]: Script error! Script Object Token: "has_building", Error: province Scope required
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[triggerimplementation.cpp:6729]: Script error! Script Object Token: "culture_group", Error: Unknown culture group "PREV". Root Country: ---. Root Province: 1098
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:6591]: Script error! Script Object Token: "culture", Context: "flavor_iro.4.a", Error: Trigger condition set on the wrong scope: ( Scope.GetProvince() || Scope.GetCountryTag().IsValid() )
+
+[province.cpp:9231]: Failed to remove prov 501 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 493 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 1881 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 490 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 4621 as core for CAS, it hasnt got it!
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:6729]: Script error! Script Object Token: "culture_group", Error: Unknown culture group "PREV". Root Country: ---. Root Province: 481
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_trade_node_inland_04
+[province.cpp:9231]: Failed to remove prov 2658 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 4620 as core for CAS, it hasnt got it!
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_5' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_6' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_7' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_8' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_9' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_10' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_11' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_12' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_13' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_14' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_15' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_16' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_17' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_18' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_19' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_20' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_21' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_22' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_23' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_24' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_25' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_26' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_27' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_28' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_29' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_30' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_31' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_32' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_33' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_34' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_35' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_36' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_37' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_38' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_39' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_40' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_41' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_42' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_43' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_44' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_45' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_46' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_47' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_48' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_49' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_50' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_51' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_52' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_53' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_54' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_55' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_56' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_57' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_58' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_59' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_60' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_61' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_62' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_63' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_64' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_65' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_66' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_67' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_68' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_69' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_70' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_71' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_72' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_73' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_74' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_75' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_76' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_77' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_78' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_79' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_80' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_81' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_82' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_83' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_84' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_85' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_86' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_87' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_88' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_89' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_90' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_91' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_92' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_93' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_94' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_95' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_96' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_97' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_98' in window 'countryestatesview'.
+[fixedwindow.cpp:2951]: interface/countryestatesview.gui: Missing Icon 'crown_land_modifier_icon_99' in window 'countryestatesview'.
+[province.cpp:9231]: Failed to remove prov 2659 as core for CAS, it hasnt got it!
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_protestant, State: idle
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_reformed, State: idle
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_protestant, State: idle
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_manufactory_impressment_offices
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_manufactory_impressment_offices
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_manufactory_impressment_offices
+[province.cpp:9231]: Failed to remove prov 4619 as core for CAS, it hasnt got it!
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_reformed, State: idle
+[province.cpp:9231]: Failed to remove prov 489 as core for CAS, it hasnt got it!
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[province.cpp:9231]: Failed to remove prov 4618 as core for CAS, it hasnt got it!
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_reformed, State: idle
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_trade_node_inland_04
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_trade_node_inland_04
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[triggerimplementation.cpp:20399]: Script error! Script Object Token: "tag", Error: Trigger condition set on the wrong scope: Scope.GetCountryTag().IsValid()
+
+[pdx_audio.cpp:299]: Missing sound: select_ideagroup
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[country.cpp:47392]: Country::GetRelativeStrength() is zero: Poland vs Teutonic Order: Totalbalance (0) Milpower (0.001, 1.000, 1011.292) DevelopmentPower (0, 0, 670.614) NavalPower (0.5, 1, 1)
+[province.cpp:9231]: Failed to remove prov 347 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 349 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2470 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 1110 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 343 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 348 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2459 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2463 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2499 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2668 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 337 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 4562 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 336 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2465 as core for CAS, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2462 as core for CAS, it hasnt got it!
+[mission.cpp:353]: Non-generic mission series gc_spain_4_d overlapping with gc_spain_4_c
+[country.cpp:47392]: Country::GetRelativeStrength() is zero: Poland vs Teutonic Order: Totalbalance (0) Milpower (0.001, 1.000, 1026.375) DevelopmentPower (0, 0, 670.672) NavalPower (0.5, 1, 1)
+[triggerimplementation.cpp:39305]: Script error! Script Object Token: "is_rebel_type", Error: Scope is not a valid rebel faction
+[province.cpp:9231]: Failed to remove prov 2499 as core for SPA, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2668 as core for SPA, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 884 as core for SPA, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 888 as core for SPA, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2665 as core for SPA, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2536 as core for ENG, it hasnt got it!
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_manufactory_impressment_offices
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_manufactory_impressment_offices
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_protestant, State: idle
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_trade_node_inland_04
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_trade_node_inland_04
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_trade_node_inland_04
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[province.cpp:9231]: Failed to remove prov 2667 as core for SPA, it hasnt got it!
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[province.cpp:9231]: Failed to remove prov 755 as core for POR, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2921 as core for POR, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 2912 as core for POR, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 754 as core for POR, it hasnt got it!
+[province.cpp:9231]: Failed to remove prov 753 as core for POR, it hasnt got it!
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing Icon 'trade_ship' in window 'trade_small_mapicon'.
+[fixedwindow.cpp:2951]: interface/mapicons.gui: Missing InstantTextBox 'trade_ship_count' in window 'trade_small_mapicon'.
+[province.cpp:9231]: Failed to remove prov 2666 as core for SPA, it hasnt got it!
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_trade_node_inland_04
+[province.cpp:9231]: Failed to remove prov 2922 as core for POR, it hasnt got it!
+[diplomacy.cpp:463]: !Remove CDiplomacy::RemActive
+[province.cpp:9231]: Failed to remove prov 2915 as core for POR, it hasnt got it!
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[fixedwindow.cpp:2951]: interface/hre.gui: Missing InstantTextBox 'name' in window 'hre_reform_entry_emperor'.
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_protestant, State: idle
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_reformed, State: idle
+[pdx_entity.cpp:2608]: Entity state not found. Entity: reformation_protestant, State: idle
+[provincegraphics.cpp:1605]: Failed to find building entity: westerngfx_manufactory_impressment_offices

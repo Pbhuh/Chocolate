@@ -344,6 +344,9 @@ poland_fix__slot_2 = {
 				add_permanent_claim = ROOT
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 
 	fix_pol_ottoman_rivalry = {
@@ -489,6 +492,9 @@ poland_fix__slot_3 = {
 
 		effect = { 
 			add_legitimacy = 25
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -679,7 +685,10 @@ poland_fix__slot_4 = {
 		}
 
 		effect = { 
-			
+			add_legitimacy = 10
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -747,6 +756,9 @@ poland_fix__slot_4 = {
      add_permanent_claim = ROOT
     }
    }
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 

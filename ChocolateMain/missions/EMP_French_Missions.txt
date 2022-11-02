@@ -100,6 +100,9 @@ emp_france_missions_1 = {
 				}
 			}
 		}
+		ai_weight = {
+			factor = 50
+		}
 	}
 	
 	emp_fra_england = {
@@ -444,19 +447,35 @@ emp_france_missions_2 = {
 		completed_by = 1450.1.1
 		provinces_to_highlight = {
 			OR = {
-				area = normandy_area
+				#area = normandy_area
 				province_id = 177
+				province_id = 4385
+				province_id = 168
+				province_id = 167
+				province_id = 1879
+				province_id = 5506
 			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			normandy_area = {
-				type = all
+			177 = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
-			177 = {
+			167 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			168 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			1879 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			4385 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			5506 = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
@@ -472,6 +491,9 @@ emp_france_missions_2 = {
 			else = {
 				add_prestige = 15
 			}
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 	
@@ -494,6 +516,7 @@ emp_france_missions_2 = {
 					type = all
 					OR = {
 						province_id = 87
+						province_id = 5540
 						AND = {
 							NOT = { owned_by = ENG }
 							NOT = { owned_by = GBR }
@@ -626,7 +649,7 @@ emp_france_missions_2 = {
 		}
 		trigger = {
 			87 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
@@ -657,6 +680,9 @@ emp_france_missions_2 = {
 				}
 				add_permanent_claim = ROOT
 			}
+		}
+		ai_weight = {
+			factor = 50
 		}
 	}	
 	emp_fra_switzerland = {
@@ -884,7 +910,7 @@ emp_france_missions_2_c = {
 			india_superregion = {
 				type = all
 				OR = {
-					owned_by = FRA
+					country_or_non_sovereign_subject_holds = ROOT 
 					owner = {
 						NOT = {
 							technology_group = western
@@ -996,6 +1022,9 @@ emp_france_missions_3 = {
 				}
 			}
 		}
+		ai_weight = {
+			factor = 50
+		}
 	}
 	emp_fra_conquer_picardy_fra = {
 		icon = mission_assemble_an_army
@@ -1015,16 +1044,16 @@ emp_france_missions_3 = {
 		trigger = {
 			champagne_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			89 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			88 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			1743 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
@@ -1039,6 +1068,9 @@ emp_france_missions_3 = {
 					add_permanent_claim = ROOT
 				}
 			}
+		}
+		ai_weight = {
+			factor = 50
 		}
 	}
 	emp_fra_conquer_flanders_wallonia = {
@@ -1058,15 +1090,15 @@ emp_france_missions_3 = {
 		trigger = {
 			wallonia_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			brabant_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			flanders_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
@@ -1621,7 +1653,7 @@ emp_france_missions_4 = {
 		trigger = {
 			alsace_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
