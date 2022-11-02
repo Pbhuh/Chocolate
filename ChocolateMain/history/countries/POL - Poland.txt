@@ -10,10 +10,10 @@ add_accepted_culture = ruthenian
 
 1444.1.1 = {
 	if = { limit = { NOT = { has_dlc = "Lions of the North" } }
-		national_focus = ADM
+		#national_focus = ADM
 		add_historical_friend = HUN
 	}
-	else = {
+	if = { limit = { has_dlc = "Lions of the North" }
 		add_truce_with = HUN
 	}
 }
