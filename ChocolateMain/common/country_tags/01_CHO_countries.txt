@@ -72,7 +72,7 @@ TLD = "countries/Toledo.txt"
 
 #Baltics
 LTV = "countries/Latvia.txt"
-LTG = "countries/Latgallia.txt"
+#LTG = "countries/Latgallia.txt" Vanilla'd
 OSL = "countries/OselWiek.txt"
 DRP = "countries/Dorpat.txt"
 RGA = "countries/RigaBishop.txt"

@@ -87,4 +87,10 @@ ship_names = {
 	"Rene II Lothringen" Metz
 	Warding Skirmjan
 	Bera Scoc Sekjan
+	#German Saint Names	
+	"St. Theonest" "St. Georg" "St. Peter"
+	"St. Christoph" "St. Lambert"
+	"St. Quintin" "St. Maria" "St. Johannes"
+	"St. Emmeran" "St. Ignaz"
+	"St. Aureus" "St. Nicomedes" "St. Alban"
 }

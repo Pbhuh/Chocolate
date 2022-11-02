@@ -43,6 +43,9 @@ age_of_discovery = {
 
 		}
 		
+		
+		
+	
 		obj_5_centers_of_trade = {
 			calc_true_if = {
 				all_owned_province = {
@@ -61,8 +64,10 @@ age_of_discovery = {
 			custom_trigger_tooltip = {
 				tooltip = obj_30_development_city_tooltip
 				any_owned_province = {
-					is_core = ROOT
-					controlled_by = owner
+					exclude_from_progress = {
+						is_core = ROOT
+						controlled_by = owner
+					}
 					development_discounting_tribal = 40
 				}
 			}
@@ -100,6 +105,10 @@ age_of_discovery = {
 		}
 	}		
 	
+
+	
+	
+	
 	abilities = {
 		ab_allow_feudal_de_jure_law = {
 			effect = {
@@ -123,7 +132,7 @@ age_of_discovery = {
 
 		ab_transfer_vassal_wargoal = 
 		{
-			rule = {
+			modifier = {
 				can_transfer_vassal_wargoal = yes
 				can_chain_claim = yes
 			}
@@ -152,7 +161,7 @@ age_of_discovery = {
 			}
 		}
 		ab_colony_boost_development = {
-			rule = {
+			modifier = {
 				can_colony_boost_development = yes
 			}
 			ai_will_do = {
@@ -165,7 +174,7 @@ age_of_discovery = {
 		}
 		
 		ab_attack_bonus_in_capital_terrain = {
-			rule = {
+			modifier = {
 				attack_bonus_in_capital_terrain = yes
 			}
 			ai_will_do = {
@@ -278,9 +287,6 @@ age_of_reformation = {
 	
 	objectives = {
 		obj_christian_convert = {
-			allow = {
-				religion_group = catholic
-			}
 			OR = {
 				religion = protestant
 				religion = reformed
@@ -288,31 +294,7 @@ age_of_reformation = {
 				religion = hussite
 			}
 		}
-		obj_dhimmi_objective = {
-			allow = {
-				religion_group = muslim
-			}
-			has_estate_privilege = estate_dhimmi_guaranteed_autonomy
-			num_of_owned_provinces_with = {
-				value = 12
-				is_core = ROOT
-				NOT = {
-					religion_group = ROOT
-				}
-			}
-		}
-		obj_generic_religion = { #Placeholder
-			allow = {
-				NOT = {
-					religion_group = muslim
-					religion_group = christian
-				}
-			}
-			estate_loyalty = {
-				estate = estate_church
-				loyalty = 60
-			}
-		}
+		
 		obj_humanism_religious = {
 			OR = {
 				full_idea_group = humanist_ideas
@@ -356,7 +338,10 @@ age_of_reformation = {
 					trade_goods = silk
 					value = yes
 				}
-			
+				trading_bonus = {
+					trade_goods = cloves
+					value = yes
+				}
 			}
 		
 		
@@ -531,11 +516,6 @@ age_of_reformation = {
 		}
 	
 	}
-	
-	
-	
-
-	
 }
 
 
@@ -587,7 +567,7 @@ age_of_absolutism = {
 			imperial_mandate = 50
 		}
 		
-		obj_cultures_accepted = { #maybe fix
+		obj_cultures_accepted = {
 			num_accepted_cultures = 5
 		}
 		
@@ -717,6 +697,16 @@ age_of_absolutism = {
 					tag = QNG
 				}
 			}
+			effect = {
+				if = {
+					limit = {
+						NOT = { primary_culture = manchu }
+						NOT = { primary_culture = manchu_new }
+						NOT = { has_government_attribute = allow_banners }
+					}
+					custom_tooltip = ab_manchu_banner_tt
+				}
+			}
 			modifier = {
 				amount_of_banners = 0.5
 			}
@@ -775,7 +765,7 @@ age_of_revolutions = {
 		}
 		obj_huge_capital = {
 			capital_scope = {
-				development_discounting_tribal = 70
+				development = 50
 			}
 		}
 		obj_great_general = {
@@ -808,17 +798,17 @@ age_of_revolutions = {
 
 		ab_napoleonic_warfare = {
 			modifier = {
-				artillery_bonus_vs_fort = 3
+				artillery_levels_available_vs_fort = 3
 			}
 			ai_will_do = {
-				factor = 10
+				factor = 15
 			}
 		}
 		
 
 		
 		ab_force_march = {
-			rule = {
+			modifier = {
 				force_march_free = yes
 			}
 			ai_will_do = {
@@ -834,11 +824,21 @@ age_of_revolutions = {
 			}
 		}
 		ab_no_distance_for_core = {
-			rule = {
+			modifier = {
 				ignore_coring_distance = yes
 			}
 			ai_will_do = {
-				factor = 10
+				factor = 15
+				modifier = {
+					# AI peace code relies on being limited by coring range, or it will create crazy border gore where it can't reach its new lands
+					factor = 0
+					OR = {
+						is_subject = no
+						overlord = {
+							ai = yes
+						}
+					}
+				}
 			}
 		}
 		
@@ -847,7 +847,7 @@ age_of_revolutions = {
 				backrow_artillery_damage = 0.20
 			}
 			ai_will_do = {
-				factor = 10
+				factor = 15
 			}
 		}
 		ab_same_contine_lib_desire = {

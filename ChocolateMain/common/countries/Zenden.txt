@@ -85,6 +85,10 @@ leader_names = {
 
 ship_names = {
 	Brig Goms Leuk Raron Sierre Sion Visp
+	#extra ships from switzerland
+	Uri Schwyz Unterwalden Glarus Zug
+	Lucerne Z?rich Berne "Wilhelm Tell"
+	Dufour Rhein Rh?ne Inn Ticino
 }
 
 army_names = {
