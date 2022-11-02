@@ -8,7 +8,7 @@ capital = 5673
 #Government
 government_rank = 1
 government = tribal
-add_government_reform = tribal_mechanic
+add_government_reform = tribal_despotism #fix for now
 
 #Demographics
 primary_culture = venda

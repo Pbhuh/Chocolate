@@ -31,11 +31,26 @@ historical_units = {
 	african_dragoon		
 }
 
-monarch_names = { }
+monarch_names = {
+	#Copy from Culture File Male Names nguni
+	Mbire Matope Mavura Mukombero Changamire Kakuyo Neshangwe Chivere Chirisamhuru Gatsi Nyambo Siti 
+	Kamborapasu Dombo Chinkura Nechisake Nechagadzike Mambo Rupanadamananga Gumboremvura Toloa Matuzvianye 
+	Mukombwe Nyamhandu Basvi Tohwechipi Nyatsimba Ngwato Molwa Tamasiga Seogola Mucombo Inhamunda Ningomoxa 
+	Chiraramuro Chombo Peranhe Chicanga Nyacuimbiri Samutumbu Mupunzagutu Gowera Nyarumwe
+}
 
-leader_names = { }
+leader_names = {
+	#Copy from Culture File Male Names nguni
+	Mbire Matope Mavura Mukombero Changamire Kakuyo Neshangwe Chivere Chirisamhuru Gatsi Nyambo Siti 
+	Kamborapasu Dombo Chinkura Nechisake Nechagadzike Mambo Rupanadamananga Gumboremvura Toloa Matuzvianye 
+	Mukombwe Nyamhandu Basvi Tohwechipi Nyatsimba Ngwato Molwa Tamasiga Seogola Mucombo Inhamunda Ningomoxa 
+	Chiraramuro Chombo Peranhe Chicanga Nyacuimbiri Samutumbu Mupunzagutu Gowera Nyarumwe 
+}
 
-ship_names = { }
+ship_names = {
+	# Provinces
+	Batlhaping Mahikeng Gasegonyane Tlokwe Kaditshwene Kweneng Polokwane Mashishing Mogwadi Mapungubwe Thovhele Thulamela Bokoni Swazi amaHlubi eNtabazwe Mtetwa Emnambithi amaQwabe umGungundlovu amaTonga 
+}
 
 army_names = { }
 

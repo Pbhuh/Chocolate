@@ -147,14 +147,14 @@ country_event = {
 				friend = DAN
 			}
 		}
-		#3123 = {
-		#	spawn_rebels = {
-		#		type = catholic_rebels
-		#		size = 2
-		#		leader = "Jöns Bengtsson Oxenstierna" #Archbishop of Uppsala, lived 1417-1467, even rebelled in 1457, responsible together with Erik Axelsson Tott to put Christian back on the Swedish throne.
-		#		friend = DAN
-		#	}
-		#}
+		3123 = {
+			spawn_rebels = {
+				type = catholic_rebels
+				size = 2
+				leader = "Jöns Bengtsson Oxenstierna" #Archbishop of Uppsala, lived 1417-1467, even rebelled in 1457, responsible together with Erik Axelsson Tott to put Christian back on the Swedish throne.
+				friend = DAN
+			}
+		}
 		random_owned_province = {
 			limit = {
 				any_neighbor_province = {
@@ -231,14 +231,14 @@ country_event = {
 					friend = DAN
 				}
 			}
-			#3123 = {
-			#	spawn_rebels = {
-			#		type = catholic_rebels
-			#		size = 2
-			#		leader = "Jöns Bengtsson Oxenstierna" #Archbishop of Uppsala, lived 1417-1467, even rebelled in 1457, responsible together with Erik Axelsson Tott to put Christian back on the Swedish throne.
-			#		friend = DAN
-			#	}
-			#}
+			3123 = {
+				spawn_rebels = {
+					type = catholic_rebels
+					size = 2
+					leader = "Jöns Bengtsson Oxenstierna" #Archbishop of Uppsala, lived 1417-1467, even rebelled in 1457, responsible together with Erik Axelsson Tott to put Christian back on the Swedish throne.
+					friend = DAN
+				}
+			}
 			random_owned_province = {
 				limit = {
 					any_neighbor_province = {
@@ -391,14 +391,14 @@ country_event = {
 					friend = DAN
 				}
 			}
-			#3123 = {
-			#	spawn_rebels = {
-			#		type = catholic_rebels
-			#		size = 2
-			#		leader = "Jöns Bengtsson Oxenstierna" #Archbishop of Uppsala, lived 1417-1467, even rebelled in 1457, responsible together with Erik Axelsson Tott to put Christian back on the Swedish throne.
-			#		friend = DAN
-			#	}
-			#}
+			3123 = {
+				spawn_rebels = {
+					type = catholic_rebels
+					size = 2
+					leader = "Jöns Bengtsson Oxenstierna" #Archbishop of Uppsala, lived 1417-1467, even rebelled in 1457, responsible together with Erik Axelsson Tott to put Christian back on the Swedish throne.
+					friend = DAN
+				}
+			}
 			random_owned_province = {
 				limit = {
 					any_neighbor_province = {
