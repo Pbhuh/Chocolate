@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = autocracy_reform
-government_rank = 4
+government_rank = 2
 primary_culture = georgian
 religion = orthodox
 technology_group = eastern
@@ -96,7 +96,7 @@ capital = 423 # T'bilisi
 	}
 	clear_scripted_personalities = yes
 	add_ruler_personality = infertile_personality
-	add_country_modifier = { name = IR_vakhtang_infertility duration = 3650 hidden = yes }
+	#add_country_modifier = { name = IR_vakhtang_infertility duration = 3650 hidden = yes }
 }
 
 #1433.1.1 = {

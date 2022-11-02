@@ -141,3 +141,11 @@
  VIR: "Virginia"
  NEW_ADJ: "New Englander"
  VIR_ADJ: "Virginian"
+ 
+ #GEORGIA
+ KRT: "Kartli"
+ KAK: "Kakheti"
+ AKZ: "Abkhazia"
+ KRT_ADJ: "Kartlian"
+ KAK_ADJ: "Kakhetian"
+ AKZ_ADJ: "Abkhazian"
