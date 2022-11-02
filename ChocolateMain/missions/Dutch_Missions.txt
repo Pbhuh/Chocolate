@@ -43,6 +43,9 @@ ned_reconquest_group = {
 			}
 			}
 		}
+		ai_weight = {
+			factor = 500	#Historical mission
+		}
 	}
 	
 	ned_lowlands_one = {
@@ -50,12 +53,6 @@ ned_reconquest_group = {
 		required_missions = { emp_ned_assert_dutch_sovereignty }
 		position = 2
 		completed_by = 1560.1.1
-		ai_weight = {
-			factor = 10
-		}
-		ai_priority = {
-			factor = 10
-		}
 		provinces_to_highlight = {
 			OR = {
 				region = low_countries_region
@@ -99,6 +96,9 @@ ned_reconquest_group = {
 			}
 			
 		}
+		ai_weight = {
+			factor = 500	#Historical mission
+		}
 	}
 	
 	ned_lowlands_two = {
@@ -106,12 +106,6 @@ ned_reconquest_group = {
 		required_missions = { ned_lowlands_one }
 		position = 3
 		completed_by = 1560.1.1
-		ai_weight = {
-			factor = 10
-		}
-		ai_priority = {
-			factor = 10
-		}
 		provinces_to_highlight = {
 			OR = {
 				area = holland_area
@@ -156,6 +150,9 @@ ned_reconquest_group = {
 				name = "ned_lowlands_victory"
 				duration = 5475
 			}
+		}
+		ai_weight = {
+			factor = 500	#Historical mission
 		}
 	}
 	
@@ -292,6 +289,9 @@ ned_colonial_group = {
 				duration = 5475
 			}
 		}
+		ai_weight = {
+			factor = 500	#Historical mission
+		}
 	}
 	
 	ned_american_discovery = {
@@ -322,6 +322,9 @@ ned_colonial_group = {
 				name = "por_brazil_colonial"
 				duration = 5475
 			}
+		}
+		ai_weight = {
+			factor = 500	#Historical mission
 		}
 	}
 	
@@ -370,6 +373,9 @@ ned_colonial_group = {
 				}
 				add_permanent_claim = ROOT
 			}
+		}
+		ai_weight = {
+			factor = 500	#Historical mission
 		}
 	}
 }
@@ -431,6 +437,9 @@ ned_colonial_group_two = {
 				duration = 5475
 			}
 		}
+		ai_weight = {
+			factor = 500	#Historical mission
+		}
 	}
 	
 	ned_india_ceylon = {
@@ -457,6 +466,9 @@ ned_colonial_group_two = {
 				name = "ned_ceylon_mod"
 				duration = "5475"
 			}
+		}
+		ai_weight = {
+			factor = 500	#Historical mission
 		}
 	}
 	
@@ -521,6 +533,9 @@ ned_colonial_group_two = {
 				add_permanent_claim = ROOT
 			}
 		}
+		ai_weight = {
+			factor = 500	#Historical mission
+		}
 	}
 	
 	ned_indonesia_cot = {
@@ -544,6 +559,9 @@ ned_colonial_group_two = {
 				name = "por_johor_dominance"
 				duration = 7300
 			}
+		}
+		ai_weight = {
+			factor = 500	#Historical mission
 		}
 	}
 }
@@ -605,6 +623,9 @@ ned_colonial_group_three = {
 				}
 			}
 		}
+		ai_weight = {
+			factor = 500	#Historical mission
+		}
 	}
 	
 }
@@ -653,6 +674,9 @@ ned_colonial_group_four = {
 				add_base_production = 2
 				add_base_manpower = 2
 			}
+		}
+		ai_weight = {
+			factor = 500	#Historical mission
 		}
 	}
 }

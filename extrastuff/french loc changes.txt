@@ -1,0 +1,8 @@
+#text = {
+	#	localisation_key = string_carpathian_s_FR
+	#	trigger = { culture_group = carpathian }
+	#}
+	text = {
+		localisation_key = string_carpathian_s_FR
+		trigger = { culture_group = carpathian }
+	}

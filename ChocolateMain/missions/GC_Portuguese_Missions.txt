@@ -19,12 +19,6 @@ gc_por_1 = {
 		position = 2
 		completed_by = 1501.1.1
 		
-		ai_weight = {
-			factor = 10
-		}
-		ai_priority = {
-			factor = 10
-		}
 		provinces_to_highlight = {
 			colonial_region = colonial_brazil
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
@@ -241,6 +235,9 @@ gc_por_1_b = {
 				trading_bonus = {
 					trade_goods = wine
 					value = yes
+				}
+				production_leader = {
+					trade_goods = wine
 				}
 			}
 		}
@@ -725,12 +722,7 @@ gc_por_3_b = {
 		icon = mission_colonize_the_caribbean
 		required_missions = { gc_por_discover_african_coast }
 		position = 2
-		ai_weight = {
-			factor = 0
-		}
-		ai_priority = {
-			factor = 0
-		}
+		
 		provinces_to_highlight = {
 			colonial_region = colonial_the_carribean
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
@@ -750,7 +742,12 @@ gc_por_3_b = {
 			hidden_effect = {
 				every_subject_country = {
 					limit = {
-						is_subject_of_type = colony
+						OR = {
+							is_subject_of_type = colony
+							is_subject_of_type = crown_colony
+							is_subject_of_type = private_enterprise
+							is_subject_of_type = self_governing_colony
+						}
 						capital_scope = {
 							colonial_region = colonial_the_carribean
 						}
