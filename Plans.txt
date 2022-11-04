@@ -4,3 +4,7 @@ Ottoman Mission update
 Scandinavian Mission Update
 French Colonial Mission Update
 Finland white
+Add Cilicia - Armenian flavor tag
+Add decsion reform brunswick
+fix dummy estates for merch. repub.
+add dummy estates for pirates
