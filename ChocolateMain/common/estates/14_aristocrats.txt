@@ -3,12 +3,20 @@ estate_aristocrats =
 	icon = 14
 
 	# If true, country will get estate
-	trigger = {
+	trigger = {	
 		OR = {
+			has_reform = pirate_republic_reform
+			has_reform = pirate_republic
+			has_reform = pirate_kingdom
 			has_reform = veche_republic
 			has_government_attribute = is_merchant_republic
 			has_reform = trading_city
+			has_government_attribute = is_pirate_republic_reform
+			tag = FRI
 		}
+		#NOT = {
+		#	has_estate = estate_nobles
+		#}
 	}
 
 	
@@ -52,6 +60,17 @@ estate_aristocrats =
 	#		technology_group = ottoman
 	#	}
 	#}
+	
+	custom_name = {
+		desc = estate_pirate_aristocrats #mil, 
+		trigger = {
+			OR = {
+				has_reform = pirate_republic_reform
+				has_reform = pirate_republic
+				has_reform = pirate_kingdom
+			}
+		}
+	}
 	
 	color = { 200 0 50 }
 	

@@ -4,6 +4,9 @@ estate_peasants =
 
 	# If true, country will get estate
 	trigger = {	
+	
+		#OPTION 1 Triggers
+		
 		#OR = {
 		#	AND = {
 		#	culture_group = scandinavian
@@ -15,12 +18,16 @@ estate_peasants =
 		#NOT = { has_estate = estate_vaisyas }
 		#NOT = { has_estate = estate_jains }
 		
+		#OPTION 2 Triggers
+		
 		#religion_group = christian
 		#OR = {
 		#	technology_group = eastern
 		#	technology_group = western
 		#}
 		#IR_no_estate_triggers = yes
+		
+		#EASY OPT. 3 Trigs
 		has_reform = peasants_republic
 	}
 

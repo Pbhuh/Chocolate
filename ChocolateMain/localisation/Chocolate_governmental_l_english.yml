@@ -130,13 +130,20 @@
  IR_Peasant_Republic_Lowered_Burghers: "Lowered Influence from the Burgher Class: §Y$VAL$%§!"
  
  ############################
- #Merchant Republics Estates
+ #Merchant  Estates
  estate_guilds: "Guilds"
  estate_guilds_desc: "Guilds"
  estate_traders: "Traders"
  estate_traders_desc: "Traders"
  estate_aristocrats: "Aristocrats"
  estate_aristocrats_desc: "Aristocrats"
+ 
+ estate_pirate_guild: "Buccaneers"
+ estate_pirate_guilds_desc: "Buccaneers"
+ estate_pirate_traders: "Smugglers"
+ estate_pirate_traders_desc: "Smugglers"
+ estate_pirate_aristocrats: "Captains"
+ estate_pirate_aristocrats_desc: "Captains"
  
  #Custom Localisation
  string_peasants: "Peasants"

@@ -25,6 +25,21 @@ country_event = {
 	}
 }
 
+#country_event = {
+#	id = Chocolate_test.100
+#	title = Chocolate_test.100.t
+#	desc = Chocolate_test.100.desc
+#	picture = REVOLUTION_eventPicture
+#		
+#	trigger = {
+#		always = no
+#	}
+#
+#	option = {
+#		#change_government = dictatorship 
+#		add_government_reform = pirate_republic_reform
+#	}
+#}
 
 country_event = { #Clean Age 0 Modifiers
 	id = Chocolate_test.2
