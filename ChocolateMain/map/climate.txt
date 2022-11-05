@@ -404,6 +404,7 @@ impassable = {
 	4924 4925 4926 4927 4928 4929 4930 4931 4932 4933
 	5601 5602 #extra sahara
 	5603 5604 5605 5606 #Carpathians
+	5607 #Western Caucasus
 }
 
 mild_monsoon = {
