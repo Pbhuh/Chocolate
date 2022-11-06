@@ -121,6 +121,24 @@
  cho_fra_spread_revolution_desc: "Spread the Revolution"
  cho_fra_peninsular_wars_title: "Peninsular Wars"
  cho_fra_peninsular_wars_desc: "Peninsular Wars"
+ cho_fra_french_colony_in_caribbean_title: "Bases in the Caribbean"
+ cho_fra_french_colony_in_caribbean_desc: "Bases in the Caribbean"
+ cho_fra_intervention_mexico_title: "Intervene in Mexico"
+ cho_fra_intervention_mexico_desc: "Intervene in Mexico"
+ 
+ #Byzantium
+ cho_recover_thrace_title: "Recover Thrace"
+ cho_recover_thrace_desc: "Recover Thrace"
+ cho_prepare_last_stand_title: "Prepare Last Stand"
+ cho_prepare_last_stand_desc: "Prepare Last Stand"
+ cho_conquer_dacia_title: "Conquer Dacia"
+ cho_conquer_dacia_desc: "Conquer Dacia"
+ cho_ready_naval_force_title: "Ready our Navy"
+ cho_ready_naval_force_desc: "Ready our Navy"
+ cho_take_out_epirus_title: "Take out Epirus"
+ cho_take_out_epirus_desc: "Take out Epirus"
+ cho_take_out_trebizond_title: "Take out Trebizond"
+ cho_take_out_trebizond_desc: "Take out Trebizond"
  
  ###############################
  #          Dub's Work         #

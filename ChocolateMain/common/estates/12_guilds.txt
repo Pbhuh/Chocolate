@@ -14,9 +14,9 @@ estate_guilds =
 			has_government_attribute = is_pirate_republic_reform
 			tag = FRI
 		}
-		#NOT = {
-		#	has_estate = estate_church
-		#}
+		NOT = {
+			has_estate = estate_church
+		}
 	}
 
 	# These scale with loyalty & power

@@ -46,6 +46,9 @@
  emp_ned_leiden_university_title: "[Root.GetUniNameNetherlands] University"
  emp_ned_leiden_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
  
+ recover_greece_title: "Recover Macedonia"
+ recover_greece_desc: "Recover Macedonia"
+ 
  #OTHERS
  obj_30_development_city_desc:0 "Own and control a core province with at least §Y40§! development."
  obj_30_development_city_tooltip:0 "Cored Province with §Y40§! development\n"

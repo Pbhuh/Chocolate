@@ -52,6 +52,10 @@
  estate_church_livonian_confederation: "Livonian Confederation"
  estate_church_livonian_confederation_desc: "Our nation is a confederation of multiple bishoprics."
  
+ 
+ estate_nobles_siberian_frontier: "Siberian Frontiers"
+ estate_nobles_siberian_frontier_desc: "With our nation now bordering the vast siberian plains, we can establish a new frontier here and allow ourselves to settle these barren lands."
+ 
  #PEASANTRY
  
  #PEASANTS_LEVY_RECRUITMENT: "Levy Peasant Army"

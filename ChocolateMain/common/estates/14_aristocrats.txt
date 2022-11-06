@@ -14,9 +14,9 @@ estate_aristocrats =
 			has_government_attribute = is_pirate_republic_reform
 			tag = FRI
 		}
-		#NOT = {
-		#	has_estate = estate_nobles
-		#}
+		NOT = {
+			has_estate = estate_nobles
+		}
 	}
 
 	

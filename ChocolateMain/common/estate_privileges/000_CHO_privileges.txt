@@ -163,8 +163,8 @@ estate_nobles_french_strong_duchies = {
 	}
 	penalties = {
 		vassal_forcelimit_bonus = -0.3
-		vassal_income = -0.3
-		diplomatic_annexation_cost = 0.5
+		vassal_income = -0.5
+		diplomatic_annexation_cost = 1.0
 	}
 	benefits = {
 		diplomatic_upkeep = 4
@@ -688,6 +688,48 @@ estate_peasants_autonomous_villagers = {
 		factor = 0
 	}
 }
+
+##########################################
+
+
+estate_nobles_siberian_frontier = {
+	icon = privilege_grant_autonomy
+	max_absolutism = -10
+	land_share = 10
+	influence = 0.1
+	loyalty = 0.05
+	can_select = {
+		OR = {
+			culture_group = scandinavian
+			culture_group = finno_baltic
+		}
+	}
+	is_valid = {
+		any_owned_province = {
+			OR = {
+				region = russia_region
+				region = ural_region
+				region = west_siberia_region
+				region = east_siberia_region
+			}
+		}
+	}
+	penalties = {
+		min_autonomy = 10
+	}
+	benefits = {
+		may_establish_frontier = yes
+		auto_explore_adjacent_to_colony = yes
+	}
+	ai_will_do = {
+		factor = 0 #giving players agency, not the ai
+	}
+}
+
+
+
+
+
 	
 ###########################################
 #			UNIQUE PRIVILEGES			  #

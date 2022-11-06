@@ -1056,9 +1056,9 @@ macedonia_area = { #5 (Macedonia)
 	148 1853 3001 4702 4780
 }
 
-morea_area = { #4 Central Greece & Crete
-	145 146 163 1773 4701
-}
+#morea_area = { #4 Central Greece & Crete
+#	145 146 163 1773 4701
+#}
 
 northern_greece_area = { #3 #Northern Greece
 	142 144 147 4699 4698
@@ -1199,9 +1199,9 @@ ankara_area = { #3
 	326 4312 4313
 }
 
-aegean_archipelago_area = { #4
-	164 320 2348 3003 4700
-}
+#aegean_archipelago_area = { #4
+#	164 320 2348 3003 4700
+#}
 
 kastamonu_area = { #4
 	325 328 2299 2304
@@ -1211,10 +1211,10 @@ karaman_area = { #4
 	323 324 2301 4307
 }
 
-cukurova_area = { #3
-	color = { 50 177 200 }
-	321 327 2302
-}
+#cukurova_area = { #3
+#	color = { 50 177 200 }
+#	321 327 2302
+#}
 
 aleppo_area = { #4
 	377 1849 2313 4298
@@ -4226,6 +4226,24 @@ mainz_area = {
 	78 4718 5515
 }
 
+#Greece/ERE
+
+morea_area = { #4 Central Greece
+	145 146 1773 4701
+}
+
+crete_area = { #crete + dodecanese
+	163 320 5703
+}
+
+aegean_archipelago_area = { #4
+	164 2348 3003 4700
+}
+
+cukurova_area = { #3 + cyprus
+	color = { 50 177 200 }
+	321 327 2302 5702
+}
 
 #Caucasus
 

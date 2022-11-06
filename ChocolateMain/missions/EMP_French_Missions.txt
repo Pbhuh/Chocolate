@@ -320,7 +320,7 @@ emp_france_missions_1_b = {
 	}
 	has_country_shield = yes
 	
-	emp_fra_french_colony_in_caribbean = {
+	cho_fra_french_colony_in_caribbean = {
 		icon = mission_colonial
 		required_missions = { emp_fra_france_discovers_north_america }
 		completed_by = 1608.7.3
@@ -348,6 +348,65 @@ emp_france_missions_1_b = {
 			#}
 			#BACKUP
 			add_treasury = 250
+		}
+		ai_weight = {
+			factor = 500
+		}
+	}
+	cho_fra_intervention_mexico = {
+		icon = mission_colonial
+		required_missions = { emp_fra_french_colony_in_caribbean }
+		#completed_by = 1867.6.21
+		provinces_to_highlight = {
+			has_discovered = ROOT
+			OR = {
+				area = eastern_mexico_area
+				area = puebla_area
+				area = mexico_area
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			eastern_mexico_area = { #Veracruz
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}	
+			puebla_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}	
+			mexico_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}	
+		}
+		effect = {
+			#add_country_modifier = {
+			#	name = "french_tariffs"
+			#	duration = 7300
+			#}
+			#BACKUP
+			add_treasury = 250
+			#claims on rest of mexico?
+			#personal union cb on mexico?
+			#?
+			
+			#if = {
+			#	limit = {
+			#		exists = SPA
+			#		valid_for_personal_unions_trigger = yes
+			#		SPA = {
+			#			valid_for_personal_unions_trigger = yes
+			#		}
+			#	}
+			#	add_casus_belli = {
+			#		type = cb_restore_personal_union
+			#		months = 300
+			#		target = SPA
+			#	}
+			#}
 		}
 		ai_weight = {
 			factor = 500
@@ -1407,153 +1466,6 @@ emp_france_missions_2_b = {
 		}
 	}
 }
-emp_france_missions_4_b = {
-	slot = 4
-	generic = no
-	ai = yes
-	potential_on_load = {
-		has_dlc = "Emperor"
-	}
-	potential = {
-		has_dlc = "Emperor"
-		tag = FRA
-		NOT = { map_setup = map_setup_random }
-	}
-	has_country_shield = yes
-	
-	
-	emp_fra_france_discovers_the_carribean = {
-		icon = mission_sea_battles
-		required_missions = {  }
-		position = 8
-		trigger = {
-			custom_trigger_tooltip = {
-				tooltip = fra_bengal_discovery.tooltip
-				bengal_region = {
-					has_discovered = ROOT
-				}
-			}
-			custom_trigger_tooltip = {
-				tooltip = fra_coromandel_discovery.tooltip
-				coromandel_region = {
-					has_discovered = ROOT
-				}
-			}
-		}
-		effect = {
-			add_country_modifier = {
-				name = "fra_to_india"
-				duration = 7300
-			}
-			andhra_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_permanent_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-			orissa_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_permanent_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-			north_carnatic_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_permanent_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-		}
-		ai_weight = {
-			factor = 75
-		}
-	}
-	emp_fra_india_expansion = {
-		icon = mission_trade_company_region_abroad
-		required_missions = { emp_fra_france_discovers_the_carribean }
-		position = 9
-		provinces_to_highlight = {
-			has_discovered = ROOT
-			OR = {
-				area = andhra_area
-				area = orissa_area
-				area = north_carnatic_area
-			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-		}
-		trigger = {
-			andhra_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			orissa_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			north_carnatic_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-		}
-		effect = {
-			add_country_modifier = {
-				name = "east_india_trade_rush"
-				duration = 7300
-			}
-			indo_china_region = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-			golconda_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_claim = ROOT }
-				}
-				add_claim = ROOT
-			}
-			garjat_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_claim = ROOT }
-				}
-				add_claim = ROOT
-			}
-		}
-		ai_weight = {
-			factor = 75
-		}
-	}
-	emp_fra_indochina = {
-		icon = french_indochina
-		required_missions = { emp_fra_india_expansion }
-		provinces_to_highlight = {
-			has_discovered = ROOT
-			region = indo_china_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		}
-		trigger = {
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = indo_china_region
-				value = 20
-			}
-		}
-		effect = {
-			add_mercantilism = 10
-		}
-		ai_weight = {
-			factor = 75
-		}
-	}
-	
-}
 
 emp_france_missions_4 = {
 	slot = 4
@@ -1893,6 +1805,153 @@ emp_france_missions_4 = {
 	}
 }
 
+emp_france_missions_4_b = {
+	slot = 4
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Emperor"
+	}
+	potential = {
+		has_dlc = "Emperor"
+		tag = FRA
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	
+	emp_fra_france_discovers_the_carribean = {
+		icon = mission_sea_battles
+		required_missions = {  }
+		position = 8
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = fra_bengal_discovery.tooltip
+				bengal_region = {
+					has_discovered = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = fra_coromandel_discovery.tooltip
+				coromandel_region = {
+					has_discovered = ROOT
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "fra_to_india"
+				duration = 7300
+			}
+			andhra_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			orissa_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			north_carnatic_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 75
+		}
+	}
+	emp_fra_india_expansion = {
+		icon = mission_trade_company_region_abroad
+		required_missions = { emp_fra_france_discovers_the_carribean }
+		position = 9
+		provinces_to_highlight = {
+			has_discovered = ROOT
+			OR = {
+				area = andhra_area
+				area = orissa_area
+				area = north_carnatic_area
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			andhra_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			orissa_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			north_carnatic_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "east_india_trade_rush"
+				duration = 7300
+			}
+			indo_china_region = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			golconda_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+			garjat_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 75
+		}
+	}
+	emp_fra_indochina = {
+		icon = french_indochina
+		required_missions = { emp_fra_india_expansion }
+		provinces_to_highlight = {
+			has_discovered = ROOT
+			region = indo_china_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = indo_china_region
+				value = 20
+			}
+		}
+		effect = {
+			add_mercantilism = 10
+		}
+		ai_weight = {
+			factor = 75
+		}
+	}
+	
+}
 emp_france_missions_5 = {
 	slot = 5
 	generic = no
