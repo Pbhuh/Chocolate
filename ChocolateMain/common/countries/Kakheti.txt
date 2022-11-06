@@ -1,4 +1,4 @@
-graphical_culture = greekgfx #easterngfx
+graphical_culture = easterngfx
 
 color = { 236  196  186 }
 

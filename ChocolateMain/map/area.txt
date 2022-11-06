@@ -1138,21 +1138,21 @@ east_adriatic_coast_area = { #3
 # Caucasia 							   #
 ########################################
 
-imereti_area = { #3
-	422 462 1856
-}
-
-samtskhe_area = { #3
-	2196 2204 4303
-}
-
-kartli_kakheti_area = { #3
-	423 2203 4301
-}
-
-armenia_area = { #5
-	420 419 2202 2205 4302
-}
+#imereti_area = { #3
+#	422 462 1856
+#}
+#
+#samtskhe_area = { #3
+#	2196 2204 4303
+#}
+#
+#kartli_kakheti_area = { #3
+#	423 2203 4301
+#}
+#
+#armenia_area = { #5
+#	420 419 2202 2205 4302
+#}
 
 shirvan_area = { #5 #Northern Azerbaijan
 	color = { 225 231 53 }
@@ -1176,9 +1176,9 @@ rum_area = { #5
 	329 1846 2300 4314 4315
 }
 
-erzurum_area = { #3	Erzurum and Trebizond
-	330 331 2305
-}
+#erzurum_area = { #3	Erzurum and Trebizond
+#	330 331 2305 5721
+#}
 
 hudavendigar_area = { #3
 	316 317 2296
@@ -4224,6 +4224,29 @@ kustenland_area = {
 
 mainz_area = {
 	78 4718 5515
+}
+
+
+#Caucasus
+
+erzurum_area = { #3	Erzurum and Trebizond
+	330 331 2305 5721
+}
+
+imereti_area = { #3
+	422 462 1856 5722
+}
+
+samtskhe_area = { #3
+	2196 2204 4303 5724
+}
+
+kartli_kakheti_area = { #3
+	423 2203 4301 5723 5720
+}
+
+armenia_area = { #5
+	420 419 2202 2205 4302
 }
 
 #############################

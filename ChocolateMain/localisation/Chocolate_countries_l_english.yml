@@ -71,6 +71,8 @@
  NMO_ADJ: "Nemoursian"
  POI: "Poitou"
  POI_ADJ: "Poitou"
+ DUN: "Dunois"
+ DUN_ADJ: "Dunoisian"
  
  #IBERIA
  SEV: "Sevilla"

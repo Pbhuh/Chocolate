@@ -61,6 +61,7 @@ VDN = "countries/Verdun.txt"
 DUN = "countries/Dunois.txt"
 NMO = "countries/Nemours.txt"
 POI = "countries/Poitou.txt"
+#OCC = "occitania" 
 
 #Balkans
 DSS = "countries/SaintSava.txt"
