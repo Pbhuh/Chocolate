@@ -1,0 +1,326 @@
+#written by Pieter
+#events to make history happen more historically
+namespace = Chocolate_railroad
+
+country_event = { #Burgundy secures a bishop on liege
+	id = Chocolate_railroad.1
+	title = Chocolate_railroad.1.t
+	desc = Chocolate_railroad.1.desc
+	picture = CORRUPTION_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		is_year = 1455
+		NOT = { is_year = 1480 }
+		tag = BUR
+		LIE = {	ai = yes }
+		papal_influence = 25
+	}
+
+	mean_time_to_happen = {
+		months = 18
+	}
+	
+	option = {
+		name = Chocolate_railroad.1.a
+		ai_chance = { factor = 1 }
+		add_papal_influence = -25
+		vassalize = LIE
+		add_corruption = 2
+		hidden_effect = {
+			LIE = {
+				define_ruler = {
+					name = "Louis"
+					dynasty = "de Bourbon"
+					adm = 2
+					dip = 1
+					mil = 3
+					age = 18
+					claim = 60
+				}
+				country_event = { 
+					id = Chocolate_war.7
+					days = 3285
+					random = 1000
+				}
+			}
+			
+		}
+	}
+	
+	option = {
+		name = Chocolate_railroad.1.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+country_event = { #Fribourg falls under Savoyard influence
+	id = Chocolate_railroad.5
+	title = Chocolate_railroad.5.t
+	desc = Chocolate_railroad.5.desc
+	picture = ECONOMY_eventPicture
+	
+	major = yes
+	major_trigger = {
+		tag = SAV
+	}
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GAU
+		is_year = 1450
+		NOT = {
+			is_year = 1480
+		}
+		owns = 4721
+	}
+	
+	mean_time_to_happen = {
+		months = 36
+	}
+	
+	option = { #Sell Fribourg to Savoy
+		name = Chocolate_railroad.5.a
+		ai_chance = { 
+			factor = 1
+			modifier = {
+				factor = 10
+				num_of_loans = 1
+			}
+			modifier = {
+				factor = 0
+				total_development = SAV
+			}
+		}
+		tooltip = { 
+		4721 = { cede_province = SAV }
+		}
+		hidden_effect = {
+			country_event = { id = Chocolate_railroad.500 }
+		}
+	}
+	
+	option = { #Keep Fribourg
+		name = Chocolate_railroad.5.b
+		ai_chance = { 
+			factor = 1
+		}
+		add_prestige = 10
+	}
+}
+
+
+country_event = { #Fribourg falls under Savoyard influence Response
+	id = Chocolate_railroad.500
+	title = Chocolate_railroad.500.t
+	desc = Chocolate_railroad.500.desc
+	picture = ECONOMY_eventPicture
+	
+	is_triggered_only = yes
+	major = yes
+	major_trigger = {
+		owns = 4721
+	}
+	trigger = {
+		tag = SAV
+	}
+	
+	option = { #Sell Fribourg to Savoy
+		name = Chocolate_railroad.500.a
+		ai_chance = { 
+			factor = 10
+			modifier = {
+				factor = 0
+				num_of_loans = 3
+			}
+		}
+		4721 = { cede_province = SAV remove_core = ROOT }
+	}
+	
+	option = { 
+		name = Chocolate_railroad.5.b
+		ai_chance = { 
+			factor = 1
+		}
+	}
+}
+
+country_event = { #Pledge Alligence to Poland
+	id = Chocolate_railroad.6
+	title = Chocolate_railroad.6.t
+	desc = Chocolate_railroad.6.desc
+	picture = CONQUEST_eventPicture
+		
+	is_triggered_only = yes
+	major = yes
+	major_trigger = {
+		tag = POL
+	}
+	trigger = {
+		tag = TEU
+		has_country_flag = CHO_SubjectPol
+	}
+	
+	option = { #Renew Pledge
+		name = Chocolate_railroad.6.a
+		ai_chance = { 
+			factor = 10
+			modifier = {
+				factor = 0	
+				OR = {
+					total_development = POL
+					army_size = POL
+				}
+			}
+		}
+		grant_independence = yes
+		POL = { create_march = TEU }
+		country_event = {
+			id = Chocolate_railroad.6
+			days = 3650
+		}
+	}
+	
+	option = { #Go our own way
+		name = Chocolate_railroad.6.b
+		ai_chance = { 
+			factor = 1
+		}
+		TEU { grant_independence = yes }
+		set_country_flag = CHO_SubjectPol
+	}
+}
+
+country_event = { #Move Brugge COT to Antwerp
+	id = Chocolate_railroad.8
+	title = Chocolate_railroad.8.t
+	desc = Chocolate_railroad.8.desc
+	picture = HARBOUR_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		owns = 90
+		is_year = 1475
+		NOT = { is_year = 1525 }
+	}
+	
+	mean_time_to_happen = {
+		months = 36
+	}
+	
+	option = { #Let it happen
+		name = Chocolate_railroad.8.a
+		ai_chance = { factor = 10 }
+		90 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
+		1744 = { add_center_of_trade_level = 2 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 owner = { country_event = { id = Chocolate_railroad.80 } } }
+		set_global_flag = CHO_brugge_antwerp_switch_happened
+	}
+	
+	option = { #Create a new canal
+		name = Chocolate_railroad.8.b
+		ai_chance = { 
+			factor = 1
+			modifier = { 
+				factor = 20
+				treasury = 500
+				NOT = {
+					num_of_loans = 1
+				}
+			}
+		}
+		add_treasury = -1000
+	}
+}
+
+country_event = { #Move Brugge COT to Antwerp
+	id = Chocolate_railroad.80
+	title = Chocolate_railroad.80.t
+	desc = Chocolate_railroad.80.desc
+	picture = HARBOUR_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+	}
+	
+	option = { #Let it happen
+		name = Chocolate_railroad.80.a
+		ai_chance = { factor = 1 }
+		tooltip = {
+		90 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
+		1744 = { add_center_of_trade_level = 2 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 }
+		}
+	}
+}
+
+country_event = { #Move Antwerp COT to Amsterdam
+	id = Chocolate_railroad.9
+	title = Chocolate_railroad.9.t
+	desc = Chocolate_railroad.9.desc
+	picture = CITY_VIEW_eventPicture
+	
+	fire_only_once = yes
+	
+	trigger = {
+		owns = 1744
+		1744 = { 
+			devastation = 25
+			NOT = { controlled_by = ROOT }
+		}
+		current_age = age_of_reformation
+		has_global_flag = CHO_brugge_antwerp_switch_happened
+	}
+	
+	mean_time_to_happen = {
+		months = 36
+	}
+	
+	option = { #Let it happen
+		name = Chocolate_railroad.9.a
+		ai_chance = { 
+			factor = 10
+		}
+		1744 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
+		97 = { add_center_of_trade_level = 3 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 owner = { country_event = { id = Chocolate_railroad.90 } } }
+	}
+	
+	option = { #Restore Antwerp
+		name = Chocolate_railroad.9.b
+		ai_chance = { 
+			factor = 1
+			modifier = { 
+				factor = 20
+				treasury = 500
+				NOT = {
+					num_of_loans = 1
+				}
+			}
+		}
+		add_treasury = -1000
+	}
+}
+
+
+country_event = { #Move Antwerp COT to Amsterdam
+	id = Chocolate_railroad.90
+	title = Chocolate_railroad.90.t
+	desc = Chocolate_railroad.90.desc
+	picture = HARBOUR_eventPicture
+	
+	is_triggered_only = yes
+	
+	trigger = {
+	}
+	
+	option = { #Let it happen
+		name = Chocolate_railroad.90.a
+		ai_chance = { factor = 1 }
+		tooltip = {
+		1744 = { add_center_of_trade_level = -2 add_base_tax = -4 add_base_production = -4 add_base_manpower = -2 }
+		97 = { add_center_of_trade_level = 3 add_base_tax = 4 add_base_production = 4 add_base_manpower = 2 }
+		}
+	}
+}

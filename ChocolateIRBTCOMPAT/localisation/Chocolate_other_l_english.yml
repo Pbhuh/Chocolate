@@ -1,0 +1,94 @@
+﻿l_english:
+ #CULTURE
+ arpitan: "Arpitan"
+ northumbrian: "Northumbrian"
+ rusyn: "Rusyn"
+ red_rus: "Cherven" #Red Rus'
+ markish: "Märkish"
+ rhaeto_romance: "Rhaetian" #Rhaeto-Romance
+ kashubian: "Kashubian"
+ ingrian: "Ingrian"
+ gutnish: "Gutnish"
+ siebenburger: "Siebenburger"
+ moldovan: "Moldavian"
+ livonian: "Livonian"
+ brythonic:0 "Brythonic"
+ hiberno_norman:0 "Old English"
+ lorrain:0 "Lorrain"
+ poitevin:0 "Poitevin"
+ angevin:0 "Angevin" #Or Armorican
+ finno_baltic:0 "Finno-Baltic"
+ khoisan_group:0 "Khoisan"
+ damaqua:0 "Damaqua"
+ namaqua:0 "Namaqua"
+ san:0 "San"
+ venda:0 "Venda"
+ xhosa:0 "Xhosa"
+ swati:0 "Swati"
+ pedi:0 "Pedi"
+ sotho:0 "Sotho"
+ tswana:0 "Tswana"
+ tsonga:0 "Tsonga"
+ 
+ #BOOKMARKS
+ PeaceWestphalia_BOOKMARK:0 "Peace of Westphalia"
+ PeaceWestphalia_BOOKMARK_DESC:0 "On the 24th of October 1648, the Thirty Years War was formally ended with multiple treaties being signed between the various nations involved. Now we stand upon a New Europe, with the Victors in a perfect position to expand and the Holy Roman Empire effectively being made a mere confederation."
+ 
+ #OTHER
+ NOT_PEASANT_REPUBLIC: "Peasant Republics cannot become a Free City"
+ 
+ #Estates
+ CHO_estates_weakened: "Every Vassal Subject will be given the Strong Ducal Vassal modifier, giving them reduced forcelimit."
+ CHO_estates_weakened_rem: "Strong Ducal Vassal modifier, giving them reduced forcelimit, will be removed from all Vassals."
+ estate_nobles_silesian_strong_duchies:0 "Silesian Strong Duchies"
+ estate_nobles_silesian_strong_duchies_desc:0 "Silesia is a decentralized region in which local dukes and counts have some independence. They have sworn fealty to us. This system has its benefits but makes maintaining the many local rulers a significant challenge."
+ 
+ #Centers of Trade
+ natural_harbor:0 "Natural Harbor"
+ staple_port:0 "Anchorage"
+ entrepot:0 "Entrepot"
+ regional_port:0 "Regional Port"
+ world_port:0 "World Port"
+ natural_harbor_desc:0 "This province is a natural harbor well-suited for sheltering merchant ships. By constructing some local infrastructure, this location could become a center for coastal trade."
+ staple_port_desc:0 "This province has developed into a local anchorage for traders, with rudimentary infrastructure in place."
+ entrepot_desc:0 "This province is a significant local port and has thus developed a system of duties and regulatory personel to ensure effective import and export of goods."
+ regional_port_desc:0 "This city is a major regional port and many shipping crews stop over to buy and sell goods."
+ world_port_desc:0 "This city is without peer in global ports. Fleets flying flags from nations across the globe can be found at the docks; their crews, capital, and goods contributing to this commercial hive." 
+ 
+ crossroads:0 "Crossroads"
+ emporium:0 "Emporium"
+ market_town:0 "Market"
+ regional_market:0 "Regional Market"
+ world_trade_center:0 "World Trade Center"
+ crossroads_desc:0 "This province is a natural confluence of trade routes. By constructing some local infrastructure, this location could become a center for inland trade."
+ emporium_desc:0 "This province has developed into a common destination for traders to exchange their wares."
+ market_town_desc:0 "This province is a significant local market and has thus developed an established merchant community."
+ regional_market_desc:0 "This city is a major regional market and traders regulary frequent it to buy and sell goods."
+ world_trade_center_desc:0 "This city is without peer in global markets. Traders from far across the globe travel here to make their fortunes."
+ 
+ #Religion
+ calvinist_school:1 "Calvinism"
+ calvinist_school_desc:1 "The Calvinist School of Thought follows the teachings of John Calvin.  Its doctrines include predestination and God's absolute sovereignty in the salvation of the human soul from death and eternal damnation."
+ dutch_reformed_school:1 "Dutch Reformed"
+ dutch_reformed_school_desc:1 "The Dutch Reformed School of Thought follows most of the same teachings as Calvinism.  It became the predominant form of Reformed beliefs in the Netherlands, being very tolerant compared to most countries in this era."
+ zwinglian_school:1 "Zwinglian"
+ zwinglian_school_desc:1 "The Zwinglian School of Thought follows the teachings of Huldrych Zwingli. Zwingli believed that the state governed with divine sanction. He believed that both the church and the state are placed under the sovereign rule of God. Christians were obliged to obey the government, but civil disobedience was allowed if the authorities acted against the will of God."
+ huguenots_school:1 "Huegenots"
+ huguenots_school_desc:1 "The Huguenot School of Thought follows most of the same teachings as Calvinism. The Huguenots are believed to have been concentrated among the population in the southern and western parts of the Kingdom of France. As Huguenots gained influence and more openly displayed their faith, Catholic hostility grew. A series of religious conflicts followed, known as the French Wars of Religion, fought intermittently from 1562 to 1598."
+ puritan_school:1 "Puritanism"
+ puritan_school_desc:1 "The Puritan School of Thought is based upon the Puritans who were English Reformists in the 16th and 17th centuries who sought to purify the Church of England of Roman Catholic practices, maintaining that the Church of England had not been fully reformed and should become more Reformed."
+ presbytarian_school:1 "Presbytarianism"
+ presbytarian_school_desc:1 "The Presbyterian School of Thought is a theology that typically emphasizes the sovereignty of God, the authority of the Scriptures, and the necessity of grace through faith in Christ. Presbyterian church government was ensured in Scotland by the Acts of Union in 1707."
+ baptists_school:1 "Baptists"
+ baptists_school_desc:1 "The Baptist School of Thought can trace their history through the early modern Particular Baptists of England. The first Reformed Baptist church was formed in the 1630s."
+ dummy_christian_school: ""
+ dummy_christian_school_desc: ""
+ 
+ calvinist_scholar_modifier: "Calvinist Scholars"
+ puritan_scholar_modifier: "Puritan Scholars"
+ presbytarian_scholar_modifier: "Presbytarian Scholars"
+ dutch_reformed_scholar_modifier: "Dutch Reformed Scholars"
+ zwinglian_scholar_modifier: "Zwinglian Scholars"
+ huguenots_scholar_modifier: "Huguenot Scholars"
+ baptists_scholar_modifier: "Baptist Scholars"
+ 

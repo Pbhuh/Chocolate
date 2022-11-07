@@ -1,0 +1,46 @@
+#72 - Breisgau
+
+owner = GAU
+controller = GAU
+#add_core = HAB
+add_core = GAU
+culture = swabian
+religion = catholic
+base_tax = 8 
+base_production = 8
+trade_goods = glass 
+base_manpower = 6
+capital = "Freiburg" 
+is_city = yes
+hre = yes
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+fort_15th = yes
+
+1406.1.1 = { owner = TIR controller = TIR add_core = TIR }
+1444.1.1 = { owner = GAU controller = GAU remove_core = TIR } #technical date in 1446, but moving it forward.
+#1453.1.1 = {
+#	owner = HAB
+#	controller = HAB
+#	add_core = HAB
+#	remove_core = BAD
+#}
+1463.12.2 = { owner = TIR controller = TIR add_core = TIR } #Albrecht VI dies taking this at the rough date it goes back to Tirol
+1490.1.1 = { owner = HAB controller = HAB add_core = HAB remove_core = TIR } #nobles force sigismund to cede it to Maximilian I
+1524.4.1 = { unrest = 8 } # Peasant Revolts - 18.000 peasants take Freiburg (May)
+1524.12.1 = { unrest = 0 }
+1797.10.17 = {
+	owner = MOD
+	controller = MOD
+	add_core = MOD
+ 	remove_core = HAB
+ } # Treaty of Campo Formio
+1805.12.26 = {
+	owner = BAD
+	controller = BAD
+	add_core = BAD
+	remove_core = MOD
+ } # Treaty of Pressburg
+1806.7.12 = { hre = no } # The Holy Roman Empire is dissolved

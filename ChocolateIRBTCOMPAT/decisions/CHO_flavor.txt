@@ -1,0 +1,160 @@
+#Flavor for Emperor Fix
+country_decisions = {
+	EFX_unite_austria = {
+		potential = {
+			#tag = STY
+			#dynasty = "von Habsburg"
+			always = no
+		}
+		allow = {
+			HAB = { exists = no }
+			OR = {
+			owns = 134
+			owns = 133
+			}
+			OR = {
+			owns = 4761
+			owns = 1770
+			}
+		}
+		effect = {
+			restore_country_name = yes
+			change_tag = HAB
+			72 = { add_permanent_claim = HAB }
+			73 = { add_permanent_claim = HAB }
+			1768 = { add_permanent_claim = HAB }
+			1769 = { add_permanent_claim = HAB }
+			1880 = { add_permanent_claim = HAB }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	CHO_form_belgium = {
+		major = yes
+		potential = {
+			#bt_generic_can_form_potential_check = yes
+			NOT = { has_country_flag = formed_belgian_flag_btp }
+			NOT = { tag = BEL }
+			NOT = { tag = NED }
+			NOT = { tag = FRA }
+			NOT = { tag = BUR }
+			OR = {
+				primary_culture = wallonian
+				primary_culture = flemish
+			}
+			#NOT = { num_of_cities = 30 }			#With more than 30 cities, we want the tag to be trying to form something else, like NED or FRA
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = flanders_area
+				area = brabant_area
+				area = wallonia_area
+				area = north_brabant_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		allow = {
+			NOT = { exists = BEL }
+			if = { limit = { primary_culture = flemish }
+				NED = { exists = yes }
+			}
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			owns_core_province = 92 # Brussel
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				is_core = ROOT
+				OR = {
+					area = flanders_area
+					area = brabant_area
+					area = wallonia_area
+					area = north_brabant_area
+				}
+			}
+			total_development = 200
+			prestige = 25
+			current_age = age_of_revolutions
+		}
+		effect = {
+			change_tag = BEL
+			remove_non_electors_emperors_from_empire_effect = yes
+			if = {
+				limit = { NOT = { government_rank = 2 } }
+				set_government_rank = 2
+			}
+			add_prestige = 25
+			set_country_flag = formed_belgian_flag_btp
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400 #
+	}
+	CHO_proclaim_UK = {
+		major = yes
+		potential = {
+			#bt_generic_can_form_potential_check = yes
+			NOT = { has_country_flag = proclaimed_UK }
+			tag = GBR
+		}
+		provinces_to_highlight = {
+			region = british_isles_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		allow = {
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			british_isles_region = { 
+				type = all
+				owned_by = ROOT
+			}
+			prestige = 25
+			current_age = age_of_revolutions
+		}
+		effect = {
+			add_accepted_culture = irish
+			override_country_name = UNITED_KINGDOM
+			add_prestige = 25
+			set_country_flag = proclaimed_UK
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400 #
+	}
+	CHO_proclaim_saintsava = {
+		major = yes
+		potential = {
+			#bt_generic_can_form_potential_check = yes
+			NOT = { has_country_flag = proclaimed_DSS }
+			tag = DSS
+		}
+		allow = {
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			prestige = 25
+			ARA = {
+				has_opinion = {
+					who = ROOT
+					value = 100
+				}
+			}
+		}
+		effect = {
+			override_country_name = DuchySaintSava
+			add_prestige = 25
+			set_country_flag = proclaimed_DSS
+			ARA = { 
+				create_guarantee = DSS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400 #
+	}
+}

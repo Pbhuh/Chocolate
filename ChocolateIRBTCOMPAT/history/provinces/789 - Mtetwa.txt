@@ -1,0 +1,21 @@
+#789 - Vryheid/Ndwandwe
+
+culture = nguni
+religion = shamanism #Fetishism
+capital = "Ndwandwe"
+trade_goods = livestock
+hre = no
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+
+latent_trade_goods = {
+	coal
+}
+is_city = yes
+owner = NGU
+controller = NGU
+add_core = NGU
+
+1497.12.25 = { discovered_by = POR } #Vasco Da Gama
+1816.1.1 = { capital = "Bulawayo" } # Zulu Kingdom

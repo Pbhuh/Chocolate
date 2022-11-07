@@ -1,0 +1,1273 @@
+cho_byzantine_missions_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Purple Phoenix"
+	}
+	potential = {
+		tag = BYZ
+		has_dlc = "Purple Phoenix"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	
+	cho_recover_thrace = { #recover thrace
+		icon = mission_assemble_an_army
+		required_missions = {  } #None
+		provinces_to_highlight = {
+			OR = {
+				#recover thrace_area
+				province_id = 149
+				province_id = 4779
+				province_id = 1764
+				province_id = 4705
+				#keep current lands
+				province_id = 145
+				province_id = 146
+				province_id = 1773
+				province_id = 4701
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_or_non_sovereign_subject_of = 149
+			owns_or_non_sovereign_subject_of = 4779
+			owns_or_non_sovereign_subject_of = 1764
+			owns_or_non_sovereign_subject_of = 4705
+			#keep current lands
+			owns_or_non_sovereign_subject_of = 145
+			owns_or_non_sovereign_subject_of = 146
+			owns_or_non_sovereign_subject_of = 1773
+			owns_or_non_sovereign_subject_of = 4701
+		}
+		effect = {
+			add_country_modifier = {
+				name = "byzantium_resurgent"
+				duration = 5475
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	cho_conquer_dacia = {
+		icon = mission_assemble_an_army
+		required_missions = { cho_recover_thrace recover_the_balkans }
+		position = 3
+		provinces_to_highlight = {
+			OR = {
+				area = wallachia_area
+				area = oltenia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			wallachia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT 
+			}			
+			oltenia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT 
+			}
+		}
+		effect = {
+			#add_accepted_culture = romanian?
+		}
+		#ai_weight = {
+		#	factor = 10	#Byzantium should not heavily focus on this
+		#}
+	}
+	
+	cho_kingdom_of_croatia = {
+		icon = mission_pf_cross
+		required_missions = { cho_rascia_and_sirmium } #None
+		provinces_to_highlight = {
+			OR = {
+				area = east_adriatic_coast_area
+				area = croatia_area
+				area = slavonia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			east_adriatic_coast_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			croatia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			slavonia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			bosnia_area = { 
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			#carinthia_area = {
+			#	limit = {
+			#		NOT = { is_core = ROOT }
+			#		NOT = { is_permanent_claim = ROOT }
+			#	}
+			#	add_permanent_claim = ROOT
+			#}
+			#croatia_area = {
+			#	limit = {
+			#		NOT = { is_core = ROOT }
+			#		NOT = { is_permanent_claim = ROOT }
+			#	}
+			#	add_permanent_claim = ROOT
+			#}
+			add_country_modifier = {
+				name = "balkan_empire"
+				duration = 5475
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	### REWORK MISSIONS BELOW ###
+	
+	recover_south_italy = {
+		icon = mission_italian_condottiere
+		required_missions = { }
+		position = 5
+		provinces_to_highlight = {
+			OR = {
+				area = apulia_area
+				area = calabria_area
+				area = naples_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			naples_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			apulia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			calabria_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			capital_scope = {
+				add_base_manpower = 2
+				add_base_tax = 2
+				add_base_production = 2
+			}
+			lazio_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			western_sicily_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			lazio_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			add_permanent_claim = 124
+			add_permanent_claim = 2982
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	recover_sicily = {
+		icon = mission_sea_battles
+		required_missions = { recover_south_italy }
+		provinces_to_highlight = {
+			OR = {
+				area = western_sicily_area
+				province_id = 124
+				province_id = 2982
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			western_sicily_area = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			owns_or_non_sovereign_subject_of = 124
+			owns_or_non_sovereign_subject_of = 2982
+		}
+		effect = {
+			add_country_modifier = {
+				name = "theme_of_sicily"
+				duration = 5475
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+}
+
+cho_byzantine_missions_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Purple Phoenix"
+	}
+	potential = {
+		tag = BYZ
+		has_dlc = "Purple Phoenix"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	recover_greece = { #recover macedon
+		icon = mission_assemble_an_army
+		required_missions = {  } #None
+		provinces_to_highlight = {
+			OR = {
+				#area = macedonia_area
+				province_id = 148
+				province_id = 147
+				province_id = 144
+				province_id = 1853
+				province_id = 4702
+				#keep current lands
+				province_id = 145
+				province_id = 146
+				province_id = 1773
+				province_id = 4701
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_or_non_sovereign_subject_of = 144
+			owns_or_non_sovereign_subject_of = 147
+			owns_or_non_sovereign_subject_of = 148
+			owns_or_non_sovereign_subject_of = 1853
+			owns_or_non_sovereign_subject_of = 4702
+			#keep current lands
+			owns_or_non_sovereign_subject_of = 145
+			owns_or_non_sovereign_subject_of = 146
+			owns_or_non_sovereign_subject_of = 1773
+			owns_or_non_sovereign_subject_of = 4701
+		}
+		effect = {
+			add_country_modifier = {
+				name = "byzantium_resurgent"
+				duration = 5475
+			}
+			#REWARD CLAIMS FOR NEXT MISSION
+			bulgaria_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			silistria_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			thrace_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			hudavendigar_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}	
+			aydin_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			if = {
+				limit = {
+					has_dlc = "Purple Phoenix" #For the PP mission to conquer Albania
+				}
+				albania_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				3001 = {
+					if = {
+						limit = {
+							NOT = { is_core = ROOT }
+							NOT = { is_permanent_claim = ROOT }
+						}
+						add_permanent_claim = ROOT
+					}
+				}
+				4780 = {
+					if = {
+						limit = {
+							NOT = { is_core = ROOT }
+							NOT = { is_permanent_claim = ROOT }
+						}
+						add_permanent_claim = ROOT
+					}
+				}
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	recover_the_balkans = {
+		icon = mission_eastern_european_city
+		required_missions = { recover_greece cho_recover_thrace }
+		position = 2
+		provinces_to_highlight = {
+			OR = {
+				area = bulgaria_area
+				area = silistria_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			bulgaria_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			silistria_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			#find better reward
+			apulia_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			calabria_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			naples_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	cho_rascia_and_sirmium = {
+		icon = mission_pf_cross
+		required_missions = { recover_the_balkans } #None
+		provinces_to_highlight = {
+			OR = {
+				#area = east_adriatic_coast_area
+				area = rascia_area
+				area = serbia_area
+				area = herzegovina_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			#east_adriatic_coast_area = {
+			#	type = all
+			#	country_or_non_sovereign_subject_holds = ROOT
+			#}
+			rascia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			serbia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			herzegovina_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			
+		}
+		effect = {
+			#carinthia_area = {
+			#	limit = {
+			#		NOT = { is_core = ROOT }
+			#		NOT = { is_permanent_claim = ROOT }
+			#	}
+			#	add_permanent_claim = ROOT
+			#}
+			#croatia_area = {
+			#	limit = {
+			#		NOT = { is_core = ROOT }
+			#		NOT = { is_permanent_claim = ROOT }
+			#	}
+			#	add_permanent_claim = ROOT
+			#}
+			add_country_modifier = {
+				name = "balkan_empire"
+				duration = 5475
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	cho_prepare_against_venice = { #New
+		icon = mission_conquer_50_development
+		required_missions = { }
+		#provinces_to_highlight = {
+		#	area = venetia_area
+		#	NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		#}
+		trigger = {
+			OR = {
+				AND = {
+					is_enemy = VEN
+					naval_forcelimit = VEN
+				}
+				AND = {
+					NOT = { exists = VEN }
+					112 = {
+						is_strongest_trade_power = ROOT
+					}
+					137 = {
+						is_strongest_trade_power = ROOT
+					}
+				}
+			}
+		}
+		effect = {
+			if = { limit = { exists = VEN }
+				#add special CB?
+				
+			}
+			else = {
+				#do something else 
+			}
+			venetia_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+			add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	destroy_venice_pp = { #New
+		icon = mission_conquer_50_development
+		required_missions = { cho_prepare_against_venice }
+		provinces_to_highlight = {
+			area = venetia_area
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			OR = {
+				OR = {
+					AYU = {
+						humiliated_by = ROOT
+					}
+					ROOT = {
+						has_pillaged_capital_against = AYU
+					}
+				}
+				venetia_area = {
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+			}
+		}
+		effect = {
+			country_event = { id = flavor_byz.1 }
+			add_country_modifier = {
+				name = "venetian_revenge"
+				duration = 7300
+			}
+			# non-purple phoenix dlc mission effect
+			#add_prestige = 20
+			#add_adm_power = 100
+			#country_event = { id = flavor_byz.1 }
+			#venetia_area = {
+			#	add_province_modifier = {
+			#		name = "faster_integration"
+			#		duration = 5475
+			#	}
+			#}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+}
+
+cho_byzantine_missions_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Purple Phoenix"
+	}
+	potential = {
+		tag = BYZ
+		has_dlc = "Purple Phoenix"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	cho_prepare_last_stand = {
+		icon = mission_have_two_subjects
+		required_missions = {  }
+		completed_by = 1445.1.1
+		
+		trigger = {
+			army_size_percentage = 1.0
+			#italian volunteers
+			calc_true_if = {
+				all_country = {
+					OR = {
+						tag = GEN
+						tag = VEN
+						tag = NAP
+						tag = ARA
+					}
+					has_opinion = {
+						who = ROOT
+						value = 50
+					}
+				}
+				amount = 2
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "french_chivalry"
+				duration = 3650
+			}
+			#ADD APPROPRIATE MODIFIER
+		}
+		ai_weight = {
+			factor = 500
+		}
+	}
+	
+	recover_albania = {
+		icon = mission_pf_soldier
+		required_missions = { recover_greece }
+		position = 2
+		provinces_to_highlight = {
+			OR = {
+				area = albania_area
+				area = macedonia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			albania_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			macedonia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			east_adriatic_coast_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			rascia_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			serbia_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			bosnia_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	recover_east_islands = {
+		icon = mission_pf_map_table
+		
+		required_missions = {
+			recover_the_coast_of_asia_minor #maybe not?
+		}
+		provinces_to_highlight = {
+			area = aegean_archipelago_area
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			aegean_archipelago_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			corsica_sardinia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			baleares_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			add_permanent_claim = 126
+		}
+	}
+	recover_west_islands = {
+		icon = mission_invade_island
+		required_missions = {
+			recover_east_islands
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = corsica_sardinia_area
+				province_id = 126
+				province_id = 333
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			corsica_sardinia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			baleares_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			126 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			tripolitania_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			djerba_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	
+	recover_tripoli = {
+		icon = mission_arabian_fort
+		required_missions = {
+			recover_west_islands
+		}
+		position = 6
+		provinces_to_highlight = {
+			OR = {
+				area = tripolitania_area
+				area = djerba_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			tripolitania_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			djerba_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			tunisia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			kabylia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	recover_tunis = {
+		icon = mission_pf_soldier
+		required_missions = {
+			recover_tripoli
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = tunisia_area
+				area = kabylia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			tunisia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			kabylia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			lower_andalucia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			upper_andalucia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	recover_south_spain = {
+		icon = mission_pf_map_table
+		required_missions = {
+			recover_tunis
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = lower_andalucia_area
+				area = upper_andalucia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			lower_andalucia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			upper_andalucia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			northern_morocco_area = {
+				limit = {
+					NOT = { is_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_claim = ROOT
+			}
+			upper_andalucia_area = {
+				limit = { owned_by = ROOT }
+				add_province_modifier = {
+					name = "faster_integration"
+					duration = 5475
+				}
+			}
+			lower_andalucia_area = {
+				limit = { owned_by = ROOT }
+				add_province_modifier = {
+					name = "faster_integration"
+					duration = 5475
+				}
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+}
+	
+cho_byzantine_missions_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Purple Phoenix"
+	}
+	potential = {
+		tag = BYZ
+		has_dlc = "Purple Phoenix"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	cho_ready_naval_force = {
+		icon = mission_galleys_in_port
+		required_missions = {  }
+		completed_by = 1445.1.1
+		
+		trigger = {
+			navy_size_percentage = 0.8
+			num_of_galley = 6
+		}
+		effect = {
+			#add_country_modifier = {
+			#	name = "french_chivalry"
+			#	duration = 3650
+			#}
+			#ADD APPROPRIATE MODIFIER
+			add_navy_tradition = 5
+		}
+		ai_weight = {
+			factor = 500
+		}
+	}
+	
+	recover_the_coast_of_asia_minor = {
+		icon = mission_galleys_in_port
+		required_missions = { cho_ready_naval_force }
+		provinces_to_highlight = {
+			OR = {
+				area = hudavendigar_area
+				area = aydin_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			hudavendigar_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			aydin_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_dlc = "Purple Phoenix" } }
+				germiyan_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				ankara_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				karaman_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				kastamonu_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				rum_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				thrace_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				erzurum_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				add_permanent_claim = 327 # Adana
+				add_permanent_claim = 2302 # Icel
+				add_permanent_claim = 2750 # Plovdiv
+				add_permanent_claim = 4310 # Divrigi
+			}
+			else = {
+				germiyan_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				ankara_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+				kastamonu_area = {
+					limit = {
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	recover_west_anatolia = {
+		icon = mission_non-western_cavalry_raid
+		position = 2
+		required_missions = {
+			recover_the_coast_of_asia_minor
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = germiyan_area
+				area = ankara_area
+				area = kastamonu_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			germiyan_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			ankara_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			kastamonu_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			karaman_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			rum_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			cukurova_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	recover_central_anatolia = {
+		icon = mission_pf_soldier
+		required_missions = {
+			recover_west_anatolia
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = karaman_area
+				area = rum_area
+				area = cukurova_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			karaman_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			rum_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			cukurova_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			dulkadir_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			erzurum_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	### REWORK BELOW ###
+	
+	reestablish_the_theme_system_pp = {
+		icon = mission_pf_map_table
+		position = 5
+		required_missions = { 
+			recover_central_anatolia
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = dulkadir_area
+				area = erzurum_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			dulkadir_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			erzurum_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_permanent_claim = 285
+			add_permanent_claim = 2410
+			if = {
+				limit = {
+					NOT = { has_global_flag = constantinople_restored }
+				}
+				151 = {
+					add_base_tax = 4
+					add_base_production = 4
+					add_base_manpower = 3
+				}
+				set_global_flag = constantinople_restored
+			}	
+			add_country_modifier = {
+				name = "the_theme_system"
+				duration = -1
+			}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+}
+
+cho_byzantine_missions_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Purple Phoenix"
+	}
+	potential = {
+		tag = BYZ
+		has_dlc = "Purple Phoenix"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	cho_take_out_epirus = { #conquer epirus
+		icon = mission_assemble_an_army
+		required_missions = {  } #None
+		provinces_to_highlight = {
+			OR = {
+				owned_by = EPI
+				province_id = 4699
+				province_id = 4698
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			OR = {
+				NOT = { EPI = { exists = yes } }
+				EPI = { is_subject_of = ROOT }
+			}
+			owns_or_non_sovereign_subject_of = 4698
+			owns_or_non_sovereign_subject_of = 4699
+		}
+		effect = {
+			add_prestige = 15
+			#add_effect
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	recover_crimea = { #Take out Theodoro
+		icon = mission_galleys_in_port
+		required_missions = {
+			recover_the_coast_of_asia_minor
+		}
+		position = 3
+		provinces_to_highlight = {
+			OR = {
+				owned_by = FEO
+				province_id = 2410
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			OR = {
+				NOT = { FEO = { exists = yes } }
+				FEO = { is_subject_of = ROOT }
+			}
+			owns_or_non_sovereign_subject_of = 2410
+		}
+		effect = {
+			#285 = {
+			#	add_trade_modifier = {
+			#		who = root
+			#		duration = 7300
+			#		power = 35
+			#		key = byzantine_kaffa
+			#	}
+			#}
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+	
+	cho_take_out_trebizond = { #conquer trebizond
+		icon = mission_assemble_an_army
+		required_missions = {  } 
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				owned_by = TRE
+				province_id = 330
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			OR = {
+				NOT = { TRE = { exists = yes } }
+				TRE = { is_subject_of = ROOT }
+			}
+			owns_or_non_sovereign_subject_of = 330
+		}
+		effect = {
+			add_prestige = 15
+			#add_effect
+		}
+		ai_weight = {
+			factor = 500	#Byzantium is basically Ottomans in its conquest behavior
+		}
+	}
+}

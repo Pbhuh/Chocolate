@@ -1,0 +1,15 @@
+#4781 - Pretoria/Kweneng'
+
+culture = tswana
+religion = shamanism #Fetishism
+capital = "Kweneng’"
+trade_goods = livestock
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+is_city = yes
+owner = TSW
+controller = TSW
+add_core = TSW

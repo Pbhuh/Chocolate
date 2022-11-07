@@ -1,0 +1,77 @@
+country_decisions = {
+	
+	construct_palk_strait = {
+		major = yes
+		potential = {
+			always = no
+			is_random_new_world = no
+			OR = {
+				ai = no
+				AND = {
+					treasury = 60000
+					owns_or_vassal_of = 2100
+				}
+			}
+			has_discovered = 2100
+			2100 = {
+				range = ROOT
+				NOT = { 
+					has_great_project = {
+						type = palk_strait 
+					}
+				}
+				NOT = { 
+					has_construction = palk_strait 
+				}
+			}
+			adm_tech = 18
+		}
+		provinces_to_highlight = {
+			province_id = 2100
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { owner = { vassal_of = ROOT } }
+			}
+		}
+		allow = {
+			owns_or_vassal_of = 2100
+			is_subject = no
+			adm_tech = 22
+			treasury = 30000
+		}
+		effect = {
+			2100 = {	# stuff
+				add_great_project = { type = palk_strait instant = yes }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	cancel_palk_strait = {
+		major = yes
+		potential = {
+			always = no
+			ai = no
+			owns_or_vassal_of = 2100
+			is_subject = no
+			2100 = {
+				has_construction = palk_strait
+			}
+		}
+		allow = {
+			2100 = {
+				has_construction = palk_strait
+			}
+		}
+		effect = {
+			2100 = {	#
+				cancel_construction = yes
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

@@ -1,0 +1,95 @@
+estate_guilds =
+{
+	icon = 12
+
+	# If true, country will get estate
+	trigger = {	
+		OR = {
+			has_reform = pirate_republic_reform
+			has_reform = pirate_republic
+			has_reform = pirate_kingdom
+			has_reform = veche_republic
+			has_government_attribute = is_merchant_republic
+			has_reform = trading_city
+			has_government_attribute = is_pirate_republic_reform
+			tag = FRI
+		}
+		NOT = {
+			has_estate = estate_church
+		}
+	}
+
+	# These scale with loyalty & power
+	
+	country_modifier_happy = {
+	}
+	country_modifier_neutral = {
+	}	
+	country_modifier_angry = {
+	}
+	land_ownership_modifier = {
+	}
+
+	province_independence_weight = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			culture_group = owner
+			religion_group = owner
+		}
+		modifier = {
+			factor = 1.5
+			base_manpower = 5
+		}
+		modifier = {
+			factor = 0.75
+			development = 20
+		}
+		modifier = {
+			factor = 0.5
+			NOT = { is_state_core = owner }
+		}
+	}
+
+	# Influence modifiers
+	base_influence = 0
+	
+	#Alternative naming of estates
+	#custom_name = {
+	#	desc = estate_beys
+	#	trigger = {
+	#		technology_group = ottoman
+	#	}
+	#}
+	
+	custom_name = {
+		desc = estate_pirate_guild #admin
+		trigger = {
+			OR = {
+				has_reform = pirate_republic_reform
+				has_reform = pirate_republic
+				has_reform = pirate_kingdom
+			}
+		}
+	}
+	
+	color = { 200 0 50 }
+	
+	privileges = {
+	}
+
+	agendas = {
+		estate_guilds_build_university_in_y
+		estate_guilds_develop_x
+		estate_guilds_build_production_building_in_y
+		estate_guilds_build_manufactory_in_y
+		estate_guilds_hire_advisor
+		estate_guilds_fire_advisor
+		estate_guilds_reduce_war_exhaustion
+		estate_guilds_recover_stability
+		estate_guilds_increase_stability
+		estate_guilds_reduce_overextension
+	}
+	
+	influence_from_dev_modifier = 1.0
+}

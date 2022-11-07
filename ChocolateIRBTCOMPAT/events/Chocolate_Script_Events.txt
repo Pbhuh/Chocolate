@@ -1,0 +1,117 @@
+#written by Pieter
+namespace = Chocolate_script
+
+country_event = { #Teuton Mission Check
+	id = Chocolate_script.1
+	title = Chocolate_script.1.t
+	desc = Chocolate_script.1.desc
+	picture = REVOLUTION_eventPicture
+	
+	#hidden = yes
+			
+	immediate = {
+		random_known_country = {
+			limit = { is_force_converted = yes }
+			save_event_target_as = force_converted_check
+		}
+	}
+	
+	trigger = {
+		tag = TEU
+		any_known_country = {
+			is_force_converted = yes
+		}
+		always = no
+	}
+
+	mean_time_to_happen = {
+		months = 12
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_script.1.a
+		if = {
+			limit = {
+				has_won_war_against = {
+					who = event_target:force_converted_check 
+					max_years_since = 25
+				}
+			}
+			set_country_flag = cho_teu_force_converted_nation
+			add_prestige = 25
+		}
+	}
+}
+
+
+country_event = { #Clean Age 0 Modifiers
+	id = Chocolate_script.2
+	title = Chocolate_script.2.t
+	desc = Chocolate_script.2.desc
+	picture = REVOLUTION_eventPicture
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		current_age = age_of_reformation
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		every_country = {
+			remove_country_modifier = guns_of_urban_modifier
+			remove_country_modifier = guns_of_urban_light_modifier
+			remove_country_modifier = venetian_trade_modifier
+			remove_country_modifier = venetian_trade_light_modifier
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+		}
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_script.2.a
+	}
+}
+
+
+country_event = { #Clean Age 1 Modifiers
+	id = Chocolate_script.3
+	title = Chocolate_script.3.t
+	desc = Chocolate_script.3.desc
+	picture = REVOLUTION_eventPicture
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		current_age = age_of_absolutism
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		every_country = {
+			remove_country_modifier = ab_spain_tercio_modifier
+			remove_country_modifier = ab_spain_tercio_light_modifier
+			remove_country_modifier = ab_mughal_artillery_modifier
+			remove_country_modifier = ab_mughal_artillery_light_modifier
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+			#remove_country_modifier = the_proper_old_ways
+		}
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_script.3.a
+	}
+}

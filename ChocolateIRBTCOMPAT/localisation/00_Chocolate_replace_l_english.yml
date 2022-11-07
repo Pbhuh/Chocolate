@@ -1,0 +1,62 @@
+﻿l_english:
+
+ #Countries
+ BRE: "Bremen-City"
+ VOL: "Volhynia"
+ VOL_ADJ: "Volhynian"
+ RIG: "Riga-City"
+ MCM:0 "South Munster"
+ ULS:0 "Iveagh"
+ ULC_adj:0 "Iveaghan"
+ 
+ #Formables, Flags
+ british_nation_diplomatically_title:0 "@GBR Form British Nation Diplomatically"
+ british_nation_title:0 "@GBR Form British Nation"
+ spanish_nation_diplomatically_title:0 "@SPA Form Spanish Nation Diplomatically"
+ spanish_nation_title:0 "@SPA Form Spanish Nation Militarily"
+ netherlands_nation_title:0 "@NED Form Dutch Nation"
+ 
+ #Culture Override
+ west_slavic: "Central European"
+ ryazanian: "Severian"
+ saxon: "Upper Saxon"
+ ruthenian: "Kievan"
+ carpathian: "Romanian"
+ romanian: "Wallachian"
+ gaelic:0 "Gaelic"
+ khoisan:0 "Cape Khoi"
+ southern_african:0 "Southern Bantu"
+ 
+ #MISSIONS
+ #dutch 
+ emp_ned_baltic_bulk_trades_title: "Moedernegotie"
+ #emp_ned_baltic_bulk_trades_desc: "Moedernegotie"
+ emp_ned_challenge_spanish_power_title:0 "Zeemacht"
+ emp_ned_challenge_spanish_power_desc:0 "Our rivals constantly eye our trade and even our lands with clearly envious eyes. We must be ready to fend them off!"
+ emp_ned_discover_australia_title: "Land in New Holland"
+ #emp_ned_discover_australia_desc: "Land in New Holland"
+ emp_ned_settle_north_america_title: "Settle New Amsterdam"
+ emp_ned_settle_north_america_desc: "The Americas produce many lucrative goods which we would be foolish to ignore. It's vital that we establish a presence in the north, where we could perhaps found a city. This city could become a major world center of trade."
+ emp_ned_reform_the_generality_lands_title: "Modernize the Estates"
+ #emp_ned_reform_the_generality_lands_desc: "Modernize the Estates"
+ emp_ned_the_true_freedom_title: "Stock Exchange"
+ emp_ned_merge_the_stadtholders_title: "Maurician Reforms"
+ gc_cas_spa_spanish_main_title: "The [Root.GetAdjective] Main"
+ 
+ emp_ned_leiden_university_title: "[Root.GetUniNameNetherlands] University"
+ emp_ned_leiden_university_desc: "Honest discourse and intellectual freedom are the foundations upon which our universities rest. State support and promotion of our esteemed and open institutions of higher learning is sure to attract talented minds from across Europe."
+ 
+ recover_greece_title: "Recover Macedonia"
+ recover_greece_desc: "Recover Macedonia"
+ 
+ #OTHERS
+ obj_30_development_city_desc:0 "Own and control a core province with at least §Y40§! development."
+ obj_30_development_city_tooltip:0 "Cored Province with §Y40§! development\n"
+ obj_100_development_desc:0 "Reach a total of at least §Y200§! development in your nation."
+ obj_large_forcelimit_desc:0 "Have a land force limit of at least §Y300§! regiments."
+ obj_large_subject_desc:0 "Have a subject with over §Y300§! development."
+ obj_huge_capital_desc:0 "At least §Y70§! development in the capital."
+ obj_unify_culture_desc:0 "Own all provinces of your culture."
+ 
+ #
+ hun_ladislaus_postumus_warning_tooltip:0 "§RAs the heir to both Austria and Hungary, should Ladislaus Postumus come of age and inherit both thrones, Hungary will be able to get Austria in a Personal Union. However Inner Austria might protest§!"
