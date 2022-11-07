@@ -48,6 +48,8 @@
  
  recover_greece_title: "Recover Macedonia"
  recover_greece_desc: "Recover Macedonia"
+ recover_crimea_title: "Take out Theodoro"
+ recover_crimea_desc: "Take out Theodoro"
  
  #OTHERS
  obj_30_development_city_desc:0 "Own and control a core province with at least §Y40§! development."
