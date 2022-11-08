@@ -4,18 +4,18 @@
 
   --NDiplomacy changes   note subsection for treaties
 NDefines.NDiplomacy.FAVORS_LAND_DIVIDER = 4			-- from 2      note inversed value
-NDefines.NDiplomacy.VASSALIZE_BASE_DEVELOPMENT_CAP = 400			-- from 100, doubled after dev doubling, because this is annoying.
-NDefines.NDiplomacy.MARCH_BASE_DEVELOPMENT_CAP = 500			-- from 200
+NDefines.NDiplomacy.VASSALIZE_BASE_DEVELOPMENT_CAP = 250			-- from 100, doubled after dev doubling, because this is annoying.
+NDefines.NDiplomacy.MARCH_BASE_DEVELOPMENT_CAP = 400			-- from 200
 NDefines.NDiplomacy.AE_ATTACKER_DEVELOPMENT = 0.004			-- from 0p01
 NDefines.NDiplomacy.AE_DEFENDER_DEVELOPMENT = 0.004			-- from 0p01
 NDefines.NDiplomacy.AE_PROVINCE_CAP = 50			-- from 30
  -- Peace AE
-NDefines.NDiplomacy.PO_DEMAND_PROVINCES_AE = 0.35			-- from 0p75
-NDefines.NDiplomacy.PO_RETURN_CORES_AE = 0.2			-- from 0p5
+NDefines.NDiplomacy.PO_DEMAND_PROVINCES_AE = 0.30			-- from 0p75
+NDefines.NDiplomacy.PO_RETURN_CORES_AE = 0.15			-- from 0p5
 NDefines.NDiplomacy.PO_FORM_PU_AE = 0.05			-- from 0p1
 NDefines.NDiplomacy.PO_CONCEDE_COLONIAL_AE = 0.1			-- from 0p25
 NDefines.NDiplomacy.PO_BECOME_VASSAL_AE = 0.25			-- from 0p5
-NDefines.NDiplomacy.PO_TRANSFER_VASSAL_AE = 0.15		-- from 0p33
+NDefines.NDiplomacy.PO_TRANSFER_VASSAL_AE = 0.25		-- from 0p33
  -- Peace Prestige
 NDefines.NDiplomacy.PO_ANNEX_PRESTIGE = 0.15			-- from 0p25
 NDefines.NDiplomacy.PO_DEMAND_PROVINCES_PRESTIGE = 0.2			-- from 0p25   Some peace cost changes moved from Misc Addon to Main BT where they overlap   Directly demanding provinces should be slightly rarer and harder now so offsetting larger penalties minorly with prestige
@@ -43,7 +43,7 @@ NDefines.NDiplomacy.PEACE_COST_RELEASE = 1			-- from 2
 
 
 NDefines.NDiplomacy.PEACE_COST_GOLD_STEP = 10 						-- from 5 	Loans hardcoded to being double size in BT.
-NDefines.NDiplomacy.PEACE_COST_GOLD_MAX = 5						-- from 5	Loans hardcoded to being double size in BT. Sadly, this value does not accept decimal values, so it's either 2 or 3. I go with 3 since it makes a nice 50% with war reps costs.
+NDefines.NDiplomacy.PEACE_COST_GOLD_MAX = 3						-- from 5	Loans hardcoded to being double size in BT. Sadly, this value does not accept decimal values, so it's either 2 or 3. I go with 3 since it makes a nice 50% with war reps costs.
 NDefines.NDiplomacy.PO_SPREAD_REVOLUTION_POWER_GAIN = 0.5			-- from 0p5
 
  --End of Peace Costs
@@ -75,7 +75,7 @@ NDefines.NCountry.INSTITUTION_CAP_IMP_DEVELOPMENT = 20			-- from 10
 NDefines.NCountry.INSTITUTION_BASE_IMP_DEVELOPMENT = 60			-- from 30
 NDefines.NCountry.EMBRACE_INSTITUTION_COST = 1.25			-- from 2p5
 NDefines.NCountry.CORRUPTION_COST = 0.025			-- from 0p05
-NDefines.NCountry.STATE_MAINTENANCE_DEV_FACTOR = 0.003			-- from 0p007
+NDefines.NCountry.STATE_MAINTENANCE_DEV_FACTOR = 0.004			-- from 0p007
 NDefines.NCountry.NOMAD_DEVELOPMENT_SCALE = 1200			-- from 600     I dont actually know how this works     Might have it reversed better check later
 NDefines.NCountry.CULTURAL_UNION_MIN_DEV = 2000			-- from 1000
 NDefines.NCountry.MIN_DEV_FOR_FREE_CITY = 20			-- from 10
@@ -127,8 +127,8 @@ NDefines.NMilitary.JANISSARIES_HEATHEN_DEVELOPMENT_DIVISOR = 20			-- from 10
 NDefines.NMilitary.LOOTED_SCALE = 0.5 --From 1p0 vanilla. Value forgotten to be accounted for dev doubling.
 
  --NAI changes
-NDefines.NAI.DEVELOPMENT_CAP_BASE = 50	-- From 10. Trying to unhinge the AI's development so that they actually use their extra monarch points.
-NDefines.NAI.DEVELOPMENT_CAP_MULT = 10 -- From 2. Same here.
+NDefines.NAI.DEVELOPMENT_CAP_BASE = 25	-- From 10. PETE: SETTING TO 25, double of vanilla, as its a bit too insane
+NDefines.NAI.DEVELOPMENT_CAP_MULT = 4 -- From 2. PETE: Fixing this
 
 NDefines.NAI.DIPLOMATIC_ACTION_VASSALIZE_DEVELOPMENT_FACTOR = 10			-- from 20
 NDefines.NAI.DIPLOMATIC_ACTION_ANNEX_DEVELOPMENT_FACTOR = 25			-- from 50

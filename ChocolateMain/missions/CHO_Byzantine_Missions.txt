@@ -511,11 +511,11 @@ cho_byzantine_missions_2 = {
 		trigger = {
 			OR = {
 				OR = {
-					AYU = {
+					VEN = {
 						humiliated_by = ROOT
 					}
 					ROOT = {
-						has_pillaged_capital_against = AYU
+						has_pillaged_capital_against = VEN
 					}
 				}
 				venetia_area = {
@@ -575,6 +575,8 @@ cho_byzantine_missions_3 = {
 						tag = VEN
 						tag = NAP
 						tag = ARA
+						tag = CAS
+						tag = PAP
 					}
 					has_opinion = {
 						who = ROOT

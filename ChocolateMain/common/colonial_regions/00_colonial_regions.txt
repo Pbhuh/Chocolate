@@ -1305,7 +1305,7 @@ colonial_south_africa = {
 	}
 	names = {
 		trigger = {
-			culture_group = British
+			culture_group = british
 			capital_scope = {
 				NOT = {
 					area = natalia_area
@@ -1321,6 +1321,7 @@ colonial_south_africa = {
 				tag = NED
 				culture = dutch
 				culture = flemish
+				culture = frisian #backup
 			}
 		}
 		name = "COLONIAL_SOUTH_AFRICA_Kaapkolonie"

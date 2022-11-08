@@ -269,6 +269,7 @@ balkan_region = {
 		silistria_area
 		slavonia_area
 		herzegovina_area
+		crete_area
 	}
 }
 
