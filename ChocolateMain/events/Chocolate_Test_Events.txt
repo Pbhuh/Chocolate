@@ -41,6 +41,33 @@ country_event = {
 #	}
 #}
 
+country_event = {
+	id = Chocolate_test.102
+	title = Chocolate_test.102.t
+	desc = Chocolate_test.102.desc
+	picture = REVOLUTION_eventPicture
+		
+	trigger = {
+		always = no
+	}
+
+	option = {
+		create_march = MOL
+		MOL = {
+			add_country_modifier = {
+				name = 25yMARCHLimit
+				duration = 3650
+			}
+			set_country_flag = dontrevokeme
+		}
+		set_country_flag = dontrevokeme
+		add_country_modifier = {
+			name = 25yMARCHLimit
+			duration = 3650
+		}
+	}
+}
+
 country_event = { #Clean Age 0 Modifiers
 	id = Chocolate_test.2
 	title = Chocolate_test.2.t

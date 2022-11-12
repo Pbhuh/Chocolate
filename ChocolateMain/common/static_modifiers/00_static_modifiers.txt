@@ -293,7 +293,7 @@ development = {
 	local_sailors = 30			# special case, affected by autonomy & set to 0 by code if not port
 	province_trade_power_value = 0.1
 	local_amount_of_banners = 0.033
-	local_amount_cawa = 0.0625
+	local_amount_of_cawa = 0.0625
 	local_amount_of_carolean = 0.05
 	local_amount_of_hussars = 0.005
 }
@@ -615,7 +615,7 @@ base_values = {
 	monthly_heir_claim_increase = 0.208
 	tolerance_of_heretics_capacity = 3
 	tolerance_of_heathens_capacity = 3
-	diplomatic_annexation_cost = -1.0 #DEV DOUBLING BUFF TO REDUCE INSANE AMOUNT OF ANNEX COST
+	diplomatic_annexation_cost = -0.2 #DEV DOUBLING BUFF TO REDUCE INSANE AMOUNT OF ANNEX COST  - note every .1 seems to add 100% extra speed
 
 }
 
