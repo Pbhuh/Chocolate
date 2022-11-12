@@ -9,7 +9,7 @@ CNL = "countries/Carniola.txt"
 TEC = "countries/Tecklenburg.txt"
 BSL = "countries/Basel.txt"
 GAU = "countries/Breisgau.txt"
-ZND = "countries/Zenden.txt"
+ZED = "countries/Zenden.txt"
 KMI = "countries/Kammin.txt"
 ZCH = "countries/Zurich.txt"
 BRM = "countries/BremenBishop.txt"
@@ -61,6 +61,7 @@ VDN = "countries/Verdun.txt"
 DUN = "countries/Dunois.txt"
 NMO = "countries/Nemours.txt"
 POI = "countries/Poitou.txt"
+#OCC = "occitania" 
 
 #Balkans
 DSS = "countries/SaintSava.txt"
@@ -72,7 +73,7 @@ TLD = "countries/Toledo.txt"
 
 #Baltics
 LTV = "countries/Latvia.txt"
-LTG = "countries/Latgallia.txt"
+#LTG = "countries/Latgallia.txt" Vanilla'd
 OSL = "countries/OselWiek.txt"
 DRP = "countries/Dorpat.txt"
 RGA = "countries/RigaBishop.txt"
@@ -104,3 +105,22 @@ TCN = "countries/Teschen.txt"
 #Unique Colonies
 NEW = "countries/NewEngland.txt"
 VIR = "countries/Virginia.txt"
+
+
+#Georgia
+KAK = "countries/Kakheti.txt"
+KRT = "countries/Kartli.txt"
+AKZ = "countries/Abkhazia.txt"
+#MGL = "countries/Mingrelia.txt"
+#GRI = "countries/Guria.txt"
+
+#ADJ = "countries/Adjara.txt"
+#ARG = "countries/Aragvi.txt"
+#KHV = "countries/Khevsureti.txt"
+#KSN = "countries/Ksani.txt"
+#LAZ = "countries/Lazistan.txt"
+#MCB = "countries/Machabeli.txt"
+#RCH = "countries/Racha.txt"
+#SVT = "countries/Svaneti.txt"
+#TBL = "countries/Tbilisi.txt"
+#JVA = "countries/Javakheti.txt"

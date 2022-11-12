@@ -52,6 +52,10 @@
  estate_church_livonian_confederation: "Livonian Confederation"
  estate_church_livonian_confederation_desc: "Our nation is a confederation of multiple bishoprics."
  
+ 
+ estate_nobles_siberian_frontier: "Siberian Frontiers"
+ estate_nobles_siberian_frontier_desc: "With our nation now bordering the vast siberian plains, we can establish a new frontier here and allow ourselves to settle these barren lands."
+ 
  #PEASANTRY
  
  #PEASANTS_LEVY_RECRUITMENT: "Levy Peasant Army"
@@ -130,13 +134,20 @@
  IR_Peasant_Republic_Lowered_Burghers: "Lowered Influence from the Burgher Class: §Y$VAL$%§!"
  
  ############################
- #Merchant Republics Estates
+ #Merchant  Estates
  estate_guilds: "Guilds"
  estate_guilds_desc: "Guilds"
  estate_traders: "Traders"
  estate_traders_desc: "Traders"
  estate_aristocrats: "Aristocrats"
  estate_aristocrats_desc: "Aristocrats"
+ 
+ estate_pirate_guild: "Buccaneers"
+ estate_pirate_guilds_desc: "Buccaneers"
+ estate_pirate_traders: "Smugglers"
+ estate_pirate_traders_desc: "Smugglers"
+ estate_pirate_aristocrats: "Captains"
+ estate_pirate_aristocrats_desc: "Captains"
  
  #Custom Localisation
  string_peasants: "Peasants"

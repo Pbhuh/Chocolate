@@ -25,6 +25,48 @@ country_event = {
 	}
 }
 
+#country_event = {
+#	id = Chocolate_test.100
+#	title = Chocolate_test.100.t
+#	desc = Chocolate_test.100.desc
+#	picture = REVOLUTION_eventPicture
+#		
+#	trigger = {
+#		always = no
+#	}
+#
+#	option = {
+#		#change_government = dictatorship 
+#		add_government_reform = pirate_republic_reform
+#	}
+#}
+
+country_event = {
+	id = Chocolate_test.102
+	title = Chocolate_test.102.t
+	desc = Chocolate_test.102.desc
+	picture = REVOLUTION_eventPicture
+		
+	trigger = {
+		always = no
+	}
+
+	option = {
+		create_march = MOL
+		MOL = {
+			add_country_modifier = {
+				name = 25yMARCHLimit
+				duration = 3650
+			}
+			set_country_flag = dontrevokeme
+		}
+		set_country_flag = dontrevokeme
+		add_country_modifier = {
+			name = 25yMARCHLimit
+			duration = 3650
+		}
+	}
+}
 
 country_event = { #Clean Age 0 Modifiers
 	id = Chocolate_test.2
@@ -96,3 +138,18 @@ country_event = { #Clean Age 1 Modifiers
 		name = Chocolate_test.3.a
 	}
 }
+
+#country_event = {
+#	id = Chocolate_test.101
+#	title = Chocolate_test.101.t
+#	desc = Chocolate_test.101.desc
+#	picture = REVOLUTION_eventPicture
+#		
+#	trigger = {
+#		always = no
+#	}
+#
+#	option = {
+#		4301 
+#	}
+#}

@@ -8,7 +8,7 @@ hre = yes
 base_tax = 10 
 base_production = 10
 base_manpower = 2
-trade_goods = fish
+trade_goods = salt #fish
 add_core = PSS
 
 discovered_by = eastern

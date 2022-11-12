@@ -18,12 +18,6 @@ emp_france_missions_1 = {
 		required_missions = {  }
 		completed_by = 1445.1.1
 		
-		ai_weight = {
-			factor = 10
-		}
-		ai_priority = {
-			factor = 10
-		}
 		trigger = {
 			army_size = 30
 			num_of_cavalry = 10 #maybe more
@@ -37,6 +31,9 @@ emp_france_missions_1 = {
 				name = "french_chivalry"
 				duration = 3650
 			}
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -58,6 +55,9 @@ emp_france_missions_1 = {
 		}
 		effect = {
 			add_dip_power = 100
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 	emp_fra_brest = {
@@ -99,6 +99,9 @@ emp_france_missions_1 = {
 					cost = 0
 				}
 			}
+		}
+		ai_weight = {
+			factor = 50
 		}
 	}
 	
@@ -183,6 +186,9 @@ emp_france_missions_1 = {
 				duration = -1
 			}
 		}
+		ai_weight = {
+			factor = 0
+		}
 	}
 	emp_fra_annex_savoy = {
 		icon = mission_unite_home_region
@@ -245,7 +251,60 @@ emp_france_missions_1 = {
 			}
 		}
 	}
+	
+	
+	emp_fra_establish_the_musketeers = {
+		icon = establish_the_musketeers
+		required_missions = { }
+		provinces_to_highlight = {
+		}
+		trigger = {
+			monthly_mil = 10
+			OR = {
+				current_age = age_of_absolutism
+				current_age = age_of_revolutions
+			}
+		}
+		effect = {
+			set_country_flag = fra_musketeers_mission
+			country_event = { id = flavor_fra.5 }
+		}
+	}
+	emp_fra_les_invalides = {
+		icon = les_invalides
+		required_missions = { emp_fra_establish_the_musketeers }
+		provinces_to_highlight = {
+			owned_by = ROOT
+			AND = {
+				has_manpower_building_trigger = no
+				has_forcelimit_building_trigger = no
+			}
+		}
+		trigger = {
+			num_of_owned_provinces_with = {
+				OR = {
+					has_manpower_building_trigger = yes
+					has_forcelimit_building_trigger = yes
+				}
+				value = 20
+			}
+			183 = {
+				owned_by = ROOT
+				has_building = university
+			}
+			land_forcelimit = 100
+		}
+		effect = {
+			custom_tooltip = emp_ven_plague_doctor_training_tt
+			set_country_flag = has_competent_doctors
+			add_country_modifier = {
+				name = "les_invalides"
+				duration = -1
+			}
+		}
+	}
 }
+
 emp_france_missions_1_b = {
 	slot = 1
 	generic = no
@@ -261,52 +320,14 @@ emp_france_missions_1_b = {
 	}
 	has_country_shield = yes
 	
-	emp_fra_france_discovers_north_america = {
-		icon = mission_establish_high_seas_navy
-		required_missions = {  }
-		completed_by = 1535.1.1
-		position = 8
-		trigger = {
-			has_idea_group = exploration_ideas
-			has_idea = quest_for_the_new_world
-			custom_trigger_tooltip = {
-				tooltip = fra_canada_discovery.tooltip
-				colonial_canada = {
-					has_discovered = ROOT
-				}
-			}
-			custom_trigger_tooltip = {
-				tooltip = fra_carib_discovery.tooltip
-				colonial_the_carribean = {
-					has_discovered = ROOT
-				}
-			}
-			custom_trigger_tooltip = {
-				tooltip = fra_louis_discovery.tooltip
-				colonial_louisiana = {
-					has_discovered = ROOT
-				}
-			}
-		}
-		effect = {
-			add_country_modifier = {
-				name = "fra_colonial_enthusiasm"
-				duration = 7300
-			}
-		}
-	}
-	emp_fra_french_colony_in_north_america = {
+	cho_fra_french_colony_in_caribbean = {
 		icon = mission_colonial
 		required_missions = { emp_fra_france_discovers_north_america }
 		completed_by = 1608.7.3
-		position = 8
+		position = 9
 		provinces_to_highlight = {
 			has_discovered = ROOT
-			OR = {
-				colonial_region = colonial_canada
-				colonial_region = colonial_louisiana
-				colonial_region = colonial_the_carribean
-			}
+			colonial_region = colonial_the_carribean
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
@@ -319,92 +340,76 @@ emp_france_missions_1_b = {
 					colonial_region = colonial_the_carribean
 				}
 			}
-			OR = {
-				custom_trigger_tooltip = {
-					tooltip = fra_canada_colony.tooltip
-					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-						value = 5
-						colonial_region = colonial_canada
-					}
-				}
-				custom_trigger_tooltip = {
-					tooltip = fra_louisiana_colony.tooltip
-					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-						value = 5
-						colonial_region = colonial_louisiana
-					}
-				}
-			}
 		}
 		effect = {
-			add_country_modifier = {
-				name = "french_tariffs"
-				duration = 7300
-			}
+			#add_country_modifier = {
+			#	name = "french_tariffs"
+			#	duration = 7300
+			#}
+			#BACKUP
+			add_treasury = 250
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
-	emp_fra_louisiana = {
-		icon = mississippi_company
-		required_missions = { emp_fra_french_colony_in_north_america }
+	cho_fra_intervention_mexico = {
+		icon = mission_colonial
+		required_missions = { emp_fra_french_colony_in_caribbean }
+		#completed_by = 1867.6.21
 		provinces_to_highlight = {
 			has_discovered = ROOT
 			OR = {
-				AND = {
-					colonial_region = colonial_louisiana
-					NOT = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-				}
-				AND = {
-					province_id = 1507
-					NOT = { is_strongest_trade_power = ROOT }
-				}
+				area = eastern_mexico_area
+				area = puebla_area
+				area = mexico_area
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			custom_trigger_tooltip = {
-				tooltip = fra_louisiana_colony.tooltip2
-				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-					value = 20
-					colonial_region = colonial_louisiana
-				}
-			}
-			1507 = {
-				is_strongest_trade_power = ROOT
-			}
+			eastern_mexico_area = { #Veracruz
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}	
+			puebla_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}	
+			mexico_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}	
 		}
 		effect = {
-			set_country_flag = fra_louis_mission
-			country_event = { id = flavor_fra.3132 }
-			add_mercantilism = 5
+			#add_country_modifier = {
+			#	name = "french_tariffs"
+			#	duration = 7300
+			#}
+			#BACKUP
+			add_treasury = 250
+			#claims on rest of mexico?
+			#personal union cb on mexico?
+			#?
+			
+			#if = {
+			#	limit = {
+			#		exists = SPA
+			#		valid_for_personal_unions_trigger = yes
+			#		SPA = {
+			#			valid_for_personal_unions_trigger = yes
+			#		}
+			#	}
+			#	add_casus_belli = {
+			#		type = cb_restore_personal_union
+			#		months = 300
+			#		target = SPA
+			#	}
+			#}
 		}
-	}
-	emp_fra_american_independence = {
-		icon = support_american_independence
-		required_missions = { emp_fra_louisiana }
-		provinces_to_highlight = {
-			has_discovered = ROOT
-			owner = {
-				OR = {
-					AND = {
-						liberty_desire = 50
-						is_colonial_nation = yes
-						NOT = { is_subject_of = ROOT }
-					}
-					is_former_colonial_nation = yes
-				}
-			}
-		}
-		trigger = {
-			any_country = {
-				is_former_colonial_nation = yes
-				is_subject = no
-				alliance_with = ROOT
-			}
-		}
-		effect = {
-			custom_tooltip = fra_liberation_wars_enabled_tt
-			set_country_flag = fra_liberation_wars_enabled
+		ai_weight = {
+			factor = 500
 		}
 	}
 }
@@ -429,19 +434,35 @@ emp_france_missions_2 = {
 		completed_by = 1450.1.1
 		provinces_to_highlight = {
 			OR = {
-				area = normandy_area
+				#area = normandy_area
 				province_id = 177
+				province_id = 4385
+				province_id = 168
+				province_id = 167
+				province_id = 1879
+				province_id = 5506
 			}
 			NOT = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
 		trigger = {
-			normandy_area = {
-				type = all
+			177 = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
-			177 = {
+			167 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			168 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			1879 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			4385 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			5506 = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
@@ -457,6 +478,9 @@ emp_france_missions_2 = {
 			else = {
 				add_prestige = 15
 			}
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 	
@@ -479,6 +503,7 @@ emp_france_missions_2 = {
 					type = all
 					OR = {
 						province_id = 87
+						province_id = 5540
 						AND = {
 							NOT = { owned_by = ENG }
 							NOT = { owned_by = GBR }
@@ -550,6 +575,9 @@ emp_france_missions_2 = {
 				}
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 	emp_fra_auld_alliance = {
 		icon = the_auld_alliance
@@ -592,6 +620,9 @@ emp_france_missions_2 = {
 				}
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 	emp_fra_recover_calais = {
 		icon = mission_galleys_in_port
@@ -605,7 +636,7 @@ emp_france_missions_2 = {
 		}
 		trigger = {
 			87 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
@@ -636,6 +667,9 @@ emp_france_missions_2 = {
 				}
 				add_permanent_claim = ROOT
 			}
+		}
+		ai_weight = {
+			factor = 50
 		}
 	}	
 	emp_fra_switzerland = {
@@ -678,60 +712,13 @@ emp_france_missions_2 = {
 				add_army_tradition = 20
 			}
 		}
-	}
-	
-	emp_fra_establish_the_musketeers = {
-		icon = establish_the_musketeers
-		required_missions = { }
-		provinces_to_highlight = {
-		}
-		trigger = {
-			monthly_mil = 10
-			OR = {
-				current_age = age_of_absolutism
-				current_age = age_of_revolutions
-			}
-		}
-		effect = {
-			set_country_flag = fra_musketeers_mission
-			country_event = { id = flavor_fra.5 }
-		}
-	}
-	emp_fra_les_invalides = {
-		icon = les_invalides
-		required_missions = { emp_fra_establish_the_musketeers }
-		provinces_to_highlight = {
-			owned_by = ROOT
-			AND = {
-				has_manpower_building_trigger = no
-				has_forcelimit_building_trigger = no
-			}
-		}
-		trigger = {
-			num_of_owned_provinces_with = {
-				OR = {
-					has_manpower_building_trigger = yes
-					has_forcelimit_building_trigger = yes
-				}
-				value = 20
-			}
-			183 = {
-				owned_by = ROOT
-				has_building = university
-			}
-			land_forcelimit = 100
-		}
-		effect = {
-			custom_tooltip = emp_ven_plague_doctor_training_tt
-			set_country_flag = has_competent_doctors
-			add_country_modifier = {
-				name = "les_invalides"
-				duration = -1
-			}
+		ai_weight = {
+			factor = 75
 		}
 	}	
 }
-emp_france_missions_2_b = {
+
+emp_france_missions_2_ab = {
 	slot = 2
 	generic = no
 	ai = yes
@@ -746,142 +733,158 @@ emp_france_missions_2_b = {
 	}
 	has_country_shield = yes
 	
-	emp_fra_south_america = {
-		icon = france_antarctique
-		required_missions = { emp_fra_france_discovers_north_america }
-		provinces_to_highlight = {
-			has_discovered = ROOT
-			continent = south_america
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		}
-		position = 9
+	emp_fra_france_discovers_north_america = {
+		icon = mission_establish_high_seas_navy
+		required_missions = {  }
+		completed_by = 1535.1.1
+		position = 8
 		trigger = {
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				continent = south_america
-				value = 10
+			has_idea_group = exploration_ideas
+			has_idea = quest_for_the_new_world
+			custom_trigger_tooltip = {
+				tooltip = fra_canada_discovery.tooltip
+				colonial_canada = {
+					has_discovered = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = fra_carib_discovery.tooltip
+				colonial_the_carribean = {
+					has_discovered = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = fra_louis_discovery.tooltip
+				colonial_louisiana = {
+					has_discovered = ROOT
+				}
 			}
 		}
 		effect = {
-			add_dip_power = 100
 			add_country_modifier = {
-				name = "fra_colonial_enthusiasm_2"
+				name = "fra_colonial_enthusiasm"
 				duration = 7300
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
-	
-	emp_fra_native_relations = {
-		icon = trade_with_the_natives
+	emp_fra_french_colony_in_north_america = {
+		icon = mission_colonial
+		required_missions = { emp_fra_france_discovers_north_america }
+		completed_by = 1608.7.3
+		position = 9
+		provinces_to_highlight = {
+			has_discovered = ROOT
+			OR = {
+				colonial_region = colonial_canada
+				colonial_region = colonial_louisiana
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			OR = {
+				custom_trigger_tooltip = {
+					tooltip = fra_canada_colony.tooltip
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 5
+						colonial_region = colonial_canada
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = fra_louisiana_colony.tooltip
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 5
+						colonial_region = colonial_louisiana
+					}
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "french_tariffs"
+				duration = 7300
+			}
+		}
+		ai_weight = {
+			factor = 500
+		}
+	}
+	emp_fra_louisiana = {
+		icon = mississippi_company
 		required_missions = { emp_fra_french_colony_in_north_america }
 		provinces_to_highlight = {
 			has_discovered = ROOT
 			OR = {
 				AND = {
-					province_id = 2526
+					colonial_region = colonial_louisiana
+					NOT = {
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+				}
+				AND = {
+					province_id = 1507
 					NOT = { is_strongest_trade_power = ROOT }
 				}
-				owner = {
-					technology_group = north_american
-					NOT = {
-						has_opinion = {
-							who = ROOT
-							value = 100
-						}
-					}
-				}
 			}
 		}
 		trigger = {
-			2526 = {
+			custom_trigger_tooltip = {
+				tooltip = fra_louisiana_colony.tooltip2
+				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+					value = 20
+					colonial_region = colonial_louisiana
+				}
+			}
+			1507 = {
 				is_strongest_trade_power = ROOT
 			}
-			if = {
-				limit = {
-					calc_true_if = {
-						all_country = {
-							technology_group = north_american
-						}
-						amount = 3
-					}
-				}
-				calc_true_if = {
-					all_country = {
-						technology_group = north_american
-						has_opinion = {
-							who = ROOT
-							value = 100
-						}
-					}
-					amount = 3
-				}
-			}
 		}
 		effect = {
-			add_country_modifier = {
-				name = "fra_native_relations_mission"
-				duration = 7300
-			}
+			set_country_flag = fra_louis_mission
+			country_event = { id = flavor_fra.3132 }
+			add_mercantilism = 5
+		}
+		ai_weight = {
+			factor = 75
 		}
 	}
-}
-emp_france_missions_2_c = {
-	slot = 2
-	generic = no
-	ai = yes
-	potential_on_load = {
-		has_dlc = "Emperor"
-	}
-	potential = {
-		has_dlc = "Emperor"
-		tag = FRA
-		NOT = { map_setup = map_setup_random }
-	}
-	has_country_shield = yes
-	emp_fra_indian_dominance = {
-		icon = indian_dominance
-		required_missions = { emp_fra_india_expansion }
+	emp_fra_american_independence = {
+		icon = support_american_independence
+		required_missions = { emp_fra_louisiana }
 		provinces_to_highlight = {
 			has_discovered = ROOT
-			superregion = india_superregion
 			owner = {
-				technology_group = western
-			}
-			NOT = { owned_by = ROOT }
-		}
-		position = 10
-		trigger = {
-			current_age = age_of_revolutions
-			india_superregion = {
-				type = all
 				OR = {
-					owned_by = FRA
-					owner = {
-						NOT = {
-							technology_group = western
-						}
+					AND = {
+						liberty_desire = 50
+						is_colonial_nation = yes
+						NOT = { is_subject_of = ROOT }
 					}
+					is_former_colonial_nation = yes
 				}
+			}
+		}
+		trigger = {
+			any_country = {
+				is_former_colonial_nation = yes
+				is_subject = no
+				alliance_with = ROOT
 			}
 		}
 		effect = {
-			if = {
-				limit = {
-					has_dlc = "Dharma"
-				}
-				add_country_modifier = {
-					name = "fra_master_of_india"
-					duration = -1
-				}
-			}
-			else = {
-				add_country_modifier = {
-					name = "fra_master_of_india_2"
-					duration = -1
-				}
-			}
+			custom_tooltip = fra_liberation_wars_enabled_tt
+			set_country_flag = fra_liberation_wars_enabled
+		}
+		ai_weight = {
+			factor = 75
 		}
 	}
 }
+
 
 emp_france_missions_3 = {
 	slot = 3
@@ -934,6 +937,9 @@ emp_france_missions_3 = {
 				add_permanent_claim = ROOT
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 	emp_fra_toulon_dockyard = {
 		icon = toulon_dockyards
@@ -960,6 +966,9 @@ emp_france_missions_3 = {
 				}
 			}
 		}
+		ai_weight = {
+			factor = 50
+		}
 	}
 	emp_fra_conquer_picardy_fra = {
 		icon = mission_assemble_an_army
@@ -979,16 +988,16 @@ emp_france_missions_3 = {
 		trigger = {
 			champagne_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			89 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			88 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			1743 = {
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
@@ -1003,6 +1012,9 @@ emp_france_missions_3 = {
 					add_permanent_claim = ROOT
 				}
 			}
+		}
+		ai_weight = {
+			factor = 50
 		}
 	}
 	emp_fra_conquer_flanders_wallonia = {
@@ -1022,15 +1034,15 @@ emp_france_missions_3 = {
 		trigger = {
 			wallonia_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			brabant_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 			flanders_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
@@ -1240,6 +1252,9 @@ emp_france_missions_3 = {
 				}
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 	emp_fra_spanish_succession = {
 		icon = the_spanish_succession
@@ -1302,125 +1317,152 @@ emp_france_missions_3 = {
 			add_dip_power = 100
 		}
 	}
-	emp_fra_france_discovers_the_carribean = {
-		icon = mission_sea_battles
-		required_missions = {  }
-		position = 8
+}
+
+
+emp_france_missions_2_b = {
+	slot = 3
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Emperor"
+	}
+	potential = {
+		has_dlc = "Emperor"
+		tag = FRA
+		NOT = { map_setup = map_setup_random }
+		is_random_new_world = no 
+	}
+	has_country_shield = yes
+	
+	emp_fra_south_america = {
+		icon = france_antarctique
+		required_missions = { emp_fra_france_discovers_north_america }
+		provinces_to_highlight = {
+			has_discovered = ROOT
+			continent = south_america
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		position = 9
 		trigger = {
-			custom_trigger_tooltip = {
-				tooltip = fra_bengal_discovery.tooltip
-				bengal_region = {
-					has_discovered = ROOT
-				}
-			}
-			custom_trigger_tooltip = {
-				tooltip = fra_coromandel_discovery.tooltip
-				coromandel_region = {
-					has_discovered = ROOT
-				}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				continent = south_america
+				value = 10
 			}
 		}
 		effect = {
+			add_dip_power = 100
 			add_country_modifier = {
-				name = "fra_to_india"
+				name = "fra_colonial_enthusiasm_2"
 				duration = 7300
 			}
-			andhra_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_permanent_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-			orissa_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_permanent_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-			north_carnatic_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_permanent_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
+		}
+		ai_weight = {
+			factor = 75
 		}
 	}
-	emp_fra_india_expansion = {
-		icon = mission_trade_company_region_abroad
-		required_missions = { emp_fra_france_discovers_the_carribean }
-		position = 9
+	
+	emp_fra_native_relations = {
+		icon = trade_with_the_natives
+		required_missions = { emp_fra_french_colony_in_north_america }
 		provinces_to_highlight = {
 			has_discovered = ROOT
 			OR = {
-				area = andhra_area
-				area = orissa_area
-				area = north_carnatic_area
-			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
+				AND = {
+					province_id = 2526
+					NOT = { is_strongest_trade_power = ROOT }
+				}
+				owner = {
+					technology_group = north_american
+					NOT = {
+						has_opinion = {
+							who = ROOT
+							value = 100
+						}
+					}
+				}
 			}
 		}
 		trigger = {
-			andhra_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
+			2526 = {
+				is_strongest_trade_power = ROOT
 			}
-			orissa_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			north_carnatic_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
+			if = {
+				limit = {
+					calc_true_if = {
+						all_country = {
+							technology_group = north_american
+						}
+						amount = 3
+					}
+				}
+				calc_true_if = {
+					all_country = {
+						technology_group = north_american
+						has_opinion = {
+							who = ROOT
+							value = 100
+						}
+					}
+					amount = 3
+				}
 			}
 		}
 		effect = {
 			add_country_modifier = {
-				name = "east_india_trade_rush"
+				name = "fra_native_relations_mission"
 				duration = 7300
 			}
-			indo_china_region = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-			golconda_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_claim = ROOT }
-				}
-				add_claim = ROOT
-			}
-			garjat_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_claim = ROOT }
-				}
-				add_claim = ROOT
-			}
+		}
+		ai_weight = {
+			factor = 75
 		}
 	}
-	emp_fra_indochina = {
-		icon = french_indochina
+	emp_fra_indian_dominance = {
+		icon = indian_dominance
 		required_missions = { emp_fra_india_expansion }
 		provinces_to_highlight = {
 			has_discovered = ROOT
-			region = indo_china_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			superregion = india_superregion
+			owner = {
+				technology_group = western
+			}
+			NOT = { owned_by = ROOT }
 		}
+		position = 10
 		trigger = {
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = indo_china_region
-				value = 20
+			current_age = age_of_revolutions
+			india_superregion = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT 
+					owner = {
+						NOT = {
+							technology_group = western
+						}
+					}
+				}
 			}
 		}
 		effect = {
-			add_mercantilism = 10
+			if = {
+				limit = {
+					has_dlc = "Dharma"
+				}
+				add_country_modifier = {
+					name = "fra_master_of_india"
+					duration = -1
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = "fra_master_of_india_2"
+					duration = -1
+				}
+			}
+		}
+		ai_weight = {
+			factor = 75
 		}
 	}
 }
@@ -1528,6 +1570,9 @@ emp_france_missions_4 = {
 				add_permanent_claim = ROOT
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 	emp_fra_subjugate_lorraine = {
 		icon = mission_build_up_to_force_limit
@@ -1554,6 +1599,9 @@ emp_france_missions_4 = {
 				add_permanent_claim = ROOT
 			}
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 	emp_fra_annex_alsace = {
 		icon = mission_assemble_an_army
@@ -1567,7 +1615,7 @@ emp_france_missions_4 = {
 		trigger = {
 			alsace_area = {
 				type = all
-				owned_by = ROOT
+				country_or_non_sovereign_subject_holds = ROOT 
 			}
 		}
 		effect = {
@@ -1661,6 +1709,7 @@ emp_france_missions_4 = {
 				add_casus_belli = {
 					target = PLC
 					type = cb_vassalize_mission
+					months = 120
 				}
 			}
 			else_if = {
@@ -1670,6 +1719,7 @@ emp_france_missions_4 = {
 				add_casus_belli = {
 					target = POL
 					type = cb_vassalize_mission
+					months = 120
 				}
 			}
 			else = {
@@ -1681,6 +1731,9 @@ emp_france_missions_4 = {
 					add_permanent_claim = ROOT
 				}
 			}
+		}
+		ai_weight = {
+			factor = 75
 		}
 	}
 	emp_fra_poland = {
@@ -1746,38 +1799,159 @@ emp_france_missions_4 = {
 				}
 			}
 		}
-	}
-	emp_fra_russia = {
-		icon = the_russian_campaign
-		required_missions = { emp_fra_poland }
-		provinces_to_highlight = {
-			province_id = 295
-			NOT = { controlled_by = ROOT }
-		}
-		trigger = {
-			295 = {
-				controlled_by = ROOT
-			}
-		}
-		effect = {
-			add_power_projection = {
-				type = mission_rewards_power_projection
-				amount = 25
-			}
-			if = {
-				limit = {
-					NOT = {
-						295 = {
-							country_or_non_sovereign_subject_holds = ROOT
-						}
-					}
-				}
-				country_event = { id = emp_mission_events.6 }
-			}
+		ai_weight = {
+			factor = 50
 		}
 	}
 }
 
+emp_france_missions_4_b = {
+	slot = 4
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Emperor"
+	}
+	potential = {
+		has_dlc = "Emperor"
+		tag = FRA
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	
+	emp_fra_france_discovers_the_carribean = {
+		icon = mission_sea_battles
+		required_missions = {  }
+		position = 8
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = fra_bengal_discovery.tooltip
+				bengal_region = {
+					has_discovered = ROOT
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = fra_coromandel_discovery.tooltip
+				coromandel_region = {
+					has_discovered = ROOT
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "fra_to_india"
+				duration = 7300
+			}
+			andhra_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			orissa_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			north_carnatic_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 75
+		}
+	}
+	emp_fra_india_expansion = {
+		icon = mission_trade_company_region_abroad
+		required_missions = { emp_fra_france_discovers_the_carribean }
+		position = 9
+		provinces_to_highlight = {
+			has_discovered = ROOT
+			OR = {
+				area = andhra_area
+				area = orissa_area
+				area = north_carnatic_area
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			andhra_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			orissa_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			north_carnatic_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "east_india_trade_rush"
+				duration = 7300
+			}
+			indo_china_region = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			golconda_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+			garjat_area = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_claim = ROOT }
+				}
+				add_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 75
+		}
+	}
+	emp_fra_indochina = {
+		icon = french_indochina
+		required_missions = { emp_fra_india_expansion }
+		provinces_to_highlight = {
+			has_discovered = ROOT
+			region = indo_china_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = indo_china_region
+				value = 20
+			}
+		}
+		effect = {
+			add_mercantilism = 10
+		}
+		ai_weight = {
+			factor = 75
+		}
+	}
+	
+}
 emp_france_missions_5 = {
 	slot = 5
 	generic = no
@@ -1825,6 +1999,9 @@ emp_france_missions_5 = {
 			}
 			add_reform_progress_medium_effect = yes
 		}
+		ai_weight = {
+			factor = 500
+		}
 	}
 	emp_fra_wars_of_religion = {
 		icon = wars_of_religion
@@ -1863,7 +2040,7 @@ emp_france_missions_5 = {
 			}
 			monthly_adm = 10
 			NOT = {
-				average_autonomy = 15
+				average_home_autonomy = 15
 			}
 			crown_land_share = 70
 		}
@@ -2020,4 +2197,36 @@ emp_france_missions_5 = {
 		}
 	}
 	
+	emp_fra_russia = {
+		icon = the_russian_campaign
+		required_missions = { emp_fra_poland }
+		provinces_to_highlight = {
+			province_id = 295
+			NOT = { controlled_by = ROOT }
+		}
+		trigger = {
+			295 = {
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 25
+			}
+			if = {
+				limit = {
+					NOT = {
+						295 = {
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				country_event = { id = emp_mission_events.6 }
+			}
+		}
+		ai_weight = {
+			factor = 50
+		}
+	}
 }

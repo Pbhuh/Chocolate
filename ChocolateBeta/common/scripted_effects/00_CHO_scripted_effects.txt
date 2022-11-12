@@ -10,7 +10,7 @@ CHO_calenberg_luneburg_inherit = {
 		}
 		CLB = { inherit = LUN }
 	}
-	else_if = {
+	if = {
 		limit = {
 			tag = LUN
 			is_year = 1600.1.1 #making sure it doesn't fire earlier
@@ -21,30 +21,8 @@ CHO_calenberg_luneburg_inherit = {
 	}
 }
 CHO_FrederickIII_dies_first = {
-	#Burgundian succession stuff
 	if = {
 		limit = { 
-			ai = yes 
-			OR = { 
-				tag = STY
-				tag = HAB
-			}				
-			has_country_flag = CHO_albrecht_friedrich_brothers 
-		}
-		if = {
-			limit = { has_heir = no }
-			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT restore_country_name = yes change_tag = ROOT }
-		}
-		else = {
-			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT restore_country_name = yes change_tag = ROOT }
-		}
-	}
-	else_if = {
-		limit = { 
-			ai = no 
 			OR = { 
 				tag = STY
 				tag = HAB
@@ -53,23 +31,24 @@ CHO_FrederickIII_dies_first = {
 		}
 		if = {
 			limit = {
-				has_heir = no
+				OR = {
+					has_heir = no
+					has_heir_flag = AlbrechtBrother
+				}
+				GAU = { ai = yes }
 			}
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = albrechtVI }
-			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = GAU 
-				set_ruler = albrechtVI
-			}
+			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = { name = albrechtVI } }
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = GAU }
 		}
 		else = {
 			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
-			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT change_tag = ROOT }
+			#GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = ROOT change_tag = ROOT }
 		}
 	}
 }
 
 CHO_AlbrechtVI_dies_first = {
-	#Burgundian succession stuff
 	if = {
 		limit = { 
 			tag = GAU
@@ -106,7 +85,7 @@ CHO_AlbrechtVI_dies_first = {
 				STY = { exists = yes }
 				has_heir = no
 			}
-			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = FrederickIII }
+			STY = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = { name = FrederickIII } }
 			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = STY change_tag = STY
 				set_ruler = FrederickIII
 			}
@@ -116,7 +95,7 @@ CHO_AlbrechtVI_dies_first = {
 				HAB = { exists = yes has_country_flag = CHO_albrecht_friedrich_brothers }
 				has_heir = no
 			}
-			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = FrederickIII }
+			HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers exile_ruler_as = { name = FrederickIII } }
 			GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers inherit = HAB change_tag = HAB
 				set_ruler = FrederickIII
 			}
@@ -124,6 +103,22 @@ CHO_AlbrechtVI_dies_first = {
 		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
 		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+	}
+}
+
+CHO_AlbrechtVI_heir_dies = { #Kill duplicate Albrecht if heir dies
+	if = {
+		limit = {
+			OR = { 
+				tag = STY
+				tag = HAB
+			}				
+			has_country_flag = CHO_albrecht_friedrich_brothers
+			GAU = {	ai = yes }
+		}
+		STY = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		HAB = { clr_country_flag = CHO_albrecht_friedrich_brothers }
+		GAU = { clr_country_flag = CHO_albrecht_friedrich_brothers kill_ruler = yes }
 	}
 }
 ####

@@ -38,7 +38,6 @@ country_event = { #Burgundy secures a bishop on liege
 					mil = 3
 					age = 18
 					claim = 60
-					fixed = yes
 				}
 				country_event = { 
 					id = Chocolate_war.7
@@ -56,6 +55,8 @@ country_event = { #Burgundy secures a bishop on liege
 		add_prestige = -10
 	}
 }
+
+#ADD GELRE ACQUISITION WITH BURGUNDY + REBELS
 
 country_event = { #Fribourg falls under Savoyard influence
 	id = Chocolate_railroad.5
@@ -325,3 +326,10 @@ country_event = { #Move Antwerp COT to Amsterdam
 		}
 	}
 }
+
+#ADD IN EUROPEAN INFLUENCE ON INTERNAL AFFAIRS OF STATES
+
+#KINGDOM OF HORMUZ SEEKS EUROPEAN HELP (PORTUGAL)
+
+#AZTEC WAR - 
+#(Spanish Empire + Indigenous ALLIES )     Confederacy of Tlaxcala ,     Tetzcoco,     Totonacapan,     Huejotzingo ,     Zaachilaa ,    Tarascans (since 1529)

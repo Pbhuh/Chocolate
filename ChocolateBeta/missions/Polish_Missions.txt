@@ -2,11 +2,19 @@ poland_fix__slot_1 = {
 	slot = 1
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
-
+	
 	prussian_confederation_mission_pol = {
 		icon = mission_alliances
 		required_missions = { }
@@ -275,8 +283,16 @@ poland_fix__slot_2 = {
 	slot = 2
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
 
@@ -287,12 +303,6 @@ poland_fix__slot_2 = {
 		position = 1
 		completed_by = 1800.1.1
 		
-		ai_weight = {
-			factor = 10
-		}
-		ai_priority = {
-			factor = 10
-		}
 		trigger = { 
 			num_of_cavalry = 12
 		}
@@ -302,6 +312,9 @@ poland_fix__slot_2 = {
 				name = "fix_polish_cavalry"
 				duration = 7300
 			}
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -330,6 +343,9 @@ poland_fix__slot_2 = {
 				}
 				add_permanent_claim = ROOT
 			}
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -439,8 +455,16 @@ poland_fix__slot_3 = {
 	slot = 3
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
 
@@ -468,6 +492,9 @@ poland_fix__slot_3 = {
 
 		effect = { 
 			add_legitimacy = 25
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -658,7 +685,10 @@ poland_fix__slot_4 = {
 		}
 
 		effect = { 
-			
+			add_legitimacy = 10
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -726,6 +756,9 @@ poland_fix__slot_4 = {
      add_permanent_claim = ROOT
     }
    }
+		}
+		ai_weight = {
+			factor = 500
 		}
 	}
 
@@ -914,8 +947,16 @@ poland_fix__slot_5 = {
 	slot = 5
 	generic = no
 	ai = yes
+	potential_on_load = { 
+		NOT = { has_dlc = "Lions of the North" }
+	}
 	potential = {
-		OR = { tag = POL was_tag = POL }
+		OR = {
+			tag = POL
+			tag = PLC
+		}
+		NOT = { map_setup = map_setup_random }
+		NOT = { has_dlc = "Lions of the North" }
 	}
 	has_country_shield = yes
 

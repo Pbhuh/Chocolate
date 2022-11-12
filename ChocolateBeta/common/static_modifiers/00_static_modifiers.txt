@@ -2,12 +2,7 @@
 #
 # Effects are fully scriptable here.
 
-# These names can NOT be removed or changes, as the code uses them....
-
-################
-null_modifier = {
-}
-################
+# Missing static modifiers expected by code will print to the errorlog
 
 ##########################################################################
 # Handicap Modifiers for human player
@@ -18,6 +13,8 @@ difficulty_very_easy_player = {
 	manpower_recovery_speed = 0.50
 	land_forcelimit_modifier = 0.5
 	naval_forcelimit_modifier = 0.5
+	production_efficiency = 0.5
+	global_tax_income = 60
 	global_regiment_cost = -0.33
 	global_ship_cost = -0.33
 	inflation_reduction = 0.05
@@ -144,9 +141,6 @@ tropical = {
 	local_colonial_growth = -10
 	supply_limit_modifier = -0.3
 	local_hostile_attrition = 2
-	#Removed because monsoons
-	#local_hostile_movement_speed = -0.35
-	#local_friendly_movement_speed = -0.35
 	
 	allowed_num_of_buildings = -1
 	local_development_cost = 0.1
@@ -158,27 +152,29 @@ tropical = {
 arctic = {
 	local_colonial_growth = -30
 	supply_limit_modifier = -0.4
-	local_hostile_attrition = 5
+	local_hostile_attrition = 2 #nerfing the insane attrition in these territories
 	
 	allowed_num_of_buildings = -1
-	local_development_cost = 1.0
+	local_development_cost = 0.5
 	local_institution_spread = -0.3
 	
-	local_tax_modifier = -0.8			#BTAddOn new - Arctic didn't really produce that much in tax income.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
-	local_manpower_modifier = -0.8			#BTAddOn new - Arctic didn't really have many people.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
-	trade_goods_size_modifier = 0.5			#BTAddOn new - Arctic have very good natural resources. Whaling, sealing, fishing, mining and more are all much more productive and rich than one might expect, given the weather and small population.
+	#further buffs to these lands
+	local_tax_modifier = -0.4			#BTAddOn new - Arctic didn't really produce that much in tax income.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
+	local_manpower_modifier = -0.4			#BTAddOn new - Arctic didn't really have many people.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
+	trade_goods_size_modifier = 0.25			#BTAddOn new - Arctic have very good natural resources. Whaling, sealing, fishing, mining and more are all much more productive and rich than one might expect, given the weather and small population.
 
 	picture = "climate_arctic"
 }
 
 arid = {
 	local_colonial_growth = -20
-	supply_limit_modifier = -0.6
-	local_hostile_attrition = 5
+	supply_limit_modifier = -0.3 #nerfing the insane attrition in these territories
+	local_hostile_attrition = 2 #nerfing the insane attrition in these territories
 	
+	#further buffs to these lands
 	allowed_num_of_buildings = -1
-	local_development_cost = 0.5
-	local_institution_spread = -0.2
+	local_development_cost = 0.25
+	local_institution_spread = -0.1
 	
 	picture = "climate_arid"
 }
@@ -189,56 +185,58 @@ sea_zone = {
 
 land_province = {
 	max_attrition = 5						#Maximum Attrition is 5
-	local_manpower_modifier = 0.3			#25% of manpower.
+	local_manpower_modifier = 0.25			#25% of manpower.
 }
 
 mild_winter = {
 	local_hostile_attrition = 1
 	local_hostile_movement_speed = -0.10
 	local_friendly_movement_speed = -0.10
-	supply_limit_modifier = -0.2
+	supply_limit_modifier = -0.1
 	
 	picture = "winter_mild"
 }
 
 normal_winter = {
-	local_hostile_attrition = 3
-	local_hostile_movement_speed = -0.30
-	local_friendly_movement_speed = -0.30
-	supply_limit_modifier = -0.5
+	local_hostile_attrition = 2
+	local_hostile_movement_speed = -0.20
+	local_friendly_movement_speed = -0.20
+	supply_limit_modifier = -0.25
+	migration_cost = 0.1
 	
 	picture = "winter_normal"
 }
 
 severe_winter = {
-	local_hostile_attrition = 5
-	local_hostile_movement_speed = -0.50
-	local_friendly_movement_speed = -0.50
-	supply_limit_modifier = -0.8
+	local_hostile_attrition = 3
+	local_hostile_movement_speed = -0.30
+	local_friendly_movement_speed = -0.30
+	supply_limit_modifier = -0.4
+	migration_cost = 0.2
 	
 	picture = "winter_severe"
 }
 
 mild_monsoon = {
-	local_hostile_attrition = 1
-	local_hostile_movement_speed = -0.35
-	local_friendly_movement_speed = -0.35
+	local_hostile_attrition = 0.5
+	local_hostile_movement_speed = -0.20
+	local_friendly_movement_speed = -0.20
 
 	picture = "monsoon_mild"
 }
 
 normal_monsoon = {
-	local_hostile_attrition = 2
-	local_hostile_movement_speed = -0.50
-	local_friendly_movement_speed = -0.50
+	local_hostile_attrition = 1
+	local_hostile_movement_speed = -0.30
+	local_friendly_movement_speed = -0.30
 
 	picture = "monsoon_normal"
 }
 
 severe_monsoon = {
-	local_hostile_attrition = 3
-	local_hostile_movement_speed = -0.65
-	local_friendly_movement_speed = -0.65
+	local_hostile_attrition = 2
+	local_hostile_movement_speed = -0.50
+	local_friendly_movement_speed = -0.50
 
 	picture = "monsoon_severe"
 }
@@ -246,7 +244,8 @@ severe_monsoon = {
 blockaded = {
 	regiment_recruit_speed = 0.2
 	ship_recruit_speed = 0.2
-	local_monthly_devastation = 0.1
+	local_monthly_devastation = 0.25
+	province_trade_power_modifier = -0.5
 }
 
 no_adjacent_controlled = {
@@ -277,7 +276,7 @@ manpower = {
 }
 
 # Caps at 600
-horde_development = {
+horde_development = { #PETE: BT addition ,not sure if im keeping
 	horde_unity = -3
 }
 
@@ -287,17 +286,20 @@ province_razed = {
 
 development = {
 	allowed_num_of_buildings = 0.075			#Original vanilla 0.1, increased to 0.2 in Terrain Addon, then halfed to 0.1 again with dev doubling
-	supply_limit_modifier = 0.1			#BTAddOn changed from 0.02 in vanilla and 0.05 in Terrain addon and also lowering bonus in tech. This makes local development the primary factor in supply limit.
+	supply_limit_modifier = 0.075			#BTAddOn changed from 0.02 in vanilla and 0.05 in Terrain addon and also lowering bonus in tech. This makes local development the primary factor in supply limit.
 	local_missionary_strength = -0.001
 	land_forcelimit	= 0.05			# special case, affected by autonomy
 	naval_forcelimit = 0.05			# special case, affected by autonomy & set to 0 by code if not port
 	local_sailors = 30			# special case, affected by autonomy & set to 0 by code if not port
 	province_trade_power_value = 0.1
-	local_amount_of_banners = 0.05
+	local_amount_of_banners = 0.033
+	local_amount_of_cawa = 0.0625
+	local_amount_of_carolean = 0.05
+	local_amount_of_hussars = 0.005
 }
 
 development_scaled = {
-	local_development_cost = 0.01			#BTAddOn changed from 0.03. Dev doubling accounted for.
+	local_development_cost = 0.015			#BTAddOn changed from 0.03. Dev doubling accounted for.
 }
 
 capital_city = {
@@ -345,7 +347,7 @@ native_aggressiveness = {
 
 core = {
 	local_tax_modifier = 0.75				#90% more in a core
-	local_manpower_modifier = 0.8			#75% more in a core
+	local_manpower_modifier = 0.75			#75% more in a core
 	local_sailors_modifier = 0.75
 }
 
@@ -359,7 +361,7 @@ colonial_core = {
 	local_sailors_modifier = 0.75
 	local_missionary_strength = -0.02
 	min_local_autonomy = 50
-	local_governing_cost = -0.75
+	local_governing_cost = -0.5
 }
 
 territory_core = {
@@ -386,6 +388,24 @@ march_bonus = {
 	manpower_recovery_speed = 0.20
 	land_maintenance_modifier = -0.20
 	naval_maintenance_modifier = -0.20
+}
+
+pu_subject_bonus = {
+	global_manpower_modifier = 0.25
+	land_forcelimit_modifier = 0.30
+	naval_forcelimit_modifier = 0.30
+	defensiveness = 0.2
+	fort_maintenance_modifier = -0.20
+	manpower_recovery_speed = 0.20
+	land_maintenance_modifier = -0.20
+	naval_maintenance_modifier = -0.20
+}
+
+pu_overlord_bonus = {
+	global_manpower = 4
+	global_sailors = 2000
+	global_manpower_modifier = 0.05
+	global_sailors_modifier = 0.05
 }
 
 same_culture_group = {
@@ -556,6 +576,7 @@ left_trade_company = {
 
 scorched_earth = {
 	local_hostile_movement_speed = -0.30			#BTAddOn changed from -0.5 - that is far too much, and I don't like the way it stacks with my terrain changes
+	local_monthly_devastation = 0.25
 }
 
 ##########################################################################
@@ -577,7 +598,7 @@ base_values = {
 	global_missionary_strength = 0.02
 	global_manpower = 10.0
 	advisor_pool = 3
-	colonist_placement_chance = 0.05
+	colonist_placement_chance = 0.1
 	free_leader_pool = 1
 	republican_tradition = 1
 	monthly_fervor_increase = 1
@@ -585,14 +606,16 @@ base_values = {
 	horde_unity = -2
 	devotion = -0.5
 	meritocracy = -2
-	governing_capacity = 1250
+	governing_capacity = 800 #nerfing this a little
 	num_accepted_cultures = 2
 	monthly_splendor = 1
-	artillery_bonus_vs_fort = 5
+	artillery_levels_available_vs_fort = 5
 	cav_to_inf_ratio = 0.5
 	merc_maintenance_modifier = 0.5
-	monthly_heir_claim_increase = 0.417
-		
+	monthly_heir_claim_increase = 0.208
+	tolerance_of_heretics_capacity = 3
+	tolerance_of_heathens_capacity = 3
+	diplomatic_annexation_cost = -0.2 #DEV DOUBLING BUFF TO REDUCE INSANE AMOUNT OF ANNEX COST  - note every .1 seems to add 100% extra speed
 
 }
 
@@ -644,6 +667,7 @@ negative_stability = {
 	migration_cost = 0.1
 	devotion = 1
 	caravan_power = 0.05
+	yearly_harmony = 0.25
 }
 
 positive_mandate = {	# 100% strength at 100 mandate, 0% at 50 mandate
@@ -708,7 +732,6 @@ bankruptcy = {
 	sailors_recovery_speed = -1.0
 	advisor_cost = 0.5
 	monthly_fervor_increase = -1
-	global_colonial_growth = -200
 	global_autonomy = 0.05
 	global_institution_spread = -0.50
 	monthly_militarized_society = -0.5
@@ -716,6 +739,7 @@ bankruptcy = {
 	technology_cost = 0.5
 	idea_cost = 0.5
 	imperial_mandate = -0.1
+	great_project_upgrade_cost = 0.5
 }
 
 
@@ -755,7 +779,6 @@ war_exhaustion = {
 	sailors_recovery_speed = -0.01
 	#siege_ability = -0.01			#BTAddOn removed. This made minimal difference with new fort bonuses, and was just cluttering up UI, really.
 	global_trade_goods_size_modifier = -0.02
-	recover_army_morale_speed = -0.005			#BTAddOn new, as a war drags on soliders recover morale more slowly. At 20 WE it should be the penalty as 100 AT gives in bonus.
 }
 
 doom = {
@@ -844,6 +867,8 @@ defender_of_faith = {
 	#technology_cost = 0.05			#BTAddOn removed - So being the defender of the faith means you automatically become a philistine, yet being the curia controller means you have new insight into technological development..... Removing penalty and bonus
 	war_exhaustion = -0.025					#quicker recovery
 	papal_influence = 1
+	church_power_modifier = 0.1
+	monthly_fervor_increase = 1
 	prestige = 1							#1% extra prestige yearly
 	missionaries = 1
 	devotion = 0.5
@@ -903,9 +928,34 @@ num_of_provinces = {
 	
 }
 
-# Multiplied by Development
+# Multiplied by the amount of papal influence
+papal_influence = {
+}
+
+# Multiplied by the amount of Church Power
+church_power = {
+}
+
+# Multiplied by the amount of Fervor
+fervor = {
+}
+
+# Multiplied by the amount of Karma
+karma = {
+}
+
+# Multiplied by the amount of positive karma
+positive_karma = {
+}
+
+# Multiplied by the amount of negative karma
+negative_karma = {
+}
+
+# Multiplied by Development/COUNTRY_DEVELOPMENT_SCALE
 country_development = {
-	yearly_tribal_allegiance = -0.005
+	horde_unity = -3
+	yearly_tribal_allegiance = -3
 }
 
 # Multiplied by Tribal Allegiance / 100
@@ -931,24 +981,32 @@ legitimacy = {
 horde_unity = {
 	global_unrest = -4
 	discipline = 0.10
-	nomadic_tribes_loyalty_modifier = 0.05
+	#nomadic_tribes_loyalty_modifier = 0.05	#New Change
 }
-
 
 # Multiplied by current Devotion - 50
 devotion = {
 	papal_influence = 2
-	church_power_modifier = 0.25
+	monthly_fervor_increase = 2
+	church_power_modifier = 0.5
+	harmonization_speed = 0.5
+	monthly_piety_accelerator = 0.01
+	yearly_authority = 0.5
+	yearly_patriarch_authority = 0.01
+	yearly_doom_reduction = 0.5
+	yearly_karma_decay = 0.1
 	prestige = 2
 	global_tax_modifier = 0.50
-	church_loyalty_modifier = 0.05
-	brahmins_hindu_loyalty_modifier = 0.05
+	church_loyalty_modifier = 0.1
+	brahmins_hindu_loyalty_modifier = 0.1
+	reform_progress_growth = 0.5
 }
 
 # Multiplied by current meritocracy - 50
 meritocracy = {
 	global_spy_defence = 1.0
 	advisor_cost = -0.5
+	reform_progress_growth = 0.5
 }
 
 # Multiplied by 50 - meritocracy
@@ -1015,7 +1073,6 @@ luck = {
 	#economy
 	mercenary_cost = -0.2
 	embracement_cost = -0.2
-	advisor_cost = -0.2
 	interest = -1
 	missionary_maintenance_cost = -0.1
 
@@ -1033,6 +1090,7 @@ luck = {
 	republican_tradition = 0.5
 	legitimacy = 1
 	ae_impact = -0.25
+	governing_capacity_modifier = 0.25
 
 }
 
@@ -1119,6 +1177,7 @@ religious_unity = {
 	max_absolutism = 5
 	church_loyalty_modifier = 0.05
 	brahmins_hindu_loyalty_modifier = 0.05
+	yearly_harmony = 1
 }
 
 inverse_religious_unity = {
@@ -1135,6 +1194,8 @@ total_occupation = {
 
 total_blockaded = {
 	war_exhaustion = 0.10					#increases exhaustion.
+	global_trade_power = -0.75
+	trade_steering = -0.75
 }
 
 uncontested_cores = {
@@ -1242,6 +1303,16 @@ power_projection_25 = {
 	free_leader_pool = 1
 }
 
+#100 Land Forcelimit = 1
+land_forcelimit = {
+    free_land_leader_pool = 1.25 #80 Army forcelimit -> +1 free leader
+}
+
+#100 Naval Forcelimit = 1
+naval_forcelimit = {
+    free_navy_leader_pool = 1.25 #80 Naval Forcelimit -> +1 Free Leader
+}
+
 trade_company_strong = {
 	merchants = 1
 }
@@ -1253,19 +1324,29 @@ large_colonial_nation = {
 	land_forcelimit = 5
 }
 
+new_world_exploitation_modifier = {
+	global_trade_goods_size_modifier = 0.1
+}
+
 crown_colony_overlord = {
+	merchants = 1
+	global_trade_power = 0.05
 }
 
 private_enterprise_overlord = {
+	merchants = 1
+	global_trade_power = 0.05
 	global_tariffs = -0.05
 }
 
 self_governing_colony_overlord = {
+	merchants = 1
+	global_trade_power = 0.05
 	global_tariffs = -0.10
 }
 
 crown_colony_subject = {
-	global_autonomy = -0.05
+	global_autonomy = -0.1
 	global_colonial_growth = 10
 }
 
@@ -1314,6 +1395,19 @@ vassal_nation = {
 
 primitive_nation = {
 	development_cost = 0.5
+}
+
+pirate_subject = {
+	global_manpower = 4
+	global_sailors = 2000
+	global_sailors_modifier = 0.1
+	global_manpower_modifier = 0.05
+	navy_tradition = 0.25
+	naval_forcelimit = 2
+}
+
+subject_tax_modifier = {
+	global_tax_modifier = 0.25
 }
 
 #scales to amount of up-to-date forts compared to total development
@@ -1367,13 +1461,13 @@ autonomy_decreased = {
 revolution_target = {
 	global_manpower_modifier = 0.10
 	land_morale = 0.10
+	naval_morale = 0.1
 	war_exhaustion = -0.15
 	unjustified_demands = -0.5
 	land_maintenance_modifier = -0.15
 	naval_maintenance_modifier = -0.15
-	land_forcelimit_modifier = 0.4
-	naval_forcelimit_modifier = 0.4
-	papal_influence = -100
+	manpower_recovery_speed = 0.25
+	sailors_recovery_speed = 0.25
 }
 
 dishonoured_alliance =  {
@@ -1525,13 +1619,20 @@ native_policy_hostile = {
 ########################################
 
 high_harmony = {
-	tolerance_own = 1
+	tolerance_own = 3
+	development_cost = -0.1
+	meritocracy = 1
+	legitimacy = 0.5
+	devotion = 1
+	harmonization_speed = 0.5
+	yearly_corruption = -0.5
 }
 
 low_harmony = {
-	tolerance_own = -3
-	development_cost = 0.25
+	yearly_corruption = 1
+	stability_cost_modifier = 0.2
 	legitimacy = -1
+	devotion = -2
 	meritocracy = -2
 }
 
@@ -1714,10 +1815,49 @@ janissary_regiment = {
 	drill_gain_modifier = 1.0
 }
 
+cawa_regiment = {
+	shock_damage_received = -0.15
+	land_attrition = -0.25
+	reinforce_cost_modifier = 0.25
+	reinforce_speed = -0.25
+}
+
+hussars_regiment = {
+	cavalry_shock = 1
+	morale_damage = 0.5
+	reinforce_speed = -0.5
+}
+
+marine_regiment = {
+    shock_damage_received = 0.1
+    regiment_disembark_speed = 2 
+}
+
+banner_regiment = {
+	discipline = 0.05
+	land_maintenance_modifier = -0.5
+	reinforce_speed = -0.5
+	regiment_manpower_usage = -0.75
+}
+
+streltsy_regiment = {
+    fire_damage = 0.1
+}
+
+cossacks_regiment = {
+    shock_damage = 0.1
+}
+
+carolean_regiment = {
+	morale_damage = 0.05
+	drill_decay_modifier = -0.25
+}
+
 revolutionary_guard_regiment = {
 	fire_damage_received = -0.1
 	shock_damage_received = -0.1
 	drill_gain_modifier = 1.0
+	drill_decay_modifier = -0.5
 }
 
 innovativeness = {
@@ -1759,10 +1899,9 @@ over_governing_capacity_modifier = {
 	stability_cost_modifier = 1.0
 	ae_impact = 0.5
 	improve_relation_modifier = -0.5
-	core_creation = 0.2
 	advisor_cost = 1.0
 	monthly_militarized_society = -1.0
-	
+	administrative_efficiency = -0.5
 }
 
 
@@ -1777,16 +1916,76 @@ at_peace_revolutionary = { # Applied if at peace while reactionaries are borderi
 expanded_infrastructure = {
 	allowed_num_of_buildings = 1
 	allowed_num_of_manufactories = 1
-	local_governing_cost_increase = 50
-	local_governing_cost = 1.0
+	regiment_recruit_speed = -0.15
+	ship_recruit_speed = -0.15
+	local_defensiveness = 0.05
+	garrison_growth = 0.05
+	local_development_cost = -0.25
+	local_production_efficiency = 0.05
+	local_tax_modifier = 0.1
+	local_manpower_modifier = 0.05
+	local_sailors_modifier = 0.05
+	local_ship_repair = 0.05
+	local_autonomy = -0.005
+	local_build_cost = -0.05
+	local_build_time = -0.05
+	province_trade_power_modifier = 0.05
+	trade_goods_size_modifier = 0.05
+	local_governing_cost_increase = 15
+	local_governing_cost = 0.1
+	local_great_project_upgrade_cost = -0.05
 }
 
 centralize_state = {
-	state_governing_cost_increase = -20
+	statewide_governing_cost = -0.2
+	local_prosperity_growth = 0.25
+	local_state_maintenance_modifier = -0.2
 	picture = "centralize_state"
 }
 
 # Applied once for each guru teaching
 guru_teaching = {
 	global_missionary_strength = -0.01
+}
+
+diplomatic_reputation = {
+}
+
+tolerance_own = {
+}
+
+tolerance_heretic = {
+}
+
+tolerance_heathen = {
+}
+
+num_accepted_cultures = {
+}
+
+ruler_adm = {
+}
+
+ruler_dip = {
+}
+
+ruler_mil = {
+}
+
+heir_adm = {
+}
+
+heir_dip = {
+}
+
+heir_mil = {
+}
+
+consort_adm = {
+}
+
+consort_dip = {
+}
+
+consort_mil = {
 }

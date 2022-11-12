@@ -17,8 +17,8 @@
  BSL_ADJ: "Basels"
  GAU: "Breisgau"
  GAU_ADJ: "Breisgauer"
- ZND: "Sieben Zenden"
- ZND_ADJ: "Sieben Zendener"
+ ZED: "Sieben Zenden"
+ ZED_ADJ: "Sieben Zendener"
  KMI: "Kammin"
  KMI_ADJ: "Kamminer"
  ZCH: "Zürich"
@@ -71,6 +71,8 @@
  NMO_ADJ: "Nemoursian"
  POI: "Poitou"
  POI_ADJ: "Poitou"
+ DUN: "Dunois"
+ DUN_ADJ: "Dunoisian"
  
  #IBERIA
  SEV: "Sevilla"
@@ -141,3 +143,11 @@
  VIR: "Virginia"
  NEW_ADJ: "New Englander"
  VIR_ADJ: "Virginian"
+ 
+ #GEORGIA
+ KRT: "Kartli"
+ KAK: "Kakheti"
+ AKZ: "Abkhazia"
+ KRT_ADJ: "Kartlian"
+ KAK_ADJ: "Kakhetian"
+ AKZ_ADJ: "Abkhazian"

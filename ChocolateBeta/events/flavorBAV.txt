@@ -491,7 +491,7 @@ country_event = {
 					has_heir = yes
 				}
 				hidden_effect = {
-					kill_heir = yes
+					kill_heir = {}
 				}
 			}
 			if = {
@@ -881,7 +881,7 @@ country_event = {
 	}
 	option = { #Don't do it
 		name = new_flavour_bav.18.b
-		
+		#else problem?
 		if = {
 			limit = {
 				any_owned_province = {
@@ -898,13 +898,13 @@ country_event = {
 				}
 				change_religion = protestant
 			}
-			else = {
-				random_owned_province = {
-					limit = {
-						religion = root
-					}
-					change_religion = protestant
+		}
+		else = {
+			random_owned_province = {
+				limit = {
+					religion = root
 				}
+				change_religion = protestant
 			}
 		}
 		
@@ -1135,6 +1135,7 @@ country_event = {
 				add_base_tax = 2
 			}
 		}
+		remove_country_modifier = bav_building_wife_church
 	}
 }
 

@@ -3266,6 +3266,8 @@ defined_text = {
 					culture_group = iberian
 					culture_group = east_slavic
 					tag = LIT
+					tag = BYZ
+					tag = ROM
 					culture_group = turko_semitic
 					culture_group = maghrebi
 				}
@@ -3312,6 +3314,8 @@ defined_text = {
 				culture_group = iberian
 				culture_group = east_slavic
 				tag = LIT
+				tag = BYZ
+				tag = ROM
 				culture_group = turko_semitic
 				culture_group = maghrebi
 			}
@@ -3364,6 +3368,8 @@ defined_text = {
 					culture_group = iberian
 					culture_group = east_slavic
 					tag = LIT
+					tag = BYZ
+					tag = ROM
 					culture_group = turko_semitic
 					culture_group = maghrebi
 				}
@@ -3410,6 +3416,8 @@ defined_text = {
 				culture_group = iberian
 				culture_group = east_slavic
 				tag = LIT
+				tag = BYZ
+				tag = ROM
 				culture_group = turko_semitic
 				culture_group = maghrebi
 			}
@@ -3518,4 +3526,575 @@ defined_text = {
 			tag = TOG
         }
 	}
+}
+
+defined_text = {
+    name = GetMaliReligionGenorisityMissionText
+
+    text = {
+        localisation_key = mal_give_gold_away_desc_muslim
+        trigger = {
+			religion_group = muslim
+        }
+    }
+    text = {
+        localisation_key = mal_give_gold_away_desc_fetishist
+        trigger = {
+			NOT = { religion_group = muslim }
+        }
+    }
+}
+
+defined_text = {
+    name = GetHeirPrimaryCultFeature
+
+    text = {
+        localisation_key = empty_text
+        trigger = {
+            NOT = { has_country_flag = enabled_cult_for_heirs }
+        }
+    }
+
+    text = {
+        localisation_key = primary_cults_for_heirs_tt
+        trigger = {
+            has_country_flag = enabled_cult_for_heirs
+        }
+    }
+}
+
+defined_text = {
+    name = GetMaliRegionalCapital
+
+    text = {
+        localisation_key = empty_text
+        trigger = {
+            NOT = { has_country_flag = mal_visit_foreign_capital }
+        }
+    }
+
+    text = {
+        localisation_key = mal_visiting_foreign_regional_power
+        trigger = {
+            has_country_flag = mal_visit_foreign_capital
+        }
+    }
+}
+
+defined_text = {
+    name = GetMaliPigrimageTour
+
+    text = {
+        localisation_key = GREAT_PILGRIMAGE
+        trigger = {
+            NOT = { has_country_modifier = mal_advisors_journey }
+        }
+    }
+
+    text = {
+        localisation_key = GREAT_TOUR
+        trigger = {
+            has_country_modifier = mal_advisors_journey
+        }
+    }
+}
+
+defined_text = {
+    name = GetSelectableMissionTitle
+
+    text = {
+        localisation_key = SELECTABLE_MISSION_TITLE
+    }
+}
+
+defined_text = {
+    name = GetSelectableMissionDescription
+
+    text = {
+        localisation_key = SELECTABLE_MISSION_DESCRIPTION
+    }
+}
+
+defined_text = {
+	name = GetLockedMissionTitle
+	text = {
+		localisation_key = LOCKED_MISSION_TITLE
+	}
+}
+
+defined_text = {
+	name = GetLockedMissionDescription
+	text = {
+		localisation_key = LOCKED_MISSION_DESCRIPTION
+	}
+}
+
+defined_text = {
+    name = GetNumConvertedProvinces
+
+    text = {
+        localisation_key = ZERO
+        trigger = {
+            NOT = {
+                check_variable = {
+                    which = num_converted_religion
+                    value = 1
+                }
+            }
+        }
+    }
+
+    text = {
+        localisation_key = NUM_OF_CONVERTED_PROVINCES_COUNTER
+        trigger = {
+            check_variable = {
+                which = num_converted_religion
+                value = 1
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetNumWonBattles
+
+    text = {
+        localisation_key = ZERO
+        trigger = {
+            NOT = {
+                check_variable = {
+                    which = num_won_battles
+                    value = 1
+                }
+            }
+        }
+    }
+
+    text = {
+        localisation_key = NUM_OF_WON_BATTLES
+        trigger = {
+            check_variable = {
+                which = num_won_battles
+                value = 1
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetNumRaids
+
+    text = {
+        localisation_key = ZERO
+        trigger = {
+            NOT = {
+                check_variable = {
+                    which = num_of_raided_coasts
+                    value = 1
+                }
+            }
+        }
+    }
+
+    text = {
+        localisation_key = NUM_OF_COMMITTED_RAIDS_COUNTER
+        trigger = {
+            check_variable = {
+                which = num_of_raided_coasts
+                value = 1
+            }
+        }
+    }
+}
+
+defined_text = {
+	name = OppositeEmbassyHolderName
+
+	text = {
+		localisation_key = persian_embassy_holder_name
+		trigger = {
+			tag = event_target:kilwan_embassy_holder
+		}
+	}
+	text = {
+		localisation_key = kilwan_embassy_holder_name
+		trigger = {
+			tag = event_target:persian_embassy_holder
+		}
+	}
+}
+
+defined_text = {
+	name = OppositeEmbassyHolderAdjective
+
+	text = {
+		localisation_key = persian_embassy_holder_adjective
+		trigger = {
+			tag = event_target:kilwan_embassy_holder
+		}
+	}
+	text = {
+		localisation_key = kilwan_embassy_holder_adjective
+		trigger = {
+			tag = event_target:persian_embassy_holder
+		}
+	}
+}
+
+defined_text = {
+	name = OppositeEmbassyHolderReligion
+
+	text = {
+		localisation_key = persian_embassy_holder_religion
+		trigger = {
+			tag = event_target:kilwan_embassy_holder
+		}
+	}
+	text = {
+		localisation_key = kilwan_embassy_holder_religion
+		trigger = {
+			tag = event_target:persian_embassy_holder
+		}
+	}
+}
+
+defined_text = {
+	name = GetLegitimacyOrSimilarCurrency
+
+	text = {
+		localisation_key = republican_tradition
+		trigger = {
+			government = republic
+		}
+	}
+	text = {
+		localisation_key = devotion
+		trigger = {
+			uses_devotion = yes
+		}
+	}
+	text = {
+		localisation_key = meritocracy
+		trigger = {
+			has_dlc = "Mandate of Heaven"
+			has_reform = celestial_empire
+		}
+	}
+	text = {
+		localisation_key = horde_unity
+		trigger = {
+			is_nomad = yes
+		}
+	}
+	text = {
+		localisation_key = legitimacy
+		#default
+	}
+}
+
+defined_text = {
+	name = SwedenCountWarsWon
+
+	text = {
+		localisation_key = swe_won_wars_variable
+		trigger = {
+			check_variable = {
+				which = swe_won_wars_against_christians
+				value = 1
+			}
+		}
+	}
+	text = {
+		localisation_key = conversion_variable_zero
+		trigger = {
+			NOT = {
+				check_variable = {
+					which = swe_won_wars_against_christians
+					value = 1
+				}
+			}
+		}
+	}
+}
+
+defined_text = {
+	name = EngelbrektEventDescription
+
+	text = {
+		localisation_key = flavor_swe.EVTDESC3217
+		trigger = {
+			always = yes
+		}
+	}
+}
+
+defined_text = {
+	name = GetVasaDescription
+
+	text = {
+		localisation_key = flavor_swe.104.desc.a
+		trigger = {
+			NOT = { is_year = 1490 }
+			NOT = { has_country_flag = dan_had_stockholm_bloodbath }
+		}
+	}
+
+	text = {
+		localisation_key = flavor_swe.104.desc.b
+		trigger = {
+			is_year = 1490
+			NOT = { is_year = 1520 }
+			NOT = { has_country_flag = dan_had_stockholm_bloodbath }
+		}
+	}
+
+	text = {
+		localisation_key = flavor_swe.104.desc.c
+		trigger = {
+			is_year = 1520
+			NOT = { has_country_flag = dan_had_stockholm_bloodbath }
+		}
+	}
+
+	text = {
+		localisation_key = flavor_swe.104.desc.d
+		trigger = {
+			NOT = { is_year = 1490 }
+			has_country_flag = dan_had_stockholm_bloodbath
+		}
+	}
+
+	text = {
+		localisation_key = flavor_swe.104.desc.e
+		trigger = {
+			is_year = 1490
+			NOT = { is_year = 1520 }
+			has_country_flag = dan_had_stockholm_bloodbath
+		}
+	}
+
+	text = {
+		localisation_key = flavor_swe.104.desc.f
+		trigger = {
+			is_year = 1520
+			has_country_flag = dan_had_stockholm_bloodbath
+		}
+	}
+}
+
+defined_text = {
+	name = GetHelpingVasa
+
+	text = {
+		localisation_key = swe_Johan_vasa_tt
+		trigger = {
+			has_country_flag = swe_support_from_Johan_vasa
+		}
+	}
+
+	text = {
+		localisation_key = swe_Erik_vasa_tt
+		trigger = {
+			has_country_flag = swe_support_from_Erik_vasa
+		}
+	}
+
+	text = {
+		localisation_key = swe_Gustav_vasa_tt
+		trigger = {
+			has_country_flag = swe_support_from_Gustav_vasa
+		}
+	}
+}
+
+defined_text = {
+	name = GetPolandPLC
+
+	text = {
+		localisation_key = PLC
+		trigger = {
+			exists = PLC
+		}
+	}
+	text = {
+		localisation_key = POL
+		trigger = {
+			NOT = { exists = PLC }
+		}
+	}
+}
+
+defined_text = {
+	name = GetDanNoblesDemand
+
+	text = {
+		localisation_key = PLC
+		trigger = {
+			exists = PLC
+		}
+	}
+	text = {
+		localisation_key = dan_nobles_demand_crownland
+		trigger = { has_country_flag = dan_nobles_demand_crownland }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_soldiers
+		trigger = { has_country_flag = dan_nobles_demand_soldiers }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_cash
+		trigger = { has_country_flag = dan_nobles_demand_cash }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_privileges
+		trigger = { has_country_flag = dan_nobles_demand_privileges }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_go_hunting
+		trigger = { has_country_flag = dan_nobles_demand_go_hunting }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_peasant_suppression
+		trigger = { has_country_flag = dan_nobles_demand_peasant_suppression }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_kill_some_rebels
+		trigger = { has_country_flag = dan_nobles_demand_kill_some_rebels }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_forget_corruption
+		trigger = { has_country_flag = dan_nobles_demand_forget_corruption }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_administrative_support
+		trigger = { has_country_flag = dan_nobles_demand_administrative_support }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_diplomatic_support
+		trigger = { has_country_flag = dan_nobles_demand_diplomatic_support }
+	}
+	text = {
+		localisation_key = dan_nobles_demand_military_support
+		trigger = { has_country_flag = dan_nobles_demand_military_support }
+	}
+	text = {
+		localisation_key = string_empty
+		trigger = {
+			NOT = { has_country_flag = dan_nobles_demand_crownland }
+			NOT = { has_country_flag = dan_nobles_demand_soldiers }
+			NOT = { has_country_flag = dan_nobles_demand_cash }
+			NOT = { has_country_flag = dan_nobles_demand_privileges }
+			NOT = { has_country_flag = dan_nobles_demand_go_hunting }
+			NOT = { has_country_flag = dan_nobles_demand_peasant_suppression }
+			NOT = { has_country_flag = dan_nobles_demand_kill_some_rebels }
+			NOT = { has_country_flag = dan_nobles_demand_forget_corruption }
+			NOT = { has_country_flag = dan_nobles_demand_administrative_support }
+			NOT = { has_country_flag = dan_nobles_demand_diplomatic_support }
+			NOT = { has_country_flag = dan_nobles_demand_military_support }
+		}
+	}
+}
+
+defined_text = {
+    name = GetNumOfSoldIndulgences
+
+    text = {
+        localisation_key = ZERO
+        trigger = {
+            NOT = {
+                check_variable = {
+                    which = sold_indulgences
+                    value = 1
+                }
+            }
+        }
+    }
+
+    text = {
+        localisation_key = NUM_OF_SOLD_INDULGENCES
+        trigger = {
+            check_variable = {
+                which = sold_indulgences
+                value = 1
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetNumOfRaidedChurches
+
+    text = {
+        localisation_key = ZERO
+        trigger = {
+            NOT = {
+                check_variable = {
+                    which = num_converted_religion
+                    value = 1
+                }
+            }
+        }
+    }
+
+    text = {
+        localisation_key = NUM_OF_RAIDED_CHURCHES
+        trigger = {
+            check_variable = {
+                which = raided_churches
+                value = 1
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetNumOfIssuesPassed
+
+    text = {
+        localisation_key = ZERO
+        trigger = {
+            NOT = {
+                check_variable = {
+                    which = issues_passed
+                    value = 1
+                }
+            }
+        }
+    }
+
+    text = {
+        localisation_key = NUM_OF_ISSUES_PASSED_TT
+        trigger = {
+            check_variable = {
+                which = issues_passed
+                value = 1
+            }
+        }
+    }
+}
+
+defined_text = {
+    name = GetLivonianGovernmentEventsFired
+
+    text = {
+        localisation_key = ZERO
+        trigger = {
+            NOT = {
+                check_variable = {
+                    which = liv_event_counter
+                    value = 1
+                }
+            }
+        }
+    }
+
+    text = {
+        localisation_key = NUM_OF_LIVONIAN_GOVERNMENT_EVENTS_TT
+        trigger = {
+            check_variable = {
+                which = liv_event_counter
+                value = 1
+            }
+        }
+    }
 }

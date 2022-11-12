@@ -178,6 +178,14 @@
  PROV5699:0 "Sarrebourg"
  PROV5700:0 "Lunéville"
  PROV5701:0 "Saarbrücken"
+ PROV5702:0 "Limassol"
+ PROV5703:0 "Chania"
+ 
+ PROV5720:0 "Lori"
+ PROV5721:0 "Lazia"
+ PROV5722:0 "Svaneti"
+ PROV5723:0 "Hereti"
+ PROV5724:0 "Kars"
  
  PROV5600:0 "Gulf of Danzig"
  PROV5601:0 "Great Sand Sea"
@@ -186,6 +194,7 @@
  PROV5604:0 "Southern Carpathian"
  PROV5605:0 "Western Carpathian"
  PROV5606:0 "Eastern Carpathian"
+ PROV5607:0 "Western Caucasus"
  
  PROV_ADJ5500:0 "Drenthian" 
  PROV_ADJ5501:0 "Tecklenburgish" 
@@ -361,3 +370,9 @@
  PROV_ADJ5699:0 "Sarrebourgian"
  PROV_ADJ5700:0 "Lunévillian"
  PROV_ADJ5701:0 "Saarbrückener"
+  
+ PROV_ADJ5720:0 "Lorian"
+ PROV_ADJ5721:0 "Lazian"
+ PROV_ADJ5722:0 "Svanetian"
+ PROV_ADJ5723:0 "Heretian"
+ PROV_ADJ5724:0 "Karsian"
