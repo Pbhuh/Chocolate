@@ -1,28 +1,46 @@
-partition_georgia = {
+partition_hungary = {
 	potential = {
 		OR = {
 			tag = HUN #1
 			tag = TUR #2
-			tag = HAB #3
-			tag = TRA #4
+			dynasty = "von Habsburg"
+			dynasty = HUN
+			marriage_with = HUN
 		}
 	}
 
 	can_start = {
-		always = no #TEMP WHILE DEV	
-		
+		TUR = {
+			num_of_owned_provinces_with = {
+				value = numofprovshun
+				is_core = HUN
+			}
+		}
 	}
 	
 	
 	can_stop = {
-			
+		HUN = { 
+			num_of_cities = 40
+		}
 	}
 	
 	
 	
 	
 	progress = {
-		
+		modifier = {
+			factor = 1
+			HUN = {
+				NOT = { num_of_cities = 20 }
+			}
+		}		
+		modifier = {
+			factor = 1
+			HUN = {
+				NOT = { num_of_cities = 10 }
+			}
+		}
 	}
 
 	

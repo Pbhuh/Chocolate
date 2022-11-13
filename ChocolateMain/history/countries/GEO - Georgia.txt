@@ -93,6 +93,8 @@ capital = 423 # T'bilisi
 		dip = 2
 		mil = 1
 	}
+	clear_scripted_personalities = yes
+	add_ruler_personality = infertile_personality
 }
 
 1433.1.1 = {

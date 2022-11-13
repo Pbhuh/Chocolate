@@ -115,3 +115,35 @@ country_event = { #Clean Age 1 Modifiers
 		name = Chocolate_script.3.a
 	}
 }
+
+
+province_event  = { #Replace Lovech Core with Bulgarian core after capture
+	id = Chocolate_script.4
+	title = Chocolate_script.4.t
+	desc = Chocolate_script.4.desc
+	picture = REVOLUTION_eventPicture
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		NOT = { is_year = 1500 }
+		province_id = 150
+		controller = TUR
+		owned_by = TUR
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	immediate = {
+		remove_core = LOV
+		add_core = BUL
+	}
+	
+	option = {
+		ai_chance = { factor = 1 }
+		name = Chocolate_script.4.a
+	}
+}

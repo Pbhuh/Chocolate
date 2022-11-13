@@ -64,12 +64,12 @@ CHO_swiss_chocolate = {
 25yMARCHLimit  = {
 }
 
-#IR
+#IR & GEORGIA
 
 IR_vakhtang_infertility = {
 	heir_chance = -1.0
 }
 
-IR_loyal_union = {
-	liberty_desire = -75
+Georgia_independance_mod = {
+	liberty_desire = -50
 }

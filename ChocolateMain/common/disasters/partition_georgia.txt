@@ -13,6 +13,9 @@ partition_georgia = {
 			GEO = { NOT = { has_ruler = "Vakhtang IV" } }
 			GEO = { exists = no }
 		}
+		NOT = {
+			is_year = 1490			
+		}
 	}
 	
 	can_stop = {
