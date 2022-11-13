@@ -65,6 +65,7 @@ POI = "countries/Poitou.txt"
 
 #Balkans
 DSS = "countries/SaintSava.txt"
+LOV = "countries/Lovech.txt"
 
 #Iberia
 SEV = "countries/Sevilla.txt"

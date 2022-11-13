@@ -7,7 +7,7 @@ tags={
 	"Gameplay"
 	"Historical"
 }
-name="Chocolate [BETA]"
+name="Chocolate - A Different Flavor to Vanilla"
 replace_path="common/bookmarks"
 supported_version="1.34.*"
-remote_file_id="2592488252"
+remote_file_id="2500690373"

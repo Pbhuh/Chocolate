@@ -23,6 +23,7 @@ center_of_trade = 2
 
 1458.1.1 = { unrest = 5 } # Safavid campaign against Georgia
 1460.1.1 = { unrest = 0 } # Defeated by Shirwan Shah
+1490.1.1 = { owner = KRT controller = KRT add_core = KRT remove_core = GEO } #rough date of complete seperation of gerogia
 1569.1.1 = {
 	owner = PER
 	controller = PER

@@ -1,0 +1,83 @@
+partition_hungary = {
+	potential = {
+		OR = {
+			tag = HUN #1
+			tag = TUR #2
+			dynasty = "von Habsburg"
+			dynasty = HUN
+			marriage_with = HUN
+		}
+	}
+
+	can_start = {
+		AND = {
+		TUR = {
+			num_of_owned_provinces_with = {
+				value = 10
+				is_core = HUN
+			}
+		}
+		NOT = { HUN = { num_of_cities = 25 } }
+		}
+	}
+	
+	
+	can_stop = {
+		HUN = { 
+			num_of_cities = 45
+		}
+	}
+	
+	
+	
+	
+	progress = {
+		modifier = {
+			factor = 1
+			HUN = {
+				NOT = { num_of_cities = 20 }
+			}
+		}		
+		modifier = {
+			factor = 1
+			HUN = {
+				NOT = { num_of_cities = 10 }
+			}
+		}
+	}
+
+	
+	can_end = {		
+		#OR = {
+		#	every_province = {
+		#		limit = { has_province_modifier = partition_hungary_obj }
+		#		OR = {
+		#			country_or_coalition_controls = { TAG=TUR }
+		#			country_or_coalition_controls = { TAG=MAM }
+		#		}
+		#	}
+		#	NOT = { MAM = { war_with = TUR } }
+		#}
+	}
+	
+
+
+
+	modifier = {
+		reinforce_speed = 0.25
+		manpower_recovery_speed = 0.25
+	}	
+	
+	
+	on_start = revenge_for_varna.1 #PLACEHOLDER
+	on_end = revenge_for_varna.100
+	
+	#on_monthly = {
+	#	events = {
+	#	}
+	#	random_events = { 
+	#		1000 = 0
+	#		#200 = revenge_for_varna.2
+	#	}
+	#}
+}

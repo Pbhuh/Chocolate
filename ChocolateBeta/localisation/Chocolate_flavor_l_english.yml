@@ -45,6 +45,9 @@
  CHO_proclaim_UK_desc: "With the three British Kingdoms under our control, it is time to Proclaim the United Kingdom of Great Britain and Ireland."
  CHO_proclaim_saintsava_title: "@DSS Proclaim the Duchy of Saint Sava"
  CHO_proclaim_saintsava_desc: "If we improve our relation with Aragon and get them to support our claims. We can then proclaim the Duchy of Saint Sava!"
+ reform_brunswick_tag_title: "@BRU Reunify the Brunswick Lands" 
+ reform_brunswick_tag_desc: "By taking back control of our ancestral lands, we can reclaim the title of Brunswick."
+ 
  
  munster_formation_decision_title:0 "Unite Munster"
  munster_formation_decision_desc:0 ""

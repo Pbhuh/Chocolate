@@ -204,3 +204,23 @@
  Chocolate_hab_hun.99.desc: "We will remain in Further Austria"
  
  #Second Peace of Thorn (1466)
+ 
+ 
+ #PARTITION TAG DISASTERS
+ #Partition of Georgia
+ partition_georgia:0 "Partition of Georgia"
+ partition_georgia.1.t: "The Death of Vakhtang IV"
+ partition_georgia.1.d: "Without a son of his own, the succession of the Georgian Crown would normally pass to the eldest brother due to male primogeniture. However, both of Vakhtang's brothers eagerly seek to overturn this situation. George, the youngest brother and ruler of Kakheti, has increased his influence over the courtiers in Tbilisi and swayed many to support him as successor. On the other hand, Demetrius, the eldest brother and Co-King in Imereti, has faced unyielding difficulties with the rich and fractious nobility, but is unwilling to back down from his rightful claim. \nUpon the death of Vakhtang - the realm is pitted against itself and is on the brink of conflageration..." 
+ partition_georgia.1.a: "Favor George as the talented King."
+ partition_georgia.1.b: "Favor Demetrius as the rightful King."
+
+ partition_georgia.2.t: "Civil War in Georgia"
+ partition_georgia.2.d: "With the crowning of Vakhtang's successor, neither brother has backed down from their claims of being the legitimate successor. With the nobility split between the two, this rivalry must be decided by blood and war!" 
+ partition_georgia.2.a: "The tragedy has only begun."
+
+ partition_georgia.3.t: "Disloyal [IME.GetAdjective] Nobles"
+ partition_georgia.3.d: "The Kingdom of Imereti is full of powerful nobles who have become distraught by the question of succession to the Georgian throne. Indeed, they have broken off and begun to raise their levies in support of who they claim to be the rightful heir."
+ partition_georgia.3.a: "Attempt to sway the nobles to support the Imeretian claim."
+ partition_georgia.3.b: "Ignore the nobility."
+ 
+ Georgia_independance_mod: "Claimant to the Georgian Throne"
