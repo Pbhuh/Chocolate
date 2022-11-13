@@ -117,7 +117,7 @@ country_event = { #Clean Age 1 Modifiers
 }
 
 
-province_event  = { #Replace Lovech Core with Bulgarian core after capture
+country_event  = { #Replace Lovech Core with Bulgarian core after capture
 	id = Chocolate_script.4
 	title = Chocolate_script.4.t
 	desc = Chocolate_script.4.desc
@@ -127,10 +127,11 @@ province_event  = { #Replace Lovech Core with Bulgarian core after capture
 	hidden = yes
 
 	trigger = {
+		TUR = {
+			owns = 150
+			controls = 150
+		}
 		NOT = { is_year = 1500 }
-		province_id = 150
-		controller = TUR
-		owned_by = TUR
 	}
 
 	mean_time_to_happen = {
@@ -138,8 +139,10 @@ province_event  = { #Replace Lovech Core with Bulgarian core after capture
 	}
 	
 	immediate = {
-		remove_core = LOV
-		add_core = BUL
+		150 = {
+			remove_core = LOV
+			add_core = BUL
+		}
 	}
 	
 	option = {

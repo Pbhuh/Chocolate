@@ -2,9 +2,9 @@
  #German Localisation Provided by Project Neptunia
 
  #Lowlands
- PROV92:0 "Brüssel"
- PROV_ADJ92:0 "Brüsseler"
+ PROV92: "Brüssel"
+ PROV_ADJ92: "Brüsseler"
  
  #Lorraine
- PROV188:0 "Metz"
- PROV188_ADJ:0 "Metzer"
+ PROV188: "Metz"
+ PROV188_ADJ: "Metzer"

@@ -752,11 +752,19 @@ on_province_owner_change = {
 	}
 	
 	#MATH FOR HUNGARIAN DISASTER
-	if = { 
-		limit = { FROM = HUN }
-		export_to_variable = {
-			which = numofprovshun
-			value = num_of_cities
-			who = ROOT
-		}
+	#if = { 
+	#	limit = { OR = { FROM = HUN ROOT = HUN } }
+	#	HUN = {
+	#		set_variable = {
+	#			which = numofprovshun
+	#			value = 10
+	#		}
+	#	}
+	#	export_to_variable = {
+	#		which = numofprovshun
+	#		value = trigger_value:num_of_cities
+	#		who = HUN
+	#	}
+	#}
+	#doesnt work ....
 }
