@@ -36,6 +36,12 @@ french_chivalry = {
 	cavalry_power = 0.10
 }
 
+#Byzantium
+cho_constantinople_defense = {
+	 defensiveness = 0.10
+	 own_territory_dice_roll_bonus = 1 
+	 morale_damage_received = -0.025 
+}
 
 ##################################################################################################
 ##################################################################################################

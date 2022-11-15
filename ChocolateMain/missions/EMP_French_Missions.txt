@@ -27,6 +27,7 @@ emp_france_missions_1 = {
 				target = BRI
 				type = cb_vassalize_mission
 			}
+			#add if else then for brittany to exist else claims
 			add_country_modifier = {
 				name = "french_chivalry"
 				duration = 3650

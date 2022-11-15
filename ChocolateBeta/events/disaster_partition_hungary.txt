@@ -35,7 +35,7 @@ country_event = {
 	option = { #
 		name = "partition_hungary.100.a" 
 		ai_chance = { factor = 75 }
-		switch_tag = GEO
+		#switch_tag = GEO
 	}
 	option = { #
 		name = "partition_hungary.100.b" 
@@ -54,11 +54,14 @@ country_event = {
 	fire_only_once = yes
 
 	trigger = {
-		tag = GEO
-		OR = {
-		has_country_flag = georgia_succession_KAK
-		has_country_flag = georgia_succession_IME
-		}
+		#basic code making this impossible to fire
+		tag = FRA
+		tag = HUN
+		#tag = GEO
+		#OR = {
+		#has_country_flag = georgia_succession_KAK
+		#has_country_flag = georgia_succession_IME
+		#}
 	}
 	
 	mean_time_to_happen = {

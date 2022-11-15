@@ -208,7 +208,6 @@
  
  #PARTITION TAG DISASTERS
  #Partition of Georgia
- partition_georgia:0 "Partition of Georgia"
  partition_georgia.1.t: "The Death of Vakhtang IV"
  partition_georgia.1.d: "Without a son of his own, the succession of the Georgian Crown would normally pass to the eldest brother due to male primogeniture. However, both of Vakhtang's brothers eagerly seek to overturn this situation. George, the youngest brother and ruler of Kakheti, has increased his influence over the courtiers in Tbilisi and swayed many to support him as successor. On the other hand, Demetrius, the eldest brother and Co-King in Imereti, has faced unyielding difficulties with the rich and fractious nobility, but is unwilling to back down from his rightful claim. \nUpon the death of Vakhtang - the realm is pitted against itself and is on the brink of conflageration..." 
  partition_georgia.1.a: "Favor George as the talented King."

@@ -127,6 +127,8 @@
  cho_fra_intervention_mexico_desc: "Intervene in Mexico"
  
  #Byzantium
+ unlock_merc_byzantine_italian_volunteers_tt: "Italian Volunteers"
+ cho_constantinople_defense: "Defense of Constantinople"
  cho_recover_thrace_title: "Recover Thrace"
  cho_recover_thrace_desc: "Recover Thrace"
  cho_prepare_last_stand_title: "Prepare Last Stand"

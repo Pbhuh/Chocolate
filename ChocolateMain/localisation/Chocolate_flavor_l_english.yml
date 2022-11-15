@@ -86,3 +86,7 @@
  
  #
  ARD_BHANRION: "Ard Bhanrion"
+ 
+ #Disaster Names
+ partition_georgia:0 "Partition of Georgia"
+ partition_hungary:0 "Fall of Hungary §G(WIP)"
