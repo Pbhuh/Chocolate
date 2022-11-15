@@ -127,8 +127,8 @@ NDefines.NMilitary.JANISSARIES_HEATHEN_DEVELOPMENT_DIVISOR = 20			-- from 10
 NDefines.NMilitary.LOOTED_SCALE = 0.5 --From 1p0 vanilla. Value forgotten to be accounted for dev doubling.
 
  --NAI changes
-NDefines.NAI.DEVELOPMENT_CAP_BASE = 25	-- From 10. PETE: SETTING TO 25, double of vanilla, as its a bit too insane
-NDefines.NAI.DEVELOPMENT_CAP_MULT = 4 -- From 2. PETE: Fixing this
+NDefines.NAI.DEVELOPMENT_CAP_BASE = 30	-- From 10. PETE: SETTING TO 25, double of vanilla, as its a bit too insane
+NDefines.NAI.DEVELOPMENT_CAP_MULT = 10 -- From 2. PETE: Fixing this
 
 NDefines.NAI.DIPLOMATIC_ACTION_VASSALIZE_DEVELOPMENT_FACTOR = 10			-- from 20
 NDefines.NAI.DIPLOMATIC_ACTION_ANNEX_DEVELOPMENT_FACTOR = 25			-- from 50
