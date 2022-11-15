@@ -55,11 +55,13 @@ country_decisions = {
 			is_nomad = no
 			num_of_provinces_owned_or_owned_by_subjects_with = {
 				value = 4
+				OR = {
 				owns_core_province = 422	# Imereti
 				owns_core_province = 423	# Tblisi
 				owns_core_province = 2203	# Kahketi
 				owns_core_province = 2204	# Lomsia
 				owns_core_province = 4301	# Kartli
+				}
 			}			
 			num_of_provinces_owned_or_owned_by_subjects_with = {
 				value = 8
