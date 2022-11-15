@@ -101,6 +101,8 @@ country_decisions = {
 			OR = {
 				religion = protestant
 				religion = reformed
+				religion = hussite
+				religion = anglican
 			}
 			owns_core_province = 41			# Königsberg
 			OR = {
@@ -198,7 +200,14 @@ country_decisions = {
 		}
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { num_of_cities = 10 }
+				NOT = { owns_core_province = 41 }
+			}
 		}
+
+		ai_importance = 1000
 	}
 	
 	prussian_nation = {
@@ -239,13 +248,26 @@ country_decisions = {
 			}
 		}
 		allow = {
+			NOT = { exists = PRU }
 			adm_tech = 10
 			is_at_war = no
 			OR = {
-				religion = reformed
 				religion = protestant
+				religion = reformed
+				religion = hussite
+				religion = anglican
+				if = {
+					limit = { has_dlc = "Lions of the North" }
+					custom_trigger_tooltip = {
+						tooltip = teu_kingdom_prussia_path_ct
+						has_country_flag = teu_prussian_path
+					}
+				}
 			}
 			owns_core_province = 41 # Königsberg
+			41 = { 					# Königsberg
+				is_state = yes
+			}
 		}
 		effect = {
 			41 = {

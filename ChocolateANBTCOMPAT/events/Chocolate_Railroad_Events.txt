@@ -56,6 +56,8 @@ country_event = { #Burgundy secures a bishop on liege
 	}
 }
 
+#ADD GELRE ACQUISITION WITH BURGUNDY + REBELS
+
 country_event = { #Fribourg falls under Savoyard influence
 	id = Chocolate_railroad.5
 	title = Chocolate_railroad.5.t
@@ -324,3 +326,10 @@ country_event = { #Move Antwerp COT to Amsterdam
 		}
 	}
 }
+
+#ADD IN EUROPEAN INFLUENCE ON INTERNAL AFFAIRS OF STATES
+
+#KINGDOM OF HORMUZ SEEKS EUROPEAN HELP (PORTUGAL)
+
+#AZTEC WAR - 
+#(Spanish Empire + Indigenous ALLIES )     Confederacy of Tlaxcala ,     Tetzcoco,     Totonacapan,     Huejotzingo ,     Zaachilaa ,    Tarascans (since 1529)

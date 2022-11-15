@@ -141,9 +141,6 @@ tropical = {
 	local_colonial_growth = -10
 	supply_limit_modifier = -0.3
 	local_hostile_attrition = 2
-	#Removed because monsoons
-	#local_hostile_movement_speed = -0.35
-	#local_friendly_movement_speed = -0.35
 	
 	allowed_num_of_buildings = -1
 	local_development_cost = 0.1
@@ -155,27 +152,29 @@ tropical = {
 arctic = {
 	local_colonial_growth = -30
 	supply_limit_modifier = -0.4
-	local_hostile_attrition = 5
+	local_hostile_attrition = 2 #nerfing the insane attrition in these territories
 	
 	allowed_num_of_buildings = -1
-	local_development_cost = 1.0
+	local_development_cost = 0.5
 	local_institution_spread = -0.3
 	
-	local_tax_modifier = -0.8			#BTAddOn new - Arctic didn't really produce that much in tax income.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
-	local_manpower_modifier = -0.8			#BTAddOn new - Arctic didn't really have many people.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
-	trade_goods_size_modifier = 0.5			#BTAddOn new - Arctic have very good natural resources. Whaling, sealing, fishing, mining and more are all much more productive and rich than one might expect, given the weather and small population.
+	#further buffs to these lands
+	local_tax_modifier = -0.4			#BTAddOn new - Arctic didn't really produce that much in tax income.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
+	local_manpower_modifier = -0.4			#BTAddOn new - Arctic didn't really have many people.... plus allows me to justify adding some northern provinces without feeling guilty about making the north OPed
+	trade_goods_size_modifier = 0.25			#BTAddOn new - Arctic have very good natural resources. Whaling, sealing, fishing, mining and more are all much more productive and rich than one might expect, given the weather and small population.
 
 	picture = "climate_arctic"
 }
 
 arid = {
 	local_colonial_growth = -20
-	supply_limit_modifier = -0.6
-	local_hostile_attrition = 5
+	supply_limit_modifier = -0.3 #nerfing the insane attrition in these territories
+	local_hostile_attrition = 2 #nerfing the insane attrition in these territories
 	
+	#further buffs to these lands
 	allowed_num_of_buildings = -1
-	local_development_cost = 0.5
-	local_institution_spread = -0.2
+	local_development_cost = 0.25
+	local_institution_spread = -0.1
 	
 	picture = "climate_arid"
 }
@@ -193,49 +192,51 @@ mild_winter = {
 	local_hostile_attrition = 1
 	local_hostile_movement_speed = -0.10
 	local_friendly_movement_speed = -0.10
-	supply_limit_modifier = -0.2
+	supply_limit_modifier = -0.1
 	
 	picture = "winter_mild"
 }
 
 normal_winter = {
-	local_hostile_attrition = 3
-	local_hostile_movement_speed = -0.30
-	local_friendly_movement_speed = -0.30
-	supply_limit_modifier = -0.5
+	local_hostile_attrition = 2
+	local_hostile_movement_speed = -0.20
+	local_friendly_movement_speed = -0.20
+	supply_limit_modifier = -0.25
+	migration_cost = 0.1
 	
 	picture = "winter_normal"
 }
 
 severe_winter = {
-	local_hostile_attrition = 5
-	local_hostile_movement_speed = -0.50
-	local_friendly_movement_speed = -0.50
-	supply_limit_modifier = -0.8
+	local_hostile_attrition = 3
+	local_hostile_movement_speed = -0.30
+	local_friendly_movement_speed = -0.30
+	supply_limit_modifier = -0.4
+	migration_cost = 0.2
 	
 	picture = "winter_severe"
 }
 
 mild_monsoon = {
-	local_hostile_attrition = 1
-	local_hostile_movement_speed = -0.35
-	local_friendly_movement_speed = -0.35
+	local_hostile_attrition = 0.5
+	local_hostile_movement_speed = -0.20
+	local_friendly_movement_speed = -0.20
 
 	picture = "monsoon_mild"
 }
 
 normal_monsoon = {
-	local_hostile_attrition = 2
-	local_hostile_movement_speed = -0.50
-	local_friendly_movement_speed = -0.50
+	local_hostile_attrition = 1
+	local_hostile_movement_speed = -0.30
+	local_friendly_movement_speed = -0.30
 
 	picture = "monsoon_normal"
 }
 
 severe_monsoon = {
-	local_hostile_attrition = 3
-	local_hostile_movement_speed = -0.65
-	local_friendly_movement_speed = -0.65
+	local_hostile_attrition = 2
+	local_hostile_movement_speed = -0.50
+	local_friendly_movement_speed = -0.50
 
 	picture = "monsoon_severe"
 }
@@ -243,7 +244,8 @@ severe_monsoon = {
 blockaded = {
 	regiment_recruit_speed = 0.2
 	ship_recruit_speed = 0.2
-	local_monthly_devastation = 0.1
+	local_monthly_devastation = 0.25
+	province_trade_power_modifier = -0.5
 }
 
 no_adjacent_controlled = {
@@ -274,7 +276,7 @@ manpower = {
 }
 
 # Caps at 600
-horde_development = {
+horde_development = { #PETE: BT addition ,not sure if im keeping
 	horde_unity = -3
 }
 
@@ -284,17 +286,20 @@ province_razed = {
 
 development = {
 	allowed_num_of_buildings = 0.075			#Original vanilla 0.1, increased to 0.2 in Terrain Addon, then halfed to 0.1 again with dev doubling
-	supply_limit_modifier = 0.1			#BTAddOn changed from 0.02 in vanilla and 0.05 in Terrain addon and also lowering bonus in tech. This makes local development the primary factor in supply limit.
+	supply_limit_modifier = 0.075			#BTAddOn changed from 0.02 in vanilla and 0.05 in Terrain addon and also lowering bonus in tech. This makes local development the primary factor in supply limit.
 	local_missionary_strength = -0.001
 	land_forcelimit	= 0.05			# special case, affected by autonomy
 	naval_forcelimit = 0.05			# special case, affected by autonomy & set to 0 by code if not port
 	local_sailors = 30			# special case, affected by autonomy & set to 0 by code if not port
 	province_trade_power_value = 0.1
-	local_amount_of_banners = 0.05
+	local_amount_of_banners = 0.033
+	local_amount_of_cawa = 0.0625
+	local_amount_of_carolean = 0.05
+	local_amount_of_hussars = 0.005
 }
 
 development_scaled = {
-	local_development_cost = 0.01			#BTAddOn changed from 0.03. Dev doubling accounted for.
+	local_development_cost = 0.015			#BTAddOn changed from 0.03. Dev doubling accounted for.
 }
 
 capital_city = {
@@ -571,6 +576,7 @@ left_trade_company = {
 
 scorched_earth = {
 	local_hostile_movement_speed = -0.30			#BTAddOn changed from -0.5 - that is far too much, and I don't like the way it stacks with my terrain changes
+	local_monthly_devastation = 0.25
 }
 
 ##########################################################################
@@ -600,7 +606,7 @@ base_values = {
 	horde_unity = -2
 	devotion = -0.5
 	meritocracy = -2
-	governing_capacity = 1000 #nerfing this a little
+	governing_capacity = 800 #nerfing this a little
 	num_accepted_cultures = 2
 	monthly_splendor = 1
 	artillery_levels_available_vs_fort = 5
@@ -609,6 +615,7 @@ base_values = {
 	monthly_heir_claim_increase = 0.208
 	tolerance_of_heretics_capacity = 3
 	tolerance_of_heathens_capacity = 3
+	diplomatic_annexation_cost = -0.2 #DEV DOUBLING BUFF TO REDUCE INSANE AMOUNT OF ANNEX COST  - note every .1 seems to add 100% extra speed
 
 }
 

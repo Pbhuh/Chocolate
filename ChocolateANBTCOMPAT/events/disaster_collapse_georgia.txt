@@ -13,6 +13,10 @@ country_event = {
 	option = { #Historical - Brother in Kakheti inherits the Georgian Throne. 
 		name = "partition_georgia.1.a" 
 		ai_chance = { factor = 75 }
+		add_country_modifier = {
+			name = Georgia_independance_mod
+			duration = 6300
+		}
 		set_country_flag = georgia_succession_KAK
 		switch_tag = KAK
 		add_prestige = 25
@@ -20,6 +24,10 @@ country_event = {
 	option = { #Lets player choose Imereti as a tag instead.
 		name = "partition_georgia.1.b" 
 		ai_chance = { factor = 25 }
+		add_country_modifier = {
+			name = Georgia_independance_mod
+			duration = 6300
+		}
 		set_country_flag = georgia_succession_IME
 		switch_tag = IME
 		add_prestige = 25
@@ -74,12 +82,12 @@ country_event = {
 			break_union = IME
 			break_union = KAK
 			SME = { grant_independence = yes }
-			MGL = { grant_independence = yes }
-			SVT = { grant_independence = yes }
-			AKZ = { grant_independence = yes }
-			GUR = { grant_independence = yes }
+			#MGL = { grant_independence = yes }
+			#SVT = { grant_independence = yes }
+			#AKZ = { grant_independence = yes }
+			#GUR = { grant_independence = yes }
 			change_tag = KRT
-			KAK = { 
+			KAK = {
 				create_union = KRT 
 				define_ruler = {
 					name = "Giorgi VIII"
@@ -88,8 +96,11 @@ country_event = {
 					dip = 1
 					mil = 3
 					age = 29
-					fixed = yes
+					#fixed = yes
 					claim = 75
+					max_random_adm = 0
+					max_random_dip = 0
+					max_random_mil = 0
 				}
 				capital_scope = {
 					KAK = {
@@ -99,9 +110,9 @@ country_event = {
 						cavalry = PREV
 					}
 				}
+				add_rival = IME
 			}
 			KRT = {
-				add_country_modifier = { name = IR_loyal_union duration = 3650 hidden = yes }
 				remove_country_modifier = IR_vakhtang_infertility
 			}
 			IME = {
@@ -112,27 +123,30 @@ country_event = {
 					dip = 1
 					mil = 3
 					age = 33
-					fixed = yes
+					#fixed = yes					
+					max_random_adm = 0
+					max_random_dip = 0
+					max_random_mil = 0
 					claim = 75
 				}
-				if = { limit = { MGL = { exists = yes } }
-					create_subject = {
-						subject_type = fief
-						subject = MGL
-					}
-					create_subject = {
-						subject_type = fief
-						subject = SVT
-					}
-					create_subject = {
-						subject_type = fief
-						subject = AKZ
-					}
-					create_subject = {
-						subject_type = fief
-						subject = GUR
-					}
-				}
+				#if = { limit = { MGL = { exists = yes } }
+				#	create_subject = {
+				#		subject_type = fief
+				#		subject = MGL
+				#	}
+				#	create_subject = {
+				#		subject_type = fief
+				#		subject = SVT
+				#	}
+				#	create_subject = {
+				#		subject_type = fief
+				#		subject = AKZ
+				#	}
+				#	create_subject = {
+				#		subject_type = fief
+				#		subject = GUR
+				#	}
+				#}
 				country_event = {
 					id = partition_georgia.3
 					days = 60
@@ -146,6 +160,15 @@ country_event = {
 						cavalry = PREV
 					}
 				}
+				#add_casus_belli = {
+				#	target = KRT
+				#	type = cb_restore_personal_union_georgia
+				#	months = 120
+				#}
+				423 = { add_core = IME }
+				4301 = { add_core = IME }
+				5720 = { add_core = IME } 
+				add_rival = KAK
 			}
 		#}
 	}
@@ -169,50 +192,89 @@ country_event = {
 	
 	option = { #Negotiate
 		name = "partition_georgia.3.a"
-		if = { limit = { MGL = { exists = yes } }
-			add_treasury = -100 #Needs something better
-		}
-		else = {
-			release = MGL
-			release = GUR
-			release = SVT
-			release = AKZ
-			create_subject = {
-				subject_type = fief
-				subject = MGL
-			}
-			create_subject = {
-				subject_type = fief
-				subject = GUR
-			}
-			create_subject = {
-				subject_type = fief
-				subject = SVT
-			}
-			create_subject = {
-				subject_type = fief
-				subject = AKZ
-			}
-		}
+		#if = { limit = { MGL = { exists = yes } }
+		add_treasury = -100 #Needs something better
+		1856 = { set_local_autonomy = 25 }
+		2196 = { set_local_autonomy = 25 }
+		5722 = { set_local_autonomy = 25 }
+		#}
+		#else = {
+			#release = MGL
+			#release = GUR
+			#release = SVT
+			#release = AKZ
+			#create_subject = {
+			#	subject_type = fief
+			#	subject = MGL
+			#}
+			#create_subject = {
+			#	subject_type = fief
+			#	subject = GUR
+			#}
+			#create_subject = {
+			#	subject_type = fief
+			#	subject = SVT
+			#}
+			#create_subject = {
+			#	subject_type = fief
+			#	subject = AKZ
+			#}
+		#}
 	}
 	
 	option = { #Refuse
 		name = "partition_georgia.3.b" 
-		if = { limit = { MGL = { exists = yes } }
-			add_country_modifier = { name = IR_disloyal_fiefs duration = -1 }	
-		}
-		else = {
+		#if = { limit = { MGL = { exists = yes } }
+		#	add_country_modifier = { name = IR_disloyal_fiefs duration = -1 }	
+		#}
+		#else = {
 		#	every_province = {
 		#		limit = { imereti_vassal_prov = yes }
 		#		set_local_autonomy = 50
 		#	}
-		462 = { set_local_autonomy = 50 }
-		1856 = { set_local_autonomy = 50 }
-		2196 = { set_local_autonomy = 50 }
-		10964 = { set_local_autonomy = 50 }
-		10986 = { set_local_autonomy = 50 }
-		11008 = { set_local_autonomy = 50 }
-		11011 = { set_local_autonomy = 50 }
-		}
+		1856 = { set_local_autonomy = 25 add_unrest = 10 }
+		2196 = { set_local_autonomy = 25 add_unrest = 10 }
+		5722 = { set_local_autonomy = 25 add_unrest = 10 }
+		#462 = { set_local_autonomy = 50 }
+		#
+		#}
+	}
+}
+
+
+country_event = { #force the death of ruler
+	id = partition_georgia.4
+	title = "partition_georgia.4.t"
+	desc = "partition_georgia.4.d"
+	picture = COURT_eventPicture
+
+	#major = yes
+	fire_only_once = yes
+	hidden = yes
+	
+	trigger = {
+		tag = GEO
+		has_ruler = "Vakhtang IV"
+	}
+	
+	mean_time_to_happen = {
+		months = 36 #roughly 3 years
+		#modifier = {
+		#	factor = 0.8
+		#	NOT = {
+		#		legitimacy = 80
+		#	}
+		#}
+	}
+	
+	immediate = {
+		kill_ruler = yes
+	}
+	
+	option = { #Negotiate
+		name = "partition_georgia.4.a"
+		#ai_chance = {
+		#	factor = 1
+		#}
 	}
 }

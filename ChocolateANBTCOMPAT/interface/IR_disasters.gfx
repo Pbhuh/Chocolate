@@ -6,6 +6,12 @@ spriteTypes = {
 		loadType = "INGAME"
 	}
 	spriteType = {
+		name = "GFX_disaster_partition_hungary"
+		texturefile = "gfx//interface//disasters//counts_feud.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+	spriteType = {
 		name = "GFX_disaster_dutch_center_of_trade"
 		texturefile = "gfx//interface//disasters//counts_feud.dds"
 		noOfFrames = 3

@@ -59,3 +59,17 @@ CHO_swiss_chocolate = {
 	local_unrest = -10
 	trade_goods_size_modifier = 0.25
 }
+
+#Other stuff
+25yMARCHLimit  = {
+}
+
+#IR & GEORGIA
+
+IR_vakhtang_infertility = {
+	heir_chance = -1.0
+}
+
+Georgia_independance_mod = {
+	liberty_desire = -50
+}

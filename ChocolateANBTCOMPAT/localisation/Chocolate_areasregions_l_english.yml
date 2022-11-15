@@ -163,6 +163,14 @@
  
  #Colonial Regions
  colonial_south_africa:0 "Colonial South Africa"
+ COLONIAL_SOUTH_AFRICA_Root_Culture_GetName_South_Africa:0 "[Root.GetAdjective] South Africa"
+ COLONIAL_SOUTH_AFRICA_Root_Culture_GetName_South_Africa_ADJ:0 "[Root.GetAdjective] South African"
+ COLONIAL_SOUTH_AFRICA_Natal: "Natalia"
+ COLONIAL_SOUTH_AFRICA_Cape_Colony: "Cape Colony"
+ COLONIAL_SOUTH_AFRICA_Kaapkolonie: "Kaapkolonie"
+ COLONIAL_SOUTH_AFRICA_Natal_ADJ: "Natalian"
+ COLONIAL_SOUTH_AFRICA_Cape_Colony_ADJ: "Cape"
+ COLONIAL_SOUTH_AFRICA_Kaapkolonie_ADJ: "Kaapse"
  
  #Trade companies
  #trade_company_transorangia:0 "Transorangia Charter" 

@@ -1,0 +1,30 @@
+#Georgia
+
+#Atabegs of Samtskhe under Georgia
+#alliance = {
+#	first = GEO
+#	second = SME
+#	start_date = 1444.1.1
+#	end_date = 1446.12.1
+#}
+
+vassal = {
+	first = GEO
+	second = SME
+	start_date = 1444.1.1
+	end_date = 1446.12.1
+}
+
+union = {
+	first = GEO
+	second = IME
+	start_date = 1444.1.1
+	end_date = 1446.12.1
+}
+
+union = {
+	first = GEO
+	second = KAK
+	start_date = 1444.1.1
+	end_date = 1446.12.1
+}

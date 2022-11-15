@@ -157,4 +157,57 @@ country_decisions = {
 		}
 		ai_importance = 400 #
 	}
+	
+	reform_brunswick_tag = {
+		major = yes
+		potential = {
+			normal_or_historical_nations = yes
+			was_never_end_game_tag_trigger = yes
+			NOT = { exists = BRU }
+			OR = {
+				capital_scope = {
+					province_id = 57
+				}
+				tag = CLB
+				tag = WLF
+				tag = LUN
+			}
+			is_colonial_nation = no
+		}
+		provinces_to_highlight = {
+			OR = {
+				province_id = 57 #Brunswick
+				province_id = 1758	# Hannover
+				province_id = 4773	# Gottingen
+			}
+			NOT = { owned_by = ROOT }
+		}
+		allow = {
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			is_at_war = no
+			owns_core_province = 57	# Brunswick
+			owns_core_province = 1758	# Hannover
+			owns_core_province = 4773	# Gottingen
+			57 = {					# Brunswick
+				is_state = yes
+			}
+		}
+		effect = {
+			change_tag = BRU
+			restore_country_name_effect = yes
+			set_country_flag = formed_brunswick_flag
+			add_prestige = 10
+			swap_non_generic_missions = yes
+			if = {
+				limit = {
+					is_playing_custom_nation = no
+				}
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+		}
+		ai_will_do = {
+			factor = 100
+		}
+	}
 }
