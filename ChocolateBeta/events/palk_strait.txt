@@ -59,6 +59,8 @@ country_event = {
 		custom_tooltip = new_strait.2_tooltip
 	} 
 } 
+#POTENTIAL CRASH
+
 
 #Spawn event later
 country_event = { 
