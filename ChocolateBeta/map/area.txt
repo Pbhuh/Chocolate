@@ -288,9 +288,9 @@ bahama_channel_area = {
 #	169 170 171 172 4384
 #}
 
-normandy_area = { #4
-	167 168 1879 4385
-}
+#normandy_area = { #4
+#	167 168 1879 4385
+#}
 
 provence_area = { #3
 	201 202 2991 4696
@@ -312,14 +312,14 @@ languedoc_area = { #5
 	200 2753 4391 4695 196
 }
 
-bourgogne_area = { #3
-	color = { 144 0 32 }
-	192 193 4764
-}
+#bourgogne_area = { #3
+#	color = { 144 0 32 }
+#	192 193 4764
+#}
 
-west_burgundy_area = { #3
-	191 1877 4392
-}
+#west_burgundy_area = { #3
+#	191 1877 4392
+#}
 
 massif_central_area = { #3
 	color = { 26 26 217 }
@@ -338,22 +338,22 @@ massif_central_area = { #3
 #	87 88 89 1743
 #}
 
-ile_de_france_area = { #4
-	182 183 185 4388
-}
+#ile_de_france_area = { #4
+#	182 183 185 4388
+#}
 
-champagne_area = { #3
-	181 186 4390
-}
+#champagne_area = { #3
+#	181 186 4390
+#}
 
 loire_area = { #5
 	color = { 231 143 5 }
 	177 178 4389
 }
 
-orleans_area = {
-	184 179 4776
-}
+#orleans_area = {
+#	184 179 4776
+#}
 
 ########################################
 # Low Countries				 		   #
@@ -408,10 +408,10 @@ upper_andalucia_area = { #4
 	222 223 226 4546
 }
 
-castille_area = { #5
-	color = { 58 58 207 }
-	215 217 2755 4551 4789
-}
+#castille_area = { #5
+#	color = { 58 58 207 }
+#	215 217 2755 4551 4789
+#}
 
 toledo_area = { #5
 	219 221 2751 2754 4547
@@ -429,9 +429,9 @@ baleares_area = {
 	333 4559 4560
 }
 
-basque_country = { #3
-	209 210 2989
-}
+#basque_country = { #3
+#	209 210 2989
+#}
 
 leon_area = { #3
 	color = { 243 235 28 }
@@ -1056,9 +1056,9 @@ macedonia_area = { #5 (Macedonia)
 	148 1853 3001 4702 4780
 }
 
-morea_area = { #4 Central Greece & Crete
-	145 146 163 1773 4701
-}
+#morea_area = { #4 Central Greece & Crete
+#	145 146 163 1773 4701
+#}
 
 northern_greece_area = { #3 #Northern Greece
 	142 144 147 4699 4698
@@ -1138,21 +1138,21 @@ east_adriatic_coast_area = { #3
 # Caucasia 							   #
 ########################################
 
-imereti_area = { #3
-	422 462 1856
-}
-
-samtskhe_area = { #3
-	2196 2204 4303
-}
-
-kartli_kakheti_area = { #3
-	423 2203 4301
-}
-
-armenia_area = { #5
-	420 419 2202 2205 4302
-}
+#imereti_area = { #3
+#	422 462 1856
+#}
+#
+#samtskhe_area = { #3
+#	2196 2204 4303
+#}
+#
+#kartli_kakheti_area = { #3
+#	423 2203 4301
+#}
+#
+#armenia_area = { #5
+#	420 419 2202 2205 4302
+#}
 
 shirvan_area = { #5 #Northern Azerbaijan
 	color = { 225 231 53 }
@@ -1176,9 +1176,9 @@ rum_area = { #5
 	329 1846 2300 4314 4315
 }
 
-erzurum_area = { #3	Erzurum and Trebizond
-	330 331 2305
-}
+#erzurum_area = { #3	Erzurum and Trebizond
+#	330 331 2305 5721
+#}
 
 hudavendigar_area = { #3
 	316 317 2296
@@ -1199,9 +1199,9 @@ ankara_area = { #3
 	326 4312 4313
 }
 
-aegean_archipelago_area = { #4
-	164 320 2348 3003 4700
-}
+#aegean_archipelago_area = { #4
+#	164 320 2348 3003 4700
+#}
 
 kastamonu_area = { #4
 	325 328 2299 2304
@@ -1211,10 +1211,10 @@ karaman_area = { #4
 	323 324 2301 4307
 }
 
-cukurova_area = { #3
-	color = { 50 177 200 }
-	321 327 2302
-}
+#cukurova_area = { #3
+#	color = { 50 177 200 }
+#	321 327 2302
+#}
 
 aleppo_area = { #4
 	377 1849 2313 4298
@@ -4226,6 +4226,47 @@ mainz_area = {
 	78 4718 5515
 }
 
+#Greece/ERE
+
+morea_area = { #4 Central Greece
+	145 146 1773 4701
+}
+
+crete_area = { #crete + dodecanese
+	163 320 5703
+}
+
+aegean_archipelago_area = { #4
+	164 2348 3003 4700
+}
+
+cukurova_area = { #3 + cyprus
+	color = { 50 177 200 }
+	321 327 2302 5702
+}
+
+#Caucasus
+
+erzurum_area = { #3	Erzurum and Trebizond
+	330 331 2305 5721
+}
+
+imereti_area = { #3
+	422 462 1856 5722
+}
+
+samtskhe_area = { #3
+	2196 2204 4303 5724
+}
+
+kartli_kakheti_area = { #3
+	423 2203 4301 5723 5720
+}
+
+armenia_area = { #5
+	420 419 2202 2205 4302
+}
+
 #############################
 
 unused_area = { 
@@ -4242,115 +4283,9 @@ great_moluccas_area = {
 
 khorasan_area = {
 }
+#The areas below are used within other scripts and should be not deleted
 
-libyan_desert_area = {
-	 
-}
-
-gharbia_area = {
-}
-
-sharqiya_area = {
-}
-
-central_egypt_area = {
-}
-
-upper_egypt_area = {
-}
-
-eastern_mediterrenean_islands_area = {
-}
-
-western_aegean_area = {
-}
-
-odishi_area = {
-}
-
-georgia_area = {
-}
-
-rakka_area = {
-}
-
-south_kurdistan_area = {
-}
-
-east_china_sea_islands_area = {
-
-}
-
-east_african_islands_area = {
-	 
-}
-
-arabian_sea_islands_area = {
-	 
-}
-
-east_altishahr_area = {
-
-}
-
-amnok_area = {
-
-}
-
-north_korea_area = {
-
-}
-
-hejaz_area = {
-
-}
-
-sarat_area = {
-	
-}
-
-ad_dahna_area = {
-}
-
-najd_area = {
-
-}
-
-northern_england_area = {
-}
-
-mercia_area = { 
-}
-
-eastern_ireland_area = {
-}
-
-western_ireland_area = {
-}
-
-
-seine_area = {
-}
-
-coromandel_area = {
-}
-
-carnatic_area = {
-
-}
-
-kerala_area = {
-
-}
-maharashtra_area = {
-
-}
-gujarat_area = { }
-
-central_doab_area = {
-}
-
-nepalese_area = { }
+#pomerelia_area = { }
 
 sonora_y_sinaloa_area  = { }
 
@@ -4362,6 +4297,5 @@ indonesian_islands_area = {  }
 
 iceland_area = { }
 
-ceram_area = { }
-
 south_laos_area = { }
+

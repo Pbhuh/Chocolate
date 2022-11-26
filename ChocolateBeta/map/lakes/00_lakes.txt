@@ -36,5 +36,37 @@ lake = {
 #Greek Lakes
 lake = {
 	triangle_strip = { 3126 1344 3130 1344 3127 1340 3129 1340 3132 1342 3135 1340 3132 1337}
-	height = 24 
+	height = 24
 }
+
+#Opplanda Lakes
+lake = {
+	triangle_strip = { 2980 1777 2981 1799 2998 1778 2990 1819 2997 1812 }
+	height = 22
+}
+
+#Akershus Lakes
+lake = {
+	triangle_strip = { 2968 1738 2960 1753 2974 1742 2971 1762 2990 1740 2992 1748 }
+	height = 21
+}
+
+#Jämtland Lakes 2
+lake = {
+	triangle_strip = { 2997 1827 2999 1811 3018 1819 3001 1830 3011 1835 }
+	height = 21
+}
+
+#UGH
+
+#Jämtland Lakes
+#lake = {
+#	triangle_strip = { 3036 1797 3043 1814 3020 1826 3015 1810 }
+#	height = 26
+#}
+#
+##Trondelag Lakes
+#lake = {
+#	triangle_strip = { 3017 1834 3034 1841 3031 1859 3009 1857 }
+#	height = 25
+#}
