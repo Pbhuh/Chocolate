@@ -48,7 +48,7 @@ lake = {
 #Akershus Lakes
 lake = {
 	triangle_strip = { 2968 1738 2960 1753 2974 1742 2971 1762 2990 1740 2992 1748 }
-	height = 21
+	height = 20
 }
 
 #Jämtland Lakes 2
