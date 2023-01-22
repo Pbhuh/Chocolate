@@ -98,7 +98,7 @@
  PROV5594:0 "Svencionys"
  PROV5595:0 "Ashmyany"
  PROV5596:0 "Pernau"
- #PROV5597:0 "Wiek"
+ PROV5597:0 "Kiskunság"
  #PROV5598:0 "Doblen"
  #PROV5599:0 "Wesenberg"
  
@@ -293,6 +293,7 @@
  PROV_ADJ5594:0 "Svencionys"
  PROV_ADJ5595:0 "Ashmyany"
  PROV_ADJ5596:0 "Pernau"
+ PROV_ADJ5597:0 "Kiskunság"
  
  PROV_ADJ5626:0 "Limerick"
  PROV_ADJ5627:0 "Waterford"

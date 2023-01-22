@@ -4001,7 +4001,7 @@ croatia_area = { #4
 }
 
 alfold_area = { #4
-	153 155 4125 4126
+	153 155 4125 4126 5597
 }
 
 transdanubia_area = { #5
