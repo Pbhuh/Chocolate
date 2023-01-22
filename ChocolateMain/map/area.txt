@@ -1060,21 +1060,21 @@ macedonia_area = { #5 (Macedonia)
 #	145 146 163 1773 4701
 #}
 
-northern_greece_area = { #3 #Northern Greece
-	142 144 147 4699 4698
-}
-
-thrace_area = { #5
-	149 151 1764 4779 4705
-}
-
-bulgaria_area = { #5
-	150 1765 2746 2750 4703
-}
-
-silistria_area = {
-	4704 4706 159
-}
+#northern_greece_area = { #3 #Northern Greece
+#	142 144 147 4699 4698
+#}
+#
+#thrace_area = { #5
+#	149 151 1764 4779 4705
+#}
+#
+#bulgaria_area = { #5
+#	150 1765 2746 2750 4703
+#}
+#
+#silistria_area = {
+#	4704 4706 159
+#}
 
 #wallachia_area = { #5
 #	160 161 2998 4531 4532
@@ -1180,9 +1180,9 @@ rum_area = { #5
 #	330 331 2305 5721
 #}
 
-hudavendigar_area = { #3
-	316 317 2296
-}
+#hudavendigar_area = { #3
+#	316 317 2296 
+#}
 
 germiyan_area = { #4
 	color = { 234 145 65 }
@@ -4232,6 +4232,22 @@ morea_area = { #4 Central Greece
 	145 146 1773 4701
 }
 
+northern_greece_area = { #3 #Northern Greece
+	142 144 147 4699 4698 5728
+}
+
+thrace_area = { #5
+	149 151 1764 4779 4705
+}
+
+bulgaria_area = { #5
+	150 1765 2746 2750 4703
+}
+
+silistria_area = {
+	4704 4706 159 5727
+}
+
 crete_area = { #crete + dodecanese
 	163 320 5703
 }
@@ -4244,6 +4260,11 @@ cukurova_area = { #3 + cyprus
 	color = { 50 177 200 }
 	321 327 2302 5702
 }
+
+hudavendigar_area = { #3
+	316 317 2296 5725 5726
+}
+
 
 #Caucasus
 
@@ -4270,7 +4291,7 @@ armenia_area = { #5
 #############################
 
 unused_area = { 
-	5597 5598 5599
+	5598 5599
 }
 
 #############################

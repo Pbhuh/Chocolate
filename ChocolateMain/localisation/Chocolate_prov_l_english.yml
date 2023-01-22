@@ -186,6 +186,10 @@
  PROV5722:0 "Svaneti"
  PROV5723:0 "Hereti"
  PROV5724:0 "Kars"
+ PROV5725:0 "Karasi"
+ PROV5726:0 "Skoutarion"
+ PROV5727:0 "Varna"
+ PROV5728:0 "Zetounion"
  
  PROV5600:0 "Gulf of Danzig"
  PROV5601:0 "Great Sand Sea"
@@ -377,3 +381,7 @@
  PROV_ADJ5722:0 "Svanetian"
  PROV_ADJ5723:0 "Heretian"
  PROV_ADJ5724:0 "Karsian"
+ PROV_ADJ5725:0 "Karasian"
+ PROV_ADJ5726:0 "Skoutarian"
+ PROV_ADJ5727:0 "Varnan"
+ PROV_ADJ5728:0 "Zetounian"

@@ -9,7 +9,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 14;1983;sea;1258;2975;1618;2978;1619;Fyn-Lolland
 5522;1983;sea;1258;2983;1619;2986;1626;Sjaelland-Lolland
 123;124;sea;1307;3050;1286;3045;1284;Calabria-Messina
-151;316;sea;1320;3261;1343;3258;1344;Thrace-Bithynia
+151;5726;sea;1320;3261;1343;3258;1344;Constantinople-Scutari #Thrace-Bithynia
 911;945;sea;1662;1479;1656;1478;1650;Menominee-Michigan
 1;1930;sea;1928;3099;1736;3111;1740;Stockholm-Åland
 1930;27;sea;1253;3131;1745;3140;1750;Åland-Finland

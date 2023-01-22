@@ -36,11 +36,11 @@ country_decisions = {
 		}
 		provinces_to_highlight = {
 			OR = {
-				owns_core_province = 422	# Imereti
-				owns_core_province = 423	# Tblisi
-				owns_core_province = 2203	# Kahketi
-				owns_core_province = 2204	# Lomsia
-				owns_core_province = 4301	# Kartli
+				province_id = 422	# Imereti
+				province_id = 423	# Tblisi
+				province_id = 2203	# Kahketi
+				province_id = 2204	# Lomsia
+				province_id = 4301	# Kartli
 				culture = georgian
 			}
 			OR = {
@@ -55,12 +55,14 @@ country_decisions = {
 			is_nomad = no
 			num_of_provinces_owned_or_owned_by_subjects_with = {
 				value = 4
-				owns_core_province = 422	# Imereti
-				owns_core_province = 423	# Tblisi
-				owns_core_province = 2203	# Kahketi
-				owns_core_province = 2204	# Lomsia
-				owns_core_province = 4301	# Kartli
-			}			
+				OR = {
+					province_id = 422	# Imereti
+					province_id = 423	# Tblisi
+					province_id = 2203	# Kahketi
+					province_id = 2204	# Lomsia
+					province_id = 4301	# Kartli
+				}
+			}
 			num_of_provinces_owned_or_owned_by_subjects_with = {
 				value = 8
 				culture = georgian
