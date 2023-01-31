@@ -1,4 +1,5 @@
 #1764 - Burgas
+#kirk kelise, look into what the purpose of this province is, bulgarian or thrace.
 
 owner = TUR
 controller = TUR

@@ -45,3 +45,4 @@ discovered_by = nomad_group
 1699.1.26 = { owner = VEN add_core = VEN } # Annexed by the Venetian republic
 1718.1.1 = { owner = TUR controller = TUR remove_core = VEN }
 1750.1.1 = { add_core = GRE }
+#1822.1.1 = { owner = GRE controller = GRE } #Proclamation of Greek Independance

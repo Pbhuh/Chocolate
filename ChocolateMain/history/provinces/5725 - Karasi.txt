@@ -4,15 +4,15 @@ owner = TUR
 controller = TUR
 culture = turkish
 religion = sunni
-capital = "Karasi" #? Look up later
+capital = "Balikesir"
 trade_goods = naval_supplies
 hre = no
-base_tax = 5
-base_production = 5
-base_manpower = 3
+base_tax = 4
+base_production = 4
+base_manpower = 2
 is_city = yes
 add_core = TUR
-
+#add karasi tag
 
 
 discovered_by = western

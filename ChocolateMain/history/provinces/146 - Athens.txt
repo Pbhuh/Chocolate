@@ -36,3 +36,4 @@ center_of_trade = 2
 1750.1.1 = {
 	add_core = GRE 
 }
+#1822.1.1 = { owner = GRE controller = GRE } #Proclamation of Greek Independance
