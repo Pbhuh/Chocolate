@@ -1,0 +1,15 @@
+#British Shizzle
+
+guarantee = {
+	first = ENG
+	second = KID
+	start_date = 1444.1.1
+	end_date = 1500.1.1
+}
+
+vassal = {
+	first = TYR
+	second = CLR
+	start_date = 1444.1.1
+	end_date = 1500.1.1
+}

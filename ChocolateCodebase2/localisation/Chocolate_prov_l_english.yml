@@ -200,6 +200,15 @@
  PROV5606:0 "Eastern Carpathian"
  PROV5607:0 "Western Caucasus"
  
+ PROV_ADJ5600:0 "Gulf of Danzig"
+ PROV_ADJ5601:0 "Great Sand Sea"
+ PROV_ADJ5602:0 "Western Desert"
+ PROV_ADJ5603:0 "Western Carpathian"
+ PROV_ADJ5604:0 "Southern Carpathian"
+ PROV_ADJ5605:0 "Western Carpathian"
+ PROV_ADJ5606:0 "Eastern Carpathian"
+ PROV_ADJ5607:0 "Western Caucasus"
+ 
  PROV_ADJ5500:0 "Drenthian" 
  PROV_ADJ5501:0 "Tecklenburgish" 
  PROV_ADJ5502:0 "Limburgian" 

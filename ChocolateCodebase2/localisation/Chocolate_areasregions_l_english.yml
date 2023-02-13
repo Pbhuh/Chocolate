@@ -1,0 +1,96 @@
+﻿l_english:
+
+ #NEW
+ three_leagues_area:0 "Three Leagues"
+ three_leagues_area_name:0 "Three Leagues"
+ three_leagues_area_adj:0 "Graubünder"
+ 
+ gelre_area:0 "Gelre"
+ gelre_area_name:0 "Gelre"
+ gelre_area_adj:0 "Gelderian"
+ 
+ baltic_isles_area:0 "Baltic Isles"
+ baltic_isles_area_name:0 "Baltic Isles"
+ baltic_isles_area_adj:0 "Baltic Islander"
+ 
+ douro_area:0 "Douro"
+ douro_area_name:0 "Douro"
+ douro_area_adj:0 "Douroan"
+ 
+ lisbon_area:0 "Lisbon"
+ lisbon_area_name:0 "Lisbon"
+ lisbon_area_adj:0 "Lisboan"
+ 
+ upper_silesia_area:0 "Upper Silesia"
+ upper_silesia_area_name:0 "Upper Silesia"
+ upper_silesia_area_adj:0 "Upper Silesian"
+ 
+ angria_area:0 "Angria" 
+ angria_area_name:0 "Angria" 
+ angria_area_adj:0 "Angrian"
+ 
+ partium_area:0 "Partium" 
+ partium_area_name:0 "Partium" 
+ partium_area_adj:0 "Partiumian"
+
+ southern_bohemia_area:0 "Southern Bohemia" 
+ southern_bohemia_area_name:0 "Southern Bohemia" 
+ southern_bohemia_area_adj:0 "Southern Bohemian"  
+ 
+ subcarpathia_area:0 "Subcarpathia"
+ subcarpathia_area_name:0 "Subcarpathia"
+ subcarpathia_area_adj:0 "Subcarpathian"
+ 
+ oltenia_area:0 "Oltenia"
+ oltenia_area_name:0 "Oltenia"
+ oltenia_area_adj:0 "Oltenian"
+ 
+ bessarabia_area:0 "Bessarabia"
+ bessarabia_area_name:0 "Bessarabia"
+ bessarabia_area_adj:0 "Bessarabian"
+ 
+ herzegovina_area:0 "Herzegovina"
+ herzegovina_area_name:0 "Herzegovina"
+ herzegovina_area_adj:0 "Herzegovinan"
+ 
+ sudovia_area:0 "Sudovia"
+ sudovia_area_name:0 "Sudovia"
+ sudovia_area_adj:0 "Sudovian"
+ 
+ dzukija_area:0 "Dainava"
+ dzukija_area_name:0 "Dainava"
+ dzukija_area_adj:0 "Dainavan"
+ 
+ latgallia_area:0 "Latgalia"
+ latgallia_area_name:0 "Latgalia"
+ latgallia_area_adj:0 "Latgalian"
+ 
+ kustenland_area:0 "Kustenland"
+ kustenland_area_name:0 "Kustenland"
+ kustenland_area_adj:0 "Kustenlander"
+ 
+ #######
+ #Trade Nodes, Colonial Regions and things
+ 
+ 
+ #Trade Nodes
+ transorangia:0 "Transorangia"
+ 
+ #Colonial Regions
+ colonial_south_africa:0 "Colonial South Africa"
+ COLONIAL_SOUTH_AFRICA_Root_Culture_GetName_South_Africa:0 "[Root.GetAdjective] South Africa"
+ COLONIAL_SOUTH_AFRICA_Root_Culture_GetName_South_Africa_ADJ:0 "[Root.GetAdjective] South African"
+ COLONIAL_SOUTH_AFRICA_Natal:0 "Natalia"
+ COLONIAL_SOUTH_AFRICA_Cape_Colony:0 "Cape Colony"
+ COLONIAL_SOUTH_AFRICA_Kaapkolonie:0 "Kaapkolonie"
+ COLONIAL_SOUTH_AFRICA_Natal_ADJ:0 "Natalian"
+ COLONIAL_SOUTH_AFRICA_Cape_Colony_ADJ:0 "Cape"
+ COLONIAL_SOUTH_AFRICA_Kaapkolonie_ADJ:0 "Kaapse"
+ 
+ #Trade companies
+ #trade_company_transorangia:0 "Transorangia Charter" 
+ 
+ 
+ ####
+ 
+ unused_area:0 "unused"

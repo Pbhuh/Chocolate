@@ -1,0 +1,14 @@
+government = republic
+add_government_reform = colonial_government
+mercantilism = 25
+technology_group = western
+primary_culture = english
+religion = reformed
+capital = 2561 #Plymouth
+
+1648.1.1 = {
+	set_religious_school = {
+		group = christian
+		school = puritan_school
+	}
+}
