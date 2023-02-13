@@ -69,6 +69,53 @@
  kustenland_area_name:0 "Kustenland"
  kustenland_area_adj:0 "Kustenlander"
  
+ dauphine_area: "Dauphine"
+ dauphine_area_name: "Dauphine"
+ dauphine_area_adj: "Dauphinais"
+ 
+ namaqualand_area: "Namaqualand"
+ namaqualand_area_name: "Namaqualand"
+ namaqualand_area_adj: "Namaqualander"
+ 
+ bushmanland_area: "Bushmanland"
+ bushmanland_area_name: "Bushmanland"
+ bushmanland_area_adj: "Bushmanlander"
+ 
+ korana_area: "Korana"
+ korana_area_name: "Korana"
+ korana_area_adj: "Koranan"
+ 
+ bechuanaland_area: "Bechuanaland"
+ bechuanaland_area_name: "Bechuanaland"
+ bechuanaland_area_adj: "Bechuanalander"
+ 
+ basutoland_area: "Basutoland"
+ basutoland_area_name: "Basutoland"
+ basutoland_area_adj: "Basutolander"
+ 
+ eastern_cape_area: "Eastern Cape"
+ eastern_cape_area_name: "Eastern Cape"
+ eastern_cape_area_adj: "Eastern Caper"
+ 
+ xhosaland_area: "Xhosaland"
+ xhosaland_area_name: "Xhosaland"
+ xhosaland_area_adj: "Xhosalander"
+ 
+ natalia_area: "Natalia"
+ natalia_area_name: "Natalia"
+ natalia_area_adj: "Natalian"
+ 
+ south_limpopo_area: "Southern Limpopo"
+ south_limpopo_area_name: "Southern Limpopo"
+ south_limpopo_area_adj: "Southern Limpopoan"
+ 
+ mainz_area: "Mainz"
+ mainz_area_name: "Mainz"
+ mainz_area_adj: "Mainzer"
+ 
+ crete_area: "Crete"
+ crete_area_name: "Crete"
+ crete_area_adj: "Cretan"
  #######
  #Trade Nodes, Colonial Regions and things
  
