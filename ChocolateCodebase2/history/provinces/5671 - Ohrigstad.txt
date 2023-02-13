@@ -1,0 +1,31 @@
+#5671 - Ohrigstad/Baphalaborwa
+#Area - 
+#Region - 
+
+#Core Details
+capital = "Phalaborwa"
+is_city = no
+
+#Demographics
+culture = tsonga
+religion = shamanism
+
+#Development and Trade
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = unknown
+
+#Other Political
+hre = no
+native_size = 5
+native_ferocity = 1
+native_hostileness = 0
+
+#Fort/Other Buildings
+
+#Special Modifiers
+
+#Discoveries
+
+#Histories

@@ -1,0 +1,33 @@
+#5677 - Stellaland/Mahikeng
+#Area - 
+#Region - 
+
+#Core Details
+capital = "Mahikeng"
+is_city = yes
+owner = TSW
+controller = TSW
+
+#Demographics
+culture = tswana
+religion = shamanism
+
+#Development and Trade
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = livestock
+
+#Cores and Occupation (Alphabetical after current)
+add_core = TSW
+
+#Other Political
+hre = no
+
+#Fort/Other Buildings
+
+#Special Modifiers
+
+#Discoveries
+
+#Histories

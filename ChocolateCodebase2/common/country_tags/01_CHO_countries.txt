@@ -1,0 +1,127 @@
+#Chocolate Countries
+
+#HRE
+FLD = "countries/Fulda.txt"
+GRZ = "countries/Gorizia.txt"
+HOY = "countries/Hoya.txt"
+JUL = "countries/Julich.txt"
+CNL = "countries/Carniola.txt"
+TEC = "countries/Tecklenburg.txt"
+BSL = "countries/Basel.txt"
+GAU = "countries/Breisgau.txt"
+ZED = "countries/Zenden.txt"
+KMI = "countries/Kammin.txt"
+ZCH = "countries/Zurich.txt"
+BRM = "countries/BremenBishop.txt"
+EGE = "countries/Eger.txt"
+GTN = "countries/Gottingen.txt"
+WLF = "countries/Wolfenbuttel.txt"
+HLD = "countries/Hildesheim.txt"
+KTZ = "countries/Katzenelnbogen.txt"
+FUB = "countries/Furstenberg.txt"
+HOH = "countries/Hohenzollern.txt"
+MND = "countries/Minden.txt"
+DRM = "countries/Darmstadt.txt"
+CMR = "countries/Colmar.txt"
+SAA = "countries/Saarbrucken.txt"
+
+#Low Countries
+ARS = "countries/Artois.txt"
+LBG = "countries/Limburg.txt"
+NAM = "countries/Namur.txt"
+BEL = "countries/Belgium.txt"
+GRN = "countries/Groningen.txt"
+CMB = "countries/Cambrai.txt"
+STV = "countries/Stavelot.txt"
+
+#BOI = "countries/Bouillon.txt"
+#DOO = "countries/Doornik.txt"
+#WLL = "countries/Wallonie.txt"
+#ZEE = "countries/Zeeland.txt"
+#ZUT = "countries/Zutphen.txt"
+#BR3 = "countries/Breda.txt"
+#MEC = "countries/Mechelen.txt"
+#CIJ = "countries/Cuijk.txt"
+#FR1 = "countries/Westergo.txt"
+#FR2 = "countries/Oostergo.txt"
+#FR3 = "countries/Zevenwouden.txt"
+#FR4 = "countries/Hunsingo.txt"
+#FR5 = "countries/Oldambt.txt"
+#FR6 = "countries/Jever.txt"
+#FR7 = "countries/Westfriesland.txt"
+#IJS = "countries/Overijssel.txt"
+#DRE = "countries/Drenthe.txt"
+#OMM = "countries/Ommelanden.txt"
+#
+
+#France
+ABT = "countries/Albret.txt"
+MTZ = "countries/Metz.txt"
+VDN = "countries/Verdun.txt"
+DUN = "countries/Dunois.txt"
+NMO = "countries/Nemours.txt"
+POI = "countries/Poitou.txt"
+#OCC = "occitania" 
+
+#Balkans
+DSS = "countries/SaintSava.txt"
+LOV = "countries/Lovech.txt"
+
+#Iberia
+SEV = "countries/Sevilla.txt"
+CRD = "countries/Cordoba.txt"
+TLD = "countries/Toledo.txt" 
+
+#Baltics
+LTV = "countries/Latvia.txt"
+#LTG = "countries/Latgallia.txt" Vanilla'd
+OSL = "countries/OselWiek.txt"
+DRP = "countries/Dorpat.txt"
+RGA = "countries/RigaBishop.txt"
+
+#Ireland
+MYO = "countries/Mayo.txt"
+FMG = "countries/Fermanagh.txt"
+OEL = "countries/Oriel.txt"
+CLR = "countries/Coleraine.txt"
+CLN = "countries/Clandeboye.txt"
+WTR = "countries/Waterford.txt"
+WXF = "countries/Wexford.txt"
+MST = "countries/KingdomMunster.txt"
+ULT = "countries/KingdomUlster.txt"
+CNC = "countries/KingdomConnacht.txt"
+LNS = "countries/KingdomLeinster.txt"
+
+#South Africa
+THO = "countries/Thovhele.txt"
+TSW = "countries/Botswana.txt"
+NGU = "countries/Nguni.txt"
+BOK = "countries/Bokoni.txt"
+
+#Other
+HAL = "countries/Halych.txt"
+OPV = "countries/Opava.txt"
+TCN = "countries/Teschen.txt"
+
+#Unique Colonies
+NEW = "countries/NewEngland.txt"
+VIR = "countries/Virginia.txt"
+
+
+#Georgia
+KAK = "countries/Kakheti.txt"
+KRT = "countries/Kartli.txt"
+AKZ = "countries/Abkhazia.txt"
+#MGL = "countries/Mingrelia.txt"
+#GRI = "countries/Guria.txt"
+
+#ADJ = "countries/Adjara.txt"
+#ARG = "countries/Aragvi.txt"
+#KHV = "countries/Khevsureti.txt"
+#KSN = "countries/Ksani.txt"
+#LAZ = "countries/Lazistan.txt"
+#MCB = "countries/Machabeli.txt"
+#RCH = "countries/Racha.txt"
+#SVT = "countries/Svaneti.txt"
+#TBL = "countries/Tbilisi.txt"
+#JVA = "countries/Javakheti.txt"

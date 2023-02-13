@@ -1,0 +1,14 @@
+#fallback to other languages
+
+#Finnish
+
+#Estonian
+35 = "Saaremaa"
+36 = "Tallinn"
+37 = "Lemsalu"
+1834 = "Tartu"
+1842 = "Narva"
+5583 = "Viljandi"
+5587 = "Läänemaa"
+5589 = "Rakvere"
+5596 = "Pärnu"

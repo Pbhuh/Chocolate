@@ -2,17 +2,17 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 333;4559;sea;1300;-1;-1;-1;-1;Majorca-Minorca
 4560;333;sea;1295;-1;-1;-1;-1;Ibiza-Majorca
 366;4565;sea;1471;-1;-1;-1;-1;Canaries
-6;12;sea;1258;3008;1633;3000;1630;Skåne-Sjaelland
-12;14;sea;1258;2980;1631;2975;1631;Sjaelland-Fyn
+6;12;sea;1258;-1;-1;-1;-1;Lund-Sjaelland
+5522;14;sea;1258;2980;1631;2975;1631;Sjaelland-Fyn
 14;4142;sea;1258;2965;1635;2963;1641;Fyn-Aarhus
 14;4149;sea;1258;-1;-1;-1;-1;Fyn-Kolding
 14;1983;sea;1258;2975;1618;2978;1619;Fyn-Lolland
-12;1983;sea;1258;2983;1619;2986;1626;Sjaelland-Lolland
+5522;1983;sea;1258;2983;1619;2986;1626;Sjaelland-Lolland
 123;124;sea;1307;3050;1286;3045;1284;Calabria-Messina
-151;316;sea;1320;3261;1343;3258;1344;Thrace-Bithynia
+151;5726;sea;1320;3261;1343;3258;1344;Constantinople-Scutari #Thrace-Bithynia
 911;945;sea;1662;1479;1656;1478;1650;Menominee-Michigan
-1;1930;sea;1928;3099;1736;3111;1740;Stockholm-Åland
-1930;27;sea;1253;3131;1745;3140;1750;Åland-Finland
+1;1930;sea;1928;3099;1736;3111;1740;Stockholm-Ã…land
+1930;27;sea;1253;3131;1745;3140;1750;Ã…land-Finland
 142;144;sea;1311;3115;1314;3121;1317;Janina-Corfu
 4699;1773;sea;1312;3141;1293;3141;1289;Janina-Achaea
 146;164;sea;1319;3180;1288;3185;1282;Athens-Naxos
@@ -22,14 +22,14 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 4364;4110;sea;1283;-1;-1;-1;-1;Inner Hebrides-Sutherland
 4364;4363;sea;1283;2718;1654;2721;1655;Inner Hebrides-Argyll
 4110;369;sea;1282;2757;1705;2757;1710;Sutherland-Orkney
-97;100;sea;1269;2890;1581;2886;1576;Holland-Friesland
+5518;100;sea;1269;2890;1581;2886;1576;Westfriesland-Friesland
 96;1865;sea;1269;-1;-1;-1;-1;Zeeland-Gent
 1017;1818;sea;1390;4853;1213;4848;1208;Suo-Chikuzen
 1014;4186;sea;1390;4860;1202;4872;1202;Bungo-Iyo
 4186;1825;sea;1390;4881;1219;4880;1214;Aki-Iyo
 2159;666;sea;1370;-1;-1;-1;-1;Jiangmen-Hainan
-36;35;sea;1926;3171;1709;3165;1709;Estland-Ösel
-35;39;sea;1256;3157;1684;3158;1694;Ösel-Kurland
+5587;35;sea;1926;3171;1709;3165;1709;Estland-ï¿½sel
+35;5584;sea;1256;3157;1684;3158;1694;ï¿½sel-Kurland
 597;620;sea;1361;4403;657;4415;672;Johor-Siak
 659;2677;sea;1361;4435;636;4433;631;Riau-Palembang
 972;874;sea;1558;-1;-1;-1;-1;Nootka-Salish
@@ -64,8 +64,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2587;2521;sea;1661;1530;1620;1515;1618;Odawa-Okouara
 2587;1001;sea;1661;1511;1656;1510;1660;Odawa-Soto
 2576;2578;sea;1490;-1;-1;-1;-1;Mingan-Anticosti
-249;4121;sea;1284;-1;-1;-1;-1;Ayrshire-Ulster
-536;2100;sea;1340;4044;796;4050;793;Madurai-Vanni
+249;5632;sea;1284;-1;-1;-1;-1;Ayrshire-Antrim
 2803;502;sea;1522;-1;-1;-1;-1;Orinoco Delta-Trinidad
 500;499;sea;1522;-1;-1;-1;-1;St Vincent-St Lucia
 499;498;sea;1523;-1;-1;-1;-1;St Lucia-Martinique
@@ -98,8 +97,8 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 4353;4352;sea;1397;-1;-1;-1;-1;Leyte-Cebu
 4351;4352;sea;1397;-1;-1;-1;-1;Buglas-Cebu
 4699;4698;sea;1312;-1;-1;-1;-1;Arta-Cephalonia
-4745;47;sea;1257;3013;1607;3012;1606;Rügen-Stralsund
-2994;48;sea;1257;-1;-1;-1;-1;Wolgast-Kolberg
+2994;4746;sea;1257;-1;-1;-1;-1;Wolgast-Stargard
+4745;47;sea;1257;3013;1607;3012;1606;RÃ¼gen-Stralsund
 2728;4846;sea;1408;-1;-1;-1;-1;Tiwi-Woolna
 1240;4934;sea;1697;-1;-1;-1;-1;Hawaii-Maui
 4934;4935;sea;1697;-1;-1;-1;-1;Maui-Oahu

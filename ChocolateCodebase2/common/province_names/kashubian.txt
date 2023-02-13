@@ -1,0 +1,5 @@
+#no primary culture kashubian atm, but if we ever do:
+5542 = "Czlëchòwò"
+5550 = "Bëtowò"
+2297 = "Tëchòlô"
+2295 = "Stolpsk"

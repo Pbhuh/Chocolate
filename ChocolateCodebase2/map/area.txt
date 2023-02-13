@@ -282,15 +282,15 @@ bahama_channel_area = {
 # France					 		   #
 ########################################
 
-brittany_area = { #5
-	color = { 118  99  151 }
-
-	169 170 171 172 4384
-}
-
-normandy_area = { #4
-	167 168 1879 4385
-}
+#brittany_area = { #5
+#	color = { 118  99  151 }
+#
+#	169 170 171 172 4384
+#}
+#
+#normandy_area = { #4
+#	167 168 1879 4385
+#}
 
 provence_area = { #3
 	201 202 2991 4696
@@ -300,89 +300,89 @@ poitou_area = { #4
 	180 4111 4386 4387
 }
 
-guyenne_area = { #4
-	194 198 4112 174
-}
-
-pyrenees_area = { #4
-	175 173 176 4694
-}
+#guyenne_area = { #4
+#	194 198 4112 174
+#}
+#
+#pyrenees_area = { #4
+#	175 173 176 4694
+#}
 
 languedoc_area = { #5
 	200 2753 4391 4695 196
 }
 
-bourgogne_area = { #3
-	color = { 144 0 32 }
-	192 193 4764
-}
-
-west_burgundy_area = { #3
-	191 1877 4392
-}
+#bourgogne_area = { #3
+#	color = { 144 0 32 }
+#	192 193 4764
+#}
+#
+#west_burgundy_area = { #3
+#	191 1877 4392
+#}
 
 massif_central_area = { #3
 	color = { 26 26 217 }
 	190 195 199 4697 4777
 }
 
-savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
-	203 204 205 4719
-}
+#savoy_dauphine_area = { #3 Savoy and Dauphiné, Upper Burgundy 
+#	203 204 205 4719
+#}
 
-lorraine_area = { #4
-	187 188 189 4766
-}
+#lorraine_area = { #4
+#	187 188 189 4766
+#}
 
-picardy_area = { #4
-	87 88 89 1743
-}
-
-ile_de_france_area = { #4
-	182 183 185 4388
-}
-
-champagne_area = { #3
-	181 186 4390
-}
+#picardy_area = { #4
+#	87 88 89 1743
+#}
+#
+#ile_de_france_area = { #4
+#	182 183 185 4388
+#}
+#
+#champagne_area = { #3
+#	181 186 4390
+#}
 
 loire_area = { #5
 	color = { 231 143 5 }
 	177 178 4389
 }
 
-orleans_area = {
-	184 179 4776
-}
+#orleans_area = {
+#	184 179 4776
+#}
 
 ########################################
 # Low Countries				 		   #
 ########################################
 
-wallonia_area = { #4
-	91 93 94 1866
-}
-
-holland_area = { #4
-	96 97 98 4383
-}
-
-flanders_area = { #3
-	90 1865 4769
-}
-
-frisia_area = { #5
-	99 100 1931 4381 4382
-}
-
-brabant_area = { #3
-	color = { 118 193 153 }
-	92 1744 2974
-}
-
-north_brabant_area = { #3
-	95 4770 1742
-}
+#wallonia_area = { #4
+#	91 93 94 1866
+#}
+#
+#holland_area = { #4
+#	96 97 98 4383
+#}
+#
+#flanders_area = { #3
+#	90 1865 4769
+#}
+#
+#frisia_area = { #5
+#	99 100 1931 4381 4382
+#}
+#
+#brabant_area = { #3
+#	color = { 118 193 153 }
+#	92 1744 2974
+#}
+#
+#north_brabant_area = { #3
+#	95 4770 1742
+#}
 
 ########################################
 # Iberia					 		   #
@@ -408,10 +408,10 @@ upper_andalucia_area = { #4
 	222 223 226 4546
 }
 
-castille_area = { #5
-	color = { 58 58 207 }
-	215 217 2755 4551 4789
-}
+#castille_area = { #5
+#	color = { 58 58 207 }
+#	215 217 2755 4551 4789
+#}
 
 toledo_area = { #5
 	219 221 2751 2754 4547
@@ -429,26 +429,26 @@ baleares_area = {
 	333 4559 4560
 }
 
-basque_country = { #3
-	209 210 2989
-}
+#basque_country = { #3
+#	209 210 2989
+#}
 
 leon_area = { #3
 	color = { 243 235 28 }
 	208 216 4553 
 }
 
-extremadura_area = {
-	4788 218 1747
-}
+#extremadura_area = {
+#	4788 218 1747
+#}
 
-beieras_area = { #4
-	231 232 228 1851 4556
-}
+#beieras_area = { #4
+#	231 232 228 1851 4556
+#}
 
-alentejo_area = { #5
-	227 229 230 4150 4787
-}
+#alentejo_area = { #5
+#	227 229 230 4150 4787
+#}
 
 macaronesia_area = { #3
 	366 367 368 4565
@@ -524,21 +524,21 @@ central_italy_area = { #3
 # British Isles			 			   #
 ########################################
 
-munster_area = { #3
-	4118 4377 4378
-}
-
-connacht_area = { #3
-	375 376 4119
-}
-
-leinster_area = { #4
-	373 374 4120 4379
-}
-
-ulster_area = { #3
-	372 4121 4380
-}
+#munster_area = { #3
+#	4118 4377 4378
+#}
+#
+#connacht_area = { #3
+#	375 376 4119
+#}
+#
+#leinster_area = { #4
+#	373 374 4120 4379
+#}
+#
+#ulster_area = { #3
+#	372 4121 4380
+#}
 
 kingdom_of_the_isles_area = { #3
 	253 4364 4365
@@ -548,17 +548,17 @@ highlands_area = { #5
 	250 252 369 4110 4363
 }
 
-lowlands_area = { #5
-	248 249 251 4361 4362
-}
+#lowlands_area = { #5
+#	248 249 251 4361 4362
+#}
 
 wales_area = { #4
 	241 242 4366 4369
 }
 
-scottish_marches_area = { #4
-	246 247 244 4375
-}
+#scottish_marches_area = { #4
+#	246 247 244 4375
+#}
 
 yorkshire_area = { #4
 	245 4367 4368 4785
@@ -572,37 +572,37 @@ east_midlands_area = { #3
 	243 1861 4376
 }
 
-wessex_area = { #5
-	233 234 4130 4373 4374
-}
+#wessex_area = { #5
+#	233 234 4130 4373 4374
+#}
 
 home_counties_area = { #4
 	235 236 237 4371 
 }
 
-east_anglia_area = { #3
-	238 1860 4370
-}
+#east_anglia_area = { #3
+#	238 1860 4370
+#}
 
 ########################################
 # Scandinavia			 			   #
 ########################################
 
-jutland_area = { #4
-	15 1984 4142 4149
-}
-
-denmark_area = { #4 +Bornholm
-	12 14 1981 1983
-}
+#jutland_area = { #4
+#	15 1984 4142 4149
+#}
+#
+#denmark_area = { #4 +Bornholm
+#	12 14 1981 1983
+#}
 
 skaneland_area = { #4
 	6  26 1982 4165
 }
 
-gotaland_area = { #3 Östra Götaland
-	2 3 25 4166
-}
+#gotaland_area = { #3 Östra Götaland
+#	2 3 25 4166
+#}
 
 vastra_gotaland_area = { #Västra Götaland #4
 	7 16 4163 4164
@@ -612,9 +612,9 @@ svealand_area = { #3
 	5 8 1985 
 }
 
-ostra_svealand_area = { #4
-	1 4 1930
-}
+#ostra_svealand_area = { #4
+#	1 4 1930
+#}
 
 norrland_area = { #4
 	9 11 18 4114
@@ -664,25 +664,25 @@ greenland_area = { #2
 # Eastern Europe    			 	   #
 ########################################
 
-estonia_ingria_area = { #3
-	36 1834 1842
-}
+#estonia_ingria_area = { #3
+#	36 1834 1842
+#}
+#
+#livonia_area = { #4
+#	37 38 273 4241
+#}
+#
+#curonia_area = { #3
+#	35 39 1935
+#}
 
-livonia_area = { #4
-	37 38 273 4241
-}
-
-curonia_area = { #3
-	35 39 1935
-}
-
-east_prussia_area = { #5
-	40 41 767 2958 42
-}
-
-west_prussia_area = { #3 (South West Prussia)
-	2997 43 1841
-}
+#east_prussia_area = { #5
+#	40 41 767 2958 42
+#}
+#
+#west_prussia_area = { #3 (South West Prussia)
+#	2997 43 1841
+#}
 
 wielkopolska_area = { #5
    254 4526 255 2963
@@ -728,13 +728,13 @@ kuyavia_area = {
 	4523 1859 4524 4528
 }
 
-samogitia_area = { #4
-	270 271 1936 4534 
-}
-
-lithuania_area = { #5
-	272 770 4535 4536
-}
+#samogitia_area = { #4
+#	270 271 1936 4534 
+#}
+#
+#lithuania_area = { #5
+#	272 770 4535 4536
+#}
 
 west_dniepr_area = { #4 Right Bank Ukraine
 	280 1942 1944 4247
@@ -890,29 +890,29 @@ saratov_area = { #3
 # Germany			 				   #
 ########################################
 
-silesia_area = { #4
-	263 264 2966 4238 4723
-}
-
-bohemia_area = { #5
-	 266 2968 2970 4725 4724
-}
-
-erzgebirge_area = { #3
-	267 1771 2967
-}
+#silesia_area = { #4
+#	263 264 2966 4238 4723
+#}
+#
+#bohemia_area = { #5
+#	 266 2968 2970 4725 4724
+#}
+#
+#erzgebirge_area = { #3
+#	267 1771 2967
+#}
 
 lusatia_area = { #3
 	60 1763 4778
 }
 
-moravia_area = {
-	265 4237 4726
-}
-
-south_saxony_area = { #4
-	59 61 4744 62
-}
+#moravia_area = {
+#	265 4237 4726
+#}
+#
+#south_saxony_area = { #4
+#	59 61 4744 62
+#}
 
 upper_bavaria_area = { #4
 	color = { 180 220 220 }
@@ -927,74 +927,74 @@ east_bavaria_area = { #3
 	76 4760 4709
 } 
 
-lower_swabia_area = { #3 (West Swabia)
-	70 4713 4712
-}
+#lower_swabia_area = { #3 (West Swabia)
+#	70 4713 4712
+#}
+#
+#franconia_area = { #4 (Lower Franconia)
+#	color = { 121 49 117 }
+#	4718 4715 71 79
+#}
 
-franconia_area = { #4 (Lower Franconia)
-	color = { 121 49 117 }
-	4718 4715 71 79
-}
-
-upper_franconia_area = { #4
-	66 67 4716 4717
-}
+#upper_franconia_area = { #4
+#	66 67 4716 4717
+#}
 
 upper_swabia_area = { #4 (East Swabia)
 	68 1868 4711 1872
 }
 
-northern_saxony_area = { #4 (Saxe-Altmark)
-	color = { 229 20 20 }
-	52 58 2964 4741 4742
-}
+#northern_saxony_area = { #4 (Saxe-Altmark)
+#	color = { 229 20 20 }
+#	52 58 2964 4741 4742
+#}
+#
+#thuringia_area = { #3
+#	63 2965 4743
+#}
 
-thuringia_area = { #3
-	63 2965 4743
-}
+#neumark_area = { #3
+#	color = { 234 232 44 }
+#	49 2969 4747
+#}
 
-neumark_area = { #3
-	color = { 234 232 44 }
-	49 2969 4747
-}
-
-mittelmark_area = { #5
-	50 51 1759 4748 2993
-}
-
-vorpommern_area = { #4
-	47 2994 4745 1858 
-}
-
-hinter_pommern_area = { #3
-	48 2995 4746
-}
+#mittelmark_area = { #5
+#	50 51 1759 4748 2993
+#}
+#
+#vorpommern_area = { #4
+#	47 2994 4745 1858 
+#}
+#
+#hinter_pommern_area = { #3
+#	48 2995 4746
+#}
 
 tirol_area = { #5
 	73 110 1768 4710 4758
 }
 
-austria_proper_area = { #5
-	color = { 213 40 40 }
-	133 134 1770 4761 4762
-}
+#austria_proper_area = { #5
+#	color = { 213 40 40 }
+#	133 134 1770 4761 4762
+#}
+#
+#inner_austria_area = { #4
+#	128 132 1863 4759
+#}
+#
+#carinthia_area = { #4 # Carniola in-game
+#	color = { 46 217 110 }
+#	129 130 1769 4738 4751
+#}
 
-inner_austria_area = { #4
-	128 132 1863 4759
-}
-
-carinthia_area = { #4 # Carniola in-game
-	color = { 46 217 110 }
-	129 130 1769 4738 4751
-}
-
-switzerland_area = { #4
-	166 1869 1870 1873 4722
-}
-
-romandie_area = { #3
-	165 1867 1871 4720 4721
-}
+#switzerland_area = { #4
+#	166 1869 1870 1873 4722
+#}
+#
+#romandie_area = { #3
+#	165 1867 1871 4720 4721
+#}
 
 upper_rhineland_area = { #3 # now 'Baden'
 	72 74 4714 
@@ -1004,49 +1004,49 @@ alsace_area = { #3
 	75 1880 4765
 }
 
-palatinate_area = { #3
-	77 1761 4767
-}
-
-north_rhine_area = { #4
-	84 85 2975 83
-}
-
-lower_rhineland_area = { #4
-	80 1760 1878 4768
-}
-
-westphalia_area = { #3 (South Westphalia)
-	82 2972 4775
-}
-
-north_westphalia_area = { #4
-	56 86 2973 69
-}
-
-hesse_area = { #5
-	81 1762 1876 4774 78
-}
-
-braunschweig_area = { #4
-	57 1758 2971 4773
-}
+#palatinate_area = { #3
+#	77 1761 4767
+#}
+#
+#north_rhine_area = { #4
+#	84 85 2975 83
+#}
+#
+#lower_rhineland_area = { #4
+#	80 1760 1878 4768
+#}
+#
+#westphalia_area = { #3 (South Westphalia)
+#	82 2972 4775
+#}
+#
+#north_westphalia_area = { #4
+#	56 86 2973 69
+#}
+#
+#hesse_area = { #5
+#	81 1762 1876 4774 78
+#}
+#
+#braunschweig_area = { #4
+#	57 1758 2971 4773
+#}
    
 weser_area = { #4
 	54 55 1874 4771
 }
 
-holstein_area = { #3
-	13 1775 4141 
-}
+#holstein_area = { #3
+#	13 1775 4141 
+#}
 
 lower_saxony_area = { #4
 	44 53 1857 4772
 }
 
-mecklenburg_area = { #5
-	45 46 2996 4749 4786
-}
+#mecklenburg_area = { #5
+#	45 46 2996 4749 4786
+#}
 
 ########################################
 # South Eastern Europe 				   #
@@ -1056,45 +1056,45 @@ macedonia_area = { #5 (Macedonia)
 	148 1853 3001 4702 4780
 }
 
-morea_area = { #4 Central Greece & Crete
-	145 146 163 1773 4701
-}
+#morea_area = { #4 Central Greece & Crete
+#	145 146 163 1773 4701
+#}
 
-northern_greece_area = { #3 #Northern Greece
-	142 144 147 4699 4698
-}
+#northern_greece_area = { #3 #Northern Greece
+#	142 144 147 4699 4698
+#}
 
-thrace_area = { #5
-	149 151 1764 4779 4705
-}
+#thrace_area = { #5
+#	149 151 1764 4779 4705
+#}
 
-bulgaria_area = { #5
-	150 1765 2746 2750 4703
-}
+#bulgaria_area = { #5
+#	150 1765 2746 2750 4703
+#}
 
-silistria_area = {
-	4704 4706 159
-}
+#silistria_area = {
+#	4704 4706 159
+#}
 
-wallachia_area = { #5
-	160 161 2998 4531 4532
-}
+#wallachia_area = { #5
+#	160 161 2998 4531 4532
+#}
+#
+#moldavia_area = { #5
+#	268 1756 2405 4529 4530
+#}
 
-moldavia_area = { #5
-	268 1756 2405 4529 4530
-}
-
-transylvania_area = { #4 #Northern Transylvania
-	157 158 1952 4127
-}
-
-southern_transylvania_area = { #3
-	156 1951 4128
-}
-
-slovakia_area = { #5
-	154 162 1318 1772 4236
-}
+#transylvania_area = { #4 #Northern Transylvania
+#	157 158 1952 4127
+#}
+#
+#southern_transylvania_area = { #3
+#	156 1951 4128
+#}
+#
+#slovakia_area = { #5
+#	154 162 1318 1772 4236
+#}
 
 serbia_area = { #5
 	141 3000 4176 4239 4757
@@ -1108,51 +1108,51 @@ albania_area = { #4
 	143 4174 4175 4750
 }
 
-bosnia_area = { #5
-	139 140 1831 3002 4755
-}
+#bosnia_area = { #5
+#	139 140 1831 3002 4755
+#}
 
-croatia_area = { #4
-	color = { 18 126 16 }
-	131 1826 1828 4752
-}
-
-slavonia_area = { #4
-	152 4756 1767 4173
-}
+#croatia_area = { #4
+#	color = { 18 126 16 }
+#	131 1826 1828 4752
+#}
+#
+#slavonia_area = { #4
+#	152 4756 1767 4173
+#}
 
 east_adriatic_coast_area = { #3
 	136 137 4753
 }
 
-alfold_area = { #4
-	155 1953 1954 4125
-}
-
-transdanubia_area = { #5
-	color = { 171 92 22 }
-	135 153 1864 4126 4240
-}
+#alfold_area = { #4
+#	155 1953 1954 4125
+#}
+#
+#transdanubia_area = { #5
+#	color = { 171 92 22 }
+#	135 153 1864 4126 4240
+#}
 
 ########################################
 # Caucasia 							   #
 ########################################
 
-imereti_area = { #3
-	422 462 1856
-}
-
-samtskhe_area = { #3
-	2196 2204 4303
-}
-
-kartli_kakheti_area = { #3
-	423 2203 4301
-}
-
-armenia_area = { #5
-	420 419 2202 2205 4302
-}
+#imereti_area = { #3
+#	422 462 1856
+#}
+#
+#samtskhe_area = { #3
+#	2196 2204 4303
+#}
+#
+#kartli_kakheti_area = { #3
+#	423 2203 4301
+#}
+#
+#armenia_area = { #5
+#	420 419 2202 2205 4302
+#}
 
 shirvan_area = { #5 #Northern Azerbaijan
 	color = { 225 231 53 }
@@ -1176,13 +1176,13 @@ rum_area = { #5
 	329 1846 2300 4314 4315
 }
 
-erzurum_area = { #3	Erzurum and Trebizond
-	330 331 2305
-}
+#erzurum_area = { #3	Erzurum and Trebizond
+#	330 331 2305
+#}
 
-hudavendigar_area = { #3
-	316 317 2296
-}
+#hudavendigar_area = { #3
+#	316 317 2296
+#}
 
 germiyan_area = { #4
 	color = { 234 145 65 }
@@ -1199,9 +1199,9 @@ ankara_area = { #3
 	326 4312 4313
 }
 
-aegean_archipelago_area = { #4
-	164 320 2348 3003 4700
-}
+#aegean_archipelago_area = { #4
+#	164 320 2348 3003 4700
+#}
 
 kastamonu_area = { #4
 	325 328 2299 2304
@@ -1211,10 +1211,10 @@ karaman_area = { #4
 	323 324 2301 4307
 }
 
-cukurova_area = { #3
-	color = { 50 177 200 }
-	321 327 2302
-}
+#cukurova_area = { #3
+#	color = { 50 177 200 }
+#	321 327 2302
+#}
 
 aleppo_area = { #4
 	377 1849 2313 4298
@@ -1508,9 +1508,9 @@ quelimane_area = { #3
 	1183 1186 1192
 }
 
-limpopo_area = { #4
-	789 1181 1182 1800
-}
+#limpopo_area = { #4
+#	789 1181 1182 1800
+#}
 
 central_swahili_coast_area = { #5
 	1196 1197 1198 1199 1201
@@ -1911,13 +1911,13 @@ angola_namibia_area = { #5
 	1098 1167 1171 1172 1174 
 }
 
-cape_of_good_hope_area = { #5
-	833 1175 1177 1179 1180
-}
+#cape_of_good_hope_area = { #5
+#	833 1175 1177 1179 1180
+#}
 
-south_african_plateau_area = { #5
-	1176 1178 2856 2880 2864
-}
+#south_african_plateau_area = { #5
+#	1176 1178 2856 2880 2864
+#}
 
 
 ########################################
@@ -3724,9 +3724,9 @@ windward_islands_area = { #5
     497 498 499 500 501
 }
 
-transvaal_area = { #4
-	4781 4782 4783 4784
-}
+#transvaal_area = { #4
+#	4781 4782 4783 4784
+#}
 
 
 #############################
